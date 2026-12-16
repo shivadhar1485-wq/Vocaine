@@ -1,0 +1,77 @@
+[
+  {
+    "w": "FLORICULTURE",
+    "p": "NOUN",
+    "m": "Growing of flowers"
+  },
+  {
+    "w": "ARBORICULTURE",
+    "p": "NOUN",
+    "m": "Growing of trees and shrubs"
+  },
+  {
+    "w": "VITICULTURE",
+    "p": "NOUN",
+    "m": "Growing of grapes"
+  },
+  {
+    "w": "PISCICULTURE",
+    "p": "NOUN",
+    "m": "Rearing of fish"
+  },
+  {
+    "w": "SERICULTURE",
+    "p": "NOUN",
+    "m": "Rearing of silkworms"
+  },
+  {
+    "w": "HORTICULTURE",
+    "p": "NOUN",
+    "m": "Growing of fruit and vegetables"
+  },
+  {
+    "w": "APICULTURE",
+    "p": "NOUN",
+    "m": "Rearing of bees"
+  },
+  {
+    "w": "AVICULTURE",
+    "p": "NOUN",
+    "m": "Rearing of birds"
+  },
+  {
+    "w": "AEROCULTURE",
+    "p": "NOUN",
+    "m": "Rearing of tortoise"
+  },
+  {
+    "w": "MORICULTURE",
+    "p": "NOUN",
+    "m": "Growing of mulberry trees"
+  },
+  {
+    "w": "MARICULTURE",
+    "p": "NOUN",
+    "m": "Rearing of marine animals"
+  },
+  {
+    "w": "OLERICULTURE",
+    "p": "NOUN",
+    "m": "Growing of vegetables that spread on ground"
+  },
+  {
+    "w": "AQUACULTURE",
+    "p": "NOUN",
+    "m": "Growing of aquatic plants and rearing of aquatic animals"
+  },
+  {
+    "w": "VERMICULTURE",
+    "p": "NOUN",
+    "m": "Rearing of earthworms"
+  },
+  {
+    "w": "ANIMAL HUSBANDRY",
+    "p": "NOUN",
+    "m": "Rearing of livestock"
+  }
+]

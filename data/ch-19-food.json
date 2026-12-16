@@ -1,0 +1,112 @@
+[
+  {
+    "w": "HERBIVORES",
+    "p": "NOUN",
+    "m": "Animals that eat plants"
+  },
+  {
+    "w": "CARNIVORES",
+    "p": "NOUN",
+    "m": "Animals that eat flesh"
+  },
+  {
+    "w": "OMNIVORES",
+    "p": "NOUN",
+    "m": "Animals that eat both plants and flesh"
+  },
+  {
+    "w": "SCAVENGER",
+    "p": "NOUN",
+    "m": "Animals that eat decaying flesh"
+  },
+  {
+    "w": "CANNIBAL",
+    "p": "NOUN",
+    "m": "Animals or humans that eat their own species"
+  },
+  {
+    "w": "PREDATOR",
+    "p": "NOUN",
+    "m": "Animals that run and catch their prey"
+  },
+  {
+    "w": "DECOMPOSER",
+    "p": "NOUN",
+    "m": "Animals that convert complex substances into simpler forms"
+  },
+  {
+    "w": "GRAMINIVORE",
+    "p": "NOUN",
+    "m": "Animals that eat grasses"
+  },
+  {
+    "w": "FRUGIVORES",
+    "p": "NOUN",
+    "m": "Animals that eat fruit"
+  },
+  {
+    "w": "SYMBIOTIC",
+    "p": "ADJ",
+    "m": "Animals living together in close association ('Sym' means 'living together')"
+  },
+  {
+    "w": "PARASITIC",
+    "p": "ADJ",
+    "m": "Symbiotic relationship where one is benefitted and the other is harmed"
+  },
+  {
+    "w": "MUTUALISTIC",
+    "p": "ADJ",
+    "m": "Symbiotic relationship where both are benefitted"
+  },
+  {
+    "w": "COMMENSAL",
+    "p": "ADJ",
+    "m": "Symbiotic relationship where one is benefitted and the other is not harmed"
+  },
+  {
+    "w": "GOURMAND / GLUTTON",
+    "p": "NOUN",
+    "m": "One who eats too much"
+  },
+  {
+    "w": "PHAGOMANIAC",
+    "p": "NOUN",
+    "m": "One who has obsession for food or eating"
+  },
+  {
+    "w": "SITOPHOBIC",
+    "p": "ADJ",
+    "m": "One who is afraid of food or eating"
+  },
+  {
+    "w": "EPICURE",
+    "p": "NOUN",
+    "m": "One who is fond of eating and drinking"
+  },
+  {
+    "w": "GOURMET",
+    "p": "NOUN",
+    "m": "Specialist in food-making"
+  },
+  {
+    "w": "DIPSOMANIAC",
+    "p": "NOUN",
+    "m": "One who is addicted to alcoholic drinks"
+  },
+  {
+    "w": "TEETOTALLER",
+    "p": "NOUN",
+    "m": "One who is not addicted to anything (especially alcohol)"
+  },
+  {
+    "w": "INVETERATE",
+    "p": "ADJ",
+    "m": "Habitual (due to regular use)"
+  },
+  {
+    "w": "GASTRONOMY",
+    "p": "NOUN",
+    "m": "The art of cooking"
+  }
+]

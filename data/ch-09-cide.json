@@ -1,0 +1,262 @@
+[
+  {
+    "w": "AMICICIDE",
+    "p": "NOUN",
+    "m": "Murder of a friend"
+  },
+  {
+    "w": "APICIDE",
+    "p": "NOUN",
+    "m": "Killing of a bee"
+  },
+  {
+    "w": "AVICIDE",
+    "p": "NOUN",
+    "m": "Killing of a bird"
+  },
+  {
+    "w": "BACILLICIDE",
+    "p": "NOUN",
+    "m": "Killing of bacteria"
+  },
+  {
+    "w": "BIOCIDE",
+    "p": "NOUN",
+    "m": "Killing of living things"
+  },
+  {
+    "w": "BOVICIDE",
+    "p": "NOUN",
+    "m": "Slaughter of cattle"
+  },
+  {
+    "w": "CANICIDE",
+    "p": "NOUN",
+    "m": "Killing of a dog"
+  },
+  {
+    "w": "CHRONOCIDE",
+    "p": "NOUN",
+    "m": "Wasting of time"
+  },
+  {
+    "w": "DEICIDE",
+    "p": "NOUN",
+    "m": "Destruction or killing of a god"
+  },
+  {
+    "w": "ECOCIDE",
+    "p": "NOUN",
+    "m": "Destruction of the environment"
+  },
+  {
+    "w": "EPISCOPICIDE",
+    "p": "NOUN",
+    "m": "Killing of bishops"
+  },
+  {
+    "w": "EUTHANASIA",
+    "p": "NOUN",
+    "m": "Mercy killing"
+  },
+  {
+    "w": "FAMICIDE",
+    "p": "NOUN",
+    "m": "One who destroys another's reputation; slanderer"
+  },
+  {
+    "w": "FELICIDE",
+    "p": "NOUN",
+    "m": "Killing of a cat"
+  },
+  {
+    "w": "FEMICIDE / GYNAECIDE",
+    "p": "NOUN",
+    "m": "Killing of a woman"
+  },
+  {
+    "w": "FILICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own child"
+  },
+  {
+    "w": "FLORICIDE",
+    "p": "NOUN",
+    "m": "Killing of flowers"
+  },
+  {
+    "w": "FOETICIDE",
+    "p": "NOUN",
+    "m": "Killing of a foetus / unborn baby"
+  },
+  {
+    "w": "FORMICIDE",
+    "p": "NOUN",
+    "m": "Substance that kills ants"
+  },
+  {
+    "w": "FRATRICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own brother"
+  },
+  {
+    "w": "FUNGICIDE",
+    "p": "NOUN",
+    "m": "Killing of fungus"
+  },
+  {
+    "w": "GENOCIDE",
+    "p": "NOUN",
+    "m": "Killing of all the people of a particular race"
+  },
+  {
+    "w": "GERONTICIDE / SENICIDE",
+    "p": "NOUN",
+    "m": "Killing of an old man"
+  },
+  {
+    "w": "GIGANTICIDE",
+    "p": "NOUN",
+    "m": "Killing of a giant"
+  },
+  {
+    "w": "HERBICIDE",
+    "p": "NOUN",
+    "m": "A chemical substance that farmers use to kill unwanted plants or weeds"
+  },
+  {
+    "w": "HOMICIDE",
+    "p": "NOUN",
+    "m": "Killing of a person"
+  },
+  {
+    "w": "INFANTICIDE",
+    "p": "NOUN",
+    "m": "Killing of an infant"
+  },
+  {
+    "w": "LIBERTICIDE",
+    "p": "NOUN",
+    "m": "Destruction of liberty"
+  },
+  {
+    "w": "LUPICIDE",
+    "p": "NOUN",
+    "m": "Killing of a wolf"
+  },
+  {
+    "w": "MARITICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own husband"
+  },
+  {
+    "w": "MATRICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own mother"
+  },
+  {
+    "w": "NEONATICIDE",
+    "p": "NOUN",
+    "m": "Killing of a newly born baby"
+  },
+  {
+    "w": "NEPOTICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own nephew"
+  },
+  {
+    "w": "OMNICIDE",
+    "p": "NOUN",
+    "m": "Killing of all life or all human beings"
+  },
+  {
+    "w": "OVICIDE",
+    "p": "NOUN",
+    "m": "That kills eggs especially insect's eggs"
+  },
+  {
+    "w": "PARRICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own parents"
+  },
+  {
+    "w": "PATRICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own father"
+  },
+  {
+    "w": "POGROM",
+    "p": "NOUN",
+    "m": "Killing of a particular ethnic group"
+  },
+  {
+    "w": "POPULICIDE",
+    "p": "NOUN",
+    "m": "Killing of people, massacre"
+  },
+  {
+    "w": "REGICIDE",
+    "p": "NOUN",
+    "m": "Killing of the king"
+  },
+  {
+    "w": "RODENTICIDE",
+    "p": "NOUN",
+    "m": "Killing of rodents"
+  },
+  {
+    "w": "SERPENTICIDE",
+    "p": "NOUN",
+    "m": "Killing of a snake"
+  },
+  {
+    "w": "SIBLICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own sister or brother"
+  },
+  {
+    "w": "SORORICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own sister"
+  },
+  {
+    "w": "SUICIDE",
+    "p": "NOUN",
+    "m": "Killing of oneself"
+  },
+  {
+    "w": "URBICIDE",
+    "p": "NOUN",
+    "m": "Killing of the city or violence against the city"
+  },
+  {
+    "w": "UXORICIDE",
+    "p": "NOUN",
+    "m": "Killing of one's own wife"
+  },
+  {
+    "w": "VATICIDE",
+    "p": "NOUN",
+    "m": "Killing of a prophet or pope"
+  },
+  {
+    "w": "VERMICIDE",
+    "p": "NOUN",
+    "m": "Killing of worms"
+  },
+  {
+    "w": "VULPICIDE",
+    "p": "NOUN",
+    "m": "Killing of a fox"
+  },
+  {
+    "w": "WEEDICIDE",
+    "p": "NOUN",
+    "m": "Chemical that kills weeds"
+  },
+  {
+    "w": "XENOCIDE",
+    "p": "NOUN",
+    "m": "Killing of a foreigner"
+  }
+]

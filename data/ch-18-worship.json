@@ -83,5 +83,190 @@
     "w": "SANCTUARY",
     "p": "NOUN",
     "m": "A sacred place set apart from the ordinary world / a place where animals are protected from being hunted"
+  },
+  {
+    "w": "SCRIPTURES",
+    "p": "NOUN",
+    "m": "Books of religious importance for a particular religion"
+  },
+  {
+    "w": "TRADITION",
+    "p": "NOUN",
+    "m": "A custom or way of doing something that people in a particular society have continued to follow for a long time"
+  },
+  {
+    "w": "CULTURE",
+    "p": "NOUN",
+    "m": "The customs or beliefs of a particular society"
+  },
+  {
+    "w": "BELIEF",
+    "p": "NOUN",
+    "m": "A feeling that someone/something is true, morally good or that someone/something really exists"
+  },
+  {
+    "w": "MINAR",
+    "p": "NOUN",
+    "m": "A tower especially found in India"
+  },
+  {
+    "w": "MINARET",
+    "p": "NOUN",
+    "m": "A tower typically built into or adjacent to a mosque"
+  },
+  {
+    "w": "DERASAR",
+    "p": "NOUN",
+    "m": "A temple for the followers of Jainism"
+  },
+  {
+    "w": "CULT",
+    "p": "NOUN",
+    "m": "A system of religious belief especially the one not recognized as an established religion"
+  },
+  {
+    "w": "SALVATION",
+    "p": "NOUN",
+    "m": "The act of saving or protecting from harm, risk or loss"
+  },
+  {
+    "w": "VESPER",
+    "p": "NOUN",
+    "m": "Evening prayer in a church"
+  },
+  {
+    "w": "MATINS",
+    "p": "NOUN",
+    "m": "Morning prayers in a church"
+  },
+  {
+    "w": "DEVOTEE",
+    "p": "NOUN",
+    "m": "A strong admirer or one who is an enthusiastic follower of a religion"
+  },
+  {
+    "w": "HERITAGE",
+    "p": "NOUN",
+    "m": "The traditions, qualities and culture of a country that have existed for a long time"
+  },
+  {
+    "w": "CATHEDRAL",
+    "p": "NOUN",
+    "m": "A large church"
+  },
+  {
+    "w": "CHAPEL",
+    "p": "NOUN",
+    "m": "A small church"
+  },
+  {
+    "w": "RITUAL",
+    "p": "NOUN",
+    "m": "A way of doing something in which the action is done in the same way every time"
+  },
+  {
+    "w": "PILGRIMAGE",
+    "p": "NOUN",
+    "m": "A long journey that a person makes to visit a religious place"
+  },
+  {
+    "w": "PILGRIM",
+    "p": "NOUN",
+    "m": "A person who travels a long distance to visit a religious place"
+  },
+  {
+    "w": "SANCTUM SANCTORUM",
+    "p": "NOUN",
+    "m": "The innermost part of a temple where the deity is placed"
+  },
+  {
+    "w": "STATUE",
+    "p": "NOUN",
+    "m": "A figure of a person or an animal that is made of stone or metal"
+  },
+  {
+    "w": "IDOL",
+    "p": "NOUN",
+    "m": "A statue that people treat as a god"
+  },
+  {
+    "w": "IDOLATRY",
+    "p": "NOUN",
+    "m": "Worship of idols"
+  },
+  {
+    "w": "BLASPHEMY / SACRILEGE / PROFANITY",
+    "p": "NOUN",
+    "m": "Writing or speaking about god in a way that shows disrespect"
+  },
+  {
+    "w": "PROPAGATE",
+    "p": "VERB",
+    "m": "To communicate ideas or beliefs in order to make others attracted to them"
+  },
+  {
+    "w": "PROPHET",
+    "p": "NOUN",
+    "m": "A person who is sent by god to teach people and give them messages"
+  },
+  {
+    "w": "PRIEST",
+    "p": "NOUN",
+    "m": "A person who performs religious ceremonies"
+  },
+  {
+    "w": "SEER",
+    "p": "NOUN",
+    "m": "A person who claims to predict what will happen in future"
+  },
+  {
+    "w": "SACRED / HOLY",
+    "p": "ADJ",
+    "m": "Sacred and connected with god or religion"
+  },
+  {
+    "w": "TESTAMENT",
+    "p": "NOUN",
+    "m": "A statement of belief"
+  },
+  {
+    "w": "CONGREGATION",
+    "p": "NOUN",
+    "m": "A religious meeting"
+  },
+  {
+    "w": "ABBEY",
+    "p": "NOUN",
+    "m": "A large church together with a group of buildings where religious communities of monks or nuns live"
+  },
+  {
+    "w": "ICONOMACHY",
+    "p": "NOUN",
+    "m": "Hostility to the worship of images or icons"
+  },
+  {
+    "w": "PEW",
+    "p": "NOUN",
+    "m": "One of the long wooden seats in a church"
+  },
+  {
+    "w": "SERMON",
+    "p": "NOUN",
+    "m": "A speech on a religious or moral subject that is given as a part of service in Church"
+  },
+  {
+    "w": "APOSTATE",
+    "p": "NOUN",
+    "m": "A disloyal person who betrays or deserts his religion, political party or friends; turncoat, deserter"
+  },
+  {
+    "w": "PAGAN",
+    "p": "NOUN",
+    "m": "One who does not believe in any popular religion"
+  },
+  {
+    "w": "MAUSOLEUM",
+    "p": "NOUN",
+    "m": "A very expensive and elaborately built tomb"
   }
 ]

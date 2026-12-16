@@ -1,0 +1,397 @@
+[
+  {
+    "w": "AB ANTIQUO",
+    "p": "FOREIGN",
+    "m": "From olden time"
+  },
+  {
+    "w": "AB INITIO",
+    "p": "FOREIGN",
+    "m": "From the beginning"
+  },
+  {
+    "w": "AB ORIGINE",
+    "p": "FOREIGN",
+    "m": "From the very beginning"
+  },
+  {
+    "w": "AD HOC",
+    "p": "FOREIGN",
+    "m": "For a particular purpose as necessary"
+  },
+  {
+    "w": "AD INTERIM",
+    "p": "FOREIGN",
+    "m": "For the meantime"
+  },
+  {
+    "w": "AD LIBITUM",
+    "p": "FOREIGN",
+    "m": "At one's pleasure or as much as necessary"
+  },
+  {
+    "w": "AD REFERENDUM",
+    "p": "FOREIGN",
+    "m": "Subject to agreement by others and finalisation of details"
+  },
+  {
+    "w": "ADDENDUM",
+    "p": "FOREIGN",
+    "m": "An appendix, a thing or things added"
+  },
+  {
+    "w": "ALMA MATER",
+    "p": "FOREIGN",
+    "m": "The school from which one studies"
+  },
+  {
+    "w": "AMICUS CURIAE",
+    "p": "FOREIGN",
+    "m": "Friend of the court in any judicial proceeding"
+  },
+  {
+    "w": "ANNO DOMINI (AD)",
+    "p": "FOREIGN",
+    "m": "In the Christian era"
+  },
+  {
+    "w": "ARBITRIUM",
+    "p": "FOREIGN",
+    "m": "The power to decide"
+  },
+  {
+    "w": "AVANTE-GARDE",
+    "p": "FOREIGN",
+    "m": "Of relating to innovative group"
+  },
+  {
+    "w": "BEFORE CHRIST",
+    "p": "FOREIGN",
+    "m": "Before the birth of Christ"
+  },
+  {
+    "w": "BIENNIUM",
+    "p": "FOREIGN",
+    "m": "Period of two years"
+  },
+  {
+    "w": "BON VOYAGE",
+    "p": "FOREIGN",
+    "m": "An organized expression of goodwill at the start of a trip or a new venture"
+  },
+  {
+    "w": "BOURGEOISIE",
+    "p": "FOREIGN",
+    "m": "Middle class"
+  },
+  {
+    "w": "CIRCA",
+    "p": "FOREIGN",
+    "m": "About, approximately"
+  },
+  {
+    "w": "COIFFEUR",
+    "p": "FOREIGN",
+    "m": "Hair dresser"
+  },
+  {
+    "w": "COUTURIER",
+    "p": "FOREIGN",
+    "m": "A person or business that designs dress for women"
+  },
+  {
+    "w": "DE DIE IN DIEM",
+    "p": "FOREIGN",
+    "m": "From day to day"
+  },
+  {
+    "w": "DE FACTO",
+    "p": "FOREIGN",
+    "m": "Really, or in fact"
+  },
+  {
+    "w": "DE TOUR",
+    "p": "FOREIGN",
+    "m": "Indirect way"
+  },
+  {
+    "w": "DEBUT",
+    "p": "FOREIGN",
+    "m": "First appearance on stage"
+  },
+  {
+    "w": "DEBUTANT",
+    "p": "FOREIGN",
+    "m": "One who makes first appearance (male), Debutante (female)"
+  },
+  {
+    "w": "DETENU",
+    "p": "FOREIGN",
+    "m": "A prisoner"
+  },
+  {
+    "w": "DE DICTO",
+    "p": "FOREIGN",
+    "m": "About what is said"
+  },
+  {
+    "w": "EMERITUS",
+    "p": "FOREIGN",
+    "m": "Retired with an honorary title from office"
+  },
+  {
+    "w": "EN BANC",
+    "p": "FOREIGN",
+    "m": "In full court (with all judges)"
+  },
+  {
+    "w": "EN BLOC",
+    "p": "FOREIGN",
+    "m": "All together"
+  },
+  {
+    "w": "EN MASSE",
+    "p": "FOREIGN",
+    "m": "All together or in a large number"
+  },
+  {
+    "w": "EN ROUTE",
+    "p": "FOREIGN",
+    "m": "On the way"
+  },
+  {
+    "w": "ENTENTE",
+    "p": "FOREIGN",
+    "m": "A friendly understanding between two or more countries"
+  },
+  {
+    "w": "ESPOUSE",
+    "p": "FOREIGN",
+    "m": "To marry, adopt or support"
+  },
+  {
+    "w": "EX GRATIA",
+    "p": "FOREIGN",
+    "m": "As a matter of grace or favour and not compelled by legal right"
+  },
+  {
+    "w": "EX OFFICIO",
+    "p": "FOREIGN",
+    "m": "By virtue of his office"
+  },
+  {
+    "w": "FAUX PAS",
+    "p": "FOREIGN",
+    "m": "A blunder in etiquette or social behaviour"
+  },
+  {
+    "w": "FORTE",
+    "p": "FOREIGN",
+    "m": "A person's special talent or one's strong point"
+  },
+  {
+    "w": "GENRE",
+    "p": "FOREIGN",
+    "m": "A particular type of literature, art or style"
+  },
+  {
+    "w": "GRATIS",
+    "p": "FOREIGN",
+    "m": "Free of charge"
+  },
+  {
+    "w": "HOMO SAPIENS",
+    "p": "FOREIGN",
+    "m": "Human Beings"
+  },
+  {
+    "w": "IMPASSE",
+    "p": "FOREIGN",
+    "m": "Deadlock"
+  },
+  {
+    "w": "IMPROMPTU",
+    "p": "FOREIGN",
+    "m": "Without preparation"
+  },
+  {
+    "w": "IN TOTO",
+    "p": "FOREIGN",
+    "m": "Entirely, in complete"
+  },
+  {
+    "w": "IPSO FACTO",
+    "p": "FOREIGN",
+    "m": "Because of the fact"
+  },
+  {
+    "w": "LAISSEZ-FAIRE",
+    "p": "FOREIGN",
+    "m": "Free from government control or interference"
+  },
+  {
+    "w": "LINGUA FRANCA",
+    "p": "FOREIGN",
+    "m": "Common language for people speaking different languages"
+  },
+  {
+    "w": "MALA FIDE",
+    "p": "FOREIGN",
+    "m": "Carried out in bad faith, treacherously"
+  },
+  {
+    "w": "MODUS OPERANDI",
+    "p": "FOREIGN",
+    "m": "Method of doing something that is typical of person or group"
+  },
+  {
+    "w": "NEXUS",
+    "p": "FOREIGN",
+    "m": "Bond, link, connection"
+  },
+  {
+    "w": "PAROLE",
+    "p": "FOREIGN",
+    "m": "Persuasion that is given to a prisoner to leave prison early on the condition that he/she behaves well"
+  },
+  {
+    "w": "PENCHANT",
+    "p": "FOREIGN",
+    "m": "That you like very much to do"
+  },
+  {
+    "w": "PER CENTUM",
+    "p": "FOREIGN",
+    "m": "Per hundred"
+  },
+  {
+    "w": "PERSONA NON GRATA",
+    "p": "FOREIGN",
+    "m": "A person not acceptable"
+  },
+  {
+    "w": "PRIMA FACIE",
+    "p": "FOREIGN",
+    "m": "Based on what appears to be true at first sight"
+  },
+  {
+    "w": "PRO FORMA",
+    "p": "FOREIGN",
+    "m": "Done or existing as usual or required to show the standard method"
+  },
+  {
+    "w": "PROTEGE",
+    "p": "FOREIGN",
+    "m": "A young person who is trained or helped for their career or personality development by others"
+  },
+  {
+    "w": "QUANTUM SUFFICIT",
+    "p": "FOREIGN",
+    "m": "A sufficient quantity"
+  },
+  {
+    "w": "R.S.V.P.",
+    "p": "FOREIGN",
+    "m": "The acronym of a French phrase which means reply if you please"
+  },
+  {
+    "w": "RENDEZVOUS",
+    "p": "FOREIGN",
+    "m": "A meeting with someone that is arranged for a particular time and place and that is often secret"
+  },
+  {
+    "w": "SANGFROID",
+    "p": "FOREIGN",
+    "m": "The ability to stay calm in difficult and trying condition, composure, equanimity"
+  },
+  {
+    "w": "SINE DIE",
+    "p": "FOREIGN",
+    "m": "For an indefinite period"
+  },
+  {
+    "w": "SINE QUO NON",
+    "p": "FOREIGN",
+    "m": "Indispensable / Something that is absolutely needed"
+  },
+  {
+    "w": "STATUS QUO",
+    "p": "FOREIGN",
+    "m": "The current situation"
+  },
+  {
+    "w": "SUB JUDICE",
+    "p": "FOREIGN",
+    "m": "Not yet judicially decided"
+  },
+  {
+    "w": "SUO MOTO",
+    "p": "FOREIGN",
+    "m": "On its own motion"
+  },
+  {
+    "w": "SUBPOENA",
+    "p": "FOREIGN",
+    "m": "Summons"
+  },
+  {
+    "w": "TETE-A-TETE",
+    "p": "FOREIGN",
+    "m": "Private talk"
+  },
+  {
+    "w": "TOUR DE FORCE",
+    "p": "FOREIGN",
+    "m": "An achievement that has been accomplished with great skill"
+  },
+  {
+    "w": "UBIQUE",
+    "p": "FOREIGN",
+    "m": "Everywhere"
+  },
+  {
+    "w": "ULTRA VIRES",
+    "p": "FOREIGN",
+    "m": "Beyond one's authority"
+  },
+  {
+    "w": "VENDETTA",
+    "p": "FOREIGN",
+    "m": "Long drawn feud"
+  },
+  {
+    "w": "VERBATIM",
+    "p": "FOREIGN",
+    "m": "Word for word"
+  },
+  {
+    "w": "VERSUS",
+    "p": "FOREIGN",
+    "m": "Against"
+  },
+  {
+    "w": "VIA",
+    "p": "FOREIGN",
+    "m": "By way of"
+  },
+  {
+    "w": "VICE VERSA",
+    "p": "FOREIGN",
+    "m": "The order being reversed"
+  },
+  {
+    "w": "VIS-A-VIS",
+    "p": "FOREIGN",
+    "m": "In relation to someone or something"
+  },
+  {
+    "w": "VIVA VOCE",
+    "p": "FOREIGN",
+    "m": "By oral testimony"
+  },
+  {
+    "w": "VIZ",
+    "p": "FOREIGN",
+    "m": "Namely, that is to say"
+  }
+]

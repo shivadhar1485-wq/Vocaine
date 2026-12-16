@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Vocab Book Mastery Module</title>
+    <style>
+        :root {
+            --bg: #0c1214;
+            --card-bg: #162024;
+            --panel-bg: #10181b;
+            --border: #26363d;
+            --text: #e6f0f2;
+            --text-light: #8ca3ab;
+            --primary: #0d9488;
+            --primary-dark: #0f766e;
+            --accent: #f59e0b;
+            --cyan: #38bdf8;
+            --correct: #10b981;
+            --wrong: #f43f5e;
+            --warn: #fbbf24;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            touch-action: manipulation;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: var(--panel-bg);
+            padding: 5px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            width: 100%;
+            max-width: 580px;
+            border: 1px solid var(--border);
+            gap: 4px;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 11px 6px;
+            border: none;
+            background: none;
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-light);
+            cursor: pointer;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        .tab-btn.active {
+            background: var(--card-bg);
+            color: var(--accent);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+        }
+
+        .view-panel {
+            display: none;
+            width: 100%;
+            max-width: 580px;
+        }
+        .view-panel.active {
+            display: block;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 16px 13px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+            text-align: center;
+            border: 1px solid var(--border);
+        }
+
+        .controls-container {
+            margin-bottom: 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .direction-toggle {
+            display: flex;
+            width: 97%;
+            margin: 0 auto;
+            background: var(--panel-bg);
+            padding: 4px;
+            border-radius: 6px;
+            border: 2px solid var(--border);
+        }
+        .dir-btn {
+            flex: 1;
+            padding: 7px 6px;
+            border: none;
+            background: none;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        .dir-btn.active {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .blind-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 97%;
+            margin: 0 auto;
+            background: var(--panel-bg);
+            padding: 7px 11px;
+            border-radius: 6px;
+            border: 2px solid var(--border);
+            font-size: 0.82rem;
+            color: var(--text-light);
+        }
+        .blind-row span strong { color: var(--text); }
+
+        .learn-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 7px;
+            width: 97%;
+            margin: 0 auto;
+        }
+        .learn-row select {
+            flex: 1;
+            margin: 0;
+            width: auto;
+        }
+
+        select, input[type="text"], input[type="password"], textarea {
+            width: 97%;
+            padding: 9px 10px;
+            font-size: 0.89rem;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            outline: none;
+            background: var(--panel-bg);
+            color: var(--text);
+            margin: 0 auto;
+            font-family: inherit;
+        }
+        select { text-align: center; }
+        textarea {
+            text-align: left;
+            resize: vertical;
+            min-height: 110px;
+            line-height: 1.4;
+            font-size: 0.82rem;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--accent);
+        }
+
+        .drone-container {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.81rem;
+            font-weight: 600;
+            color: var(--text-light);
+            background: var(--panel-bg);
+            padding: 7px 9px;
+            border-radius: 6px;
+            border: 2px solid var(--border);
+            white-space: nowrap;
+        }
+        .rate-btn {
+            background: #1a282d;
+            border: 1px solid var(--border);
+            color: var(--cyan);
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 3px 6px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 36px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: var(--bg);
+            transition: .3s;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+        }
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 13px; width: 13px;
+            left: 3px; bottom: 2.5px;
+            background-color: var(--text-light);
+            transition: .3s;
+            border-radius: 50%;
+        }
+        input:checked + .slider {
+            background-color: var(--primary-dark);
+            border-color: var(--primary);
+        }
+        input:checked + .slider:before {
+            transform: translateX(16px);
+            background-color: var(--accent);
+        }
+
+        /* MULTI-CHAPTER CHECKBOX DRAWER IN TEST MODE */
+        .multi-select-container {
+            width: 97%;
+            margin: 0 auto;
+            background: var(--panel-bg);
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            padding: 9px;
+            text-align: left;
+        }
+        .multi-select-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 5px;
+            margin-bottom: 7px;
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+        .toggle-all-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0;
+        }
+        .checkbox-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+            max-height: 135px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.78rem;
+            cursor: pointer;
+            color: var(--text);
+            user-select: none;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .checkbox-label input {
+            accent-color: var(--primary);
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+        }
+
+        /* PAGINATION & LIST */
+        .chunk-bar {
+            width: 97%;
+            margin: 0 auto 7px auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+        }
+        .chunk-nav-btn {
+            background: var(--panel-bg);
+            border: 1px solid var(--border);
+            color: var(--cyan);
+            padding: 6px 10px;
+            border-radius: 5px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .chunk-nav-btn:disabled { opacity: 0.35; cursor: default; }
+
+        .list-meta-bar {
+            width: 97%;
+            margin: 0 auto 6px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.77rem;
+            color: var(--text-light);
+        }
+        .vocab-list-container {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 55vh;
+            overflow-y: auto;
+            width: 97%;
+            margin: 0 auto;
+            padding-right: 2px;
+        }
+        .vocab-item {
+            background: var(--panel-bg);
+            padding: 10px 12px;
+            border-radius: 7px;
+            border: 1px solid var(--border);
+            text-align: left;
+        }
+        .vocab-item.speaking-highlight {
+            background: #193238;
+            border-color: var(--accent);
+        }
+        .vocab-item-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 4px;
+        }
+        .vocab-title-group {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .serial-num {
+            font-size: 0.74rem;
+            color: var(--text-light);
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+        }
+        .vocab-word {
+            color: var(--accent);
+            font-size: 1.02rem;
+            font-weight: 700;
+        }
+        .pos-badge {
+            font-size: 0.65rem;
+            color: var(--text-light);
+            border: 1px solid var(--border);
+            padding: 1px 5px;
+            border-radius: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        .vocab-tag {
+            font-size: 0.66rem;
+            text-transform: uppercase;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background: #1c2b30;
+            color: var(--cyan);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .del-item-btn {
+            background: rgba(244, 63, 94, 0.12);
+            border: 1px solid rgba(244, 63, 94, 0.35);
+            color: var(--wrong);
+            width: 22px;
+            height: 22px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            line-height: 1;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .vocab-meaning {
+            font-size: 0.9rem;
+            color: var(--text);
+            line-height: 1.35;
+        }
+        .pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-top: 6px;
+            align-items: center;
+        }
+        .pill-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-right: 2px;
+        }
+        .syn-pill {
+            font-size: 0.74rem;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            color: var(--correct);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        .ant-pill {
+            font-size: 0.74rem;
+            background: rgba(244, 63, 94, 0.12);
+            border: 1px solid rgba(244, 63, 94, 0.35);
+            color: var(--wrong);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        .cluster-member {
+            padding: 5px 0;
+            border-top: 1px dashed var(--border);
+        }
+        .cluster-member:first-of-type {
+            border-top: none;
+            padding-top: 2px;
+        }
+
+        /* TEST VIEW */
+        .prompt-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-height: 22px;
+        }
+        #type-indicator {
+            font-size: 0.76rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1.1px;
+            font-weight: 700;
+        }
+        .audio-replay-btn {
+            background: var(--panel-bg);
+            border: 1px solid var(--border);
+            color: var(--cyan);
+            border-radius: 5px;
+            padding: 3px 8px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        #question {
+            font-size: 1.3rem;
+            margin: 10px auto 6px auto;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.35;
+            width: 97%;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #question.word-mode {
+            font-size: 1.85rem;
+            letter-spacing: 0.8px;
+            color: var(--cyan);
+        }
+        #sub-hint {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            min-height: 18px;
+            margin-bottom: 10px;
+        }
+
+        .mcq-grid {
+            width: 97%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+        .mcq-btn {
+            width: 100%;
+            text-align: left;
+            background: var(--panel-bg);
+            border: 1.5px solid var(--border);
+            color: var(--text);
+            padding: 11px 12px;
+            border-radius: 7px;
+            font-size: 0.91rem;
+            line-height: 1.35;
+            cursor: pointer;
+        }
+        .mcq-btn.selected {
+            border-color: var(--accent);
+            background: #1f2e33;
+            color: var(--accent);
+            font-weight: 600;
+        }
+        .mcq-btn.reveal-correct {
+            border-color: var(--correct);
+            background: rgba(16, 185, 129, 0.16);
+            color: var(--correct);
+        }
+        .mcq-btn.reveal-wrong {
+            border-color: var(--wrong);
+            background: rgba(244, 63, 94, 0.16);
+            color: var(--wrong);
+        }
+
+        .native-input-wrap {
+            width: 97%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        #vocab-answer-input {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.18rem;
+            font-weight: 700;
+            letter-spacing: 1.1px;
+            text-align: center;
+            text-transform: uppercase;
+            background: var(--panel-bg);
+            border: 2px solid var(--primary);
+            border-radius: 7px;
+            color: var(--accent);
+        }
+        .hint-strip {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+        .hint-pill {
+            font-size: 0.82rem;
+            color: var(--cyan);
+            font-weight: 700;
+            letter-spacing: 1.3px;
+        }
+        .util-btn {
+            background: #131e22;
+            border: 1px solid var(--border);
+            color: var(--cyan);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 6px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button.action-btn {
+            margin-top: 10px;
+            padding: 12px 14px;
+            font-size: 0.96rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 97%;
+            font-weight: 700;
+            box-shadow: 0 4px 10px rgba(13, 148, 136, 0.28);
+        }
+        button.action-btn:active { background-color: var(--primary-dark); }
+        button.action-btn.secondary {
+            background-color: var(--panel-bg);
+            border: 1.5px solid var(--border);
+            color: var(--text);
+            box-shadow: none;
+        }
+
+        #feedback {
+            margin-top: 11px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            min-height: 22px;
+            line-height: 1.4;
+        }
+        .correct { color: var(--correct); }
+        .slow { color: var(--warn); }
+        .wrong { color: var(--wrong); }
+
+        #stats {
+            margin-top: 13px;
+            font-size: 0.77rem;
+            color: var(--text-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border);
+            padding-top: 10px;
+            width: 97%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .reset-btn {
+            background: none;
+            border: 1px solid var(--border);
+            color: var(--text-light);
+            font-size: 0.73rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* GITHUB IMPORTER & PREVIEW */
+        .bank-section {
+            text-align: left;
+            width: 97%;
+            margin: 0 auto 12px auto;
+        }
+        .bank-label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+        .bank-sub {
+            font-size: 0.77rem;
+            color: var(--text-light);
+            margin-bottom: 7px;
+            line-height: 1.35;
+        }
+        .btn-row {
+            display: flex;
+            gap: 7px;
+            width: 100%;
+            margin-top: 8px;
+        }
+        .btn-row .action-btn {
+            margin-top: 0;
+            flex: 1;
+            font-size: 0.86rem;
+            padding: 10px 6px;
+        }
+        .preview-box {
+            background: var(--panel-bg);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 8px;
+            margin-top: 8px;
+            font-size: 0.78rem;
+            max-height: 145px;
+            overflow-y: auto;
+        }
+        .preview-row {
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .preview-row:last-child { border-bottom: none; }
+        #sync-status {
+            margin-top: 8px;
+            font-size: 0.82rem;
+            color: var(--cyan);
+            font-weight: 600;
+            min-height: 18px;
+            line-height: 1.35;
+        }
+
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+
+<div class="nav-tabs">
+    <button class="tab-btn active" onclick="switchView('learn')">Book (40 Ch)</button>
+    <button class="tab-btn" onclick="switchView('test')">Test</button>
+    <button class="tab-btn" onclick="switchView('bank')">GitHub Sync</button>
+</div>
+
+<!-- ================= LEARN MODE (40 CHAPTERS + CH.14 SUB-BLOCKS + CH.39/40 RENDERERS) ================= -->
+<div id="learn-view" class="view-panel active">
+    <div class="card">
+        <div class="controls-container">
+            <select id="learn-chapter-select" onchange="handleLearnChapterChange()"></select>
+
+            <div class="learn-row">
+                <select id="learn-subtopic-select" class="hidden" onchange="resetPageAndRender()"></select>
+
+                <select id="learn-pos-select" onchange="resetPageAndRender()">
+                    <option value="ALL">All POS</option>
+                    <option value="NOUN">Nouns</option>
+                    <option value="ADJ">Adjectives</option>
+                    <option value="VERB">Verbs</option>
+                    <option value="IDIOM">Idioms</option>
+                    <option value="FOREIGN">Foreign Words</option>
+                </select>
+
+                <div class="drone-container">
+                    <span>Drone</span>
+                    <button type="button" class="rate-btn" id="drone-rate-btn" onclick="cycleDroneRate()">1.0x</button>
+                    <label class="switch">
+                        <input type="checkbox" id="drone-audio-toggle" onchange="toggleDroneAudio()">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="learn-row">
+                <select id="learn-filter-select" onchange="resetPageAndRender()">
+                    <option value="book">Book Serial Order</option>
+                    <option value="az">Alphabetical (A → Z)</option>
+                    <option value="weak">Weak Pool Only</option>
+                </select>
+                <input type="text" id="learn-search" placeholder="Search word or meaning..." oninput="resetPageAndRender()" style="flex: 1.4; width: auto; margin: 0;">
+            </div>
+        </div>
+
+        <div id="chunk-bar" class="chunk-bar hidden">
+            <button type="button" class="chunk-nav-btn" id="prev-chunk-btn" onclick="changePage(-1)">◀ Prev 100</button>
+            <select id="chunk-select" onchange="jumpToPage(this.value)" style="flex: 1; margin: 0; width: auto;"></select>
+            <button type="button" class="chunk-nav-btn" id="next-chunk-btn" onclick="changePage(1)">Next 100 ▶</button>
+        </div>
+
+        <div class="list-meta-bar">
+            <span id="visible-count-label">Showing 0 entries</span>
+            <span id="loaded-chapters-badge">0 chapters loaded</span>
+        </div>
+
+        <div class="vocab-list-container" id="learn-list"></div>
+    </div>
+</div>
+
+<!-- ================= TEST MODE (SURGICAL CHAPTERS OR FULL-BOOK RANDOM + EXAM MCQ / TYPED) ================= -->
+<div id="test-view" class="view-panel">
+    <div class="card">
+        <div class="controls-container">
+            <div class="learn-row">
+                <div class="direction-toggle" style="width: 100%;">
+                    <button class="dir-btn active" data-mode="mcq" onclick="setAnswerInputMode('mcq')">Exam MCQ</button>
+                    <button class="dir-btn" data-mode="typed" onclick="setAnswerInputMode('typed')">Typed Recall</button>
+                </div>
+
+                <div class="direction-toggle" style="width: 100%;">
+                    <button class="dir-btn active" data-dir="reverse" onclick="setTestDirection('reverse')">Reverse</button>
+                    <button class="dir-btn" data-dir="mixed" onclick="setTestDirection('mixed')">Mixed</button>
+                    <button class="dir-btn" data-dir="forward" onclick="setTestDirection('forward')">Forward</button>
+                </div>
+            </div>
+
+            <div class="learn-row">
+                <select id="test-scope-select" onchange="handleTestScopeChange()">
+                    <option value="all">Full-Book Random (All Loaded Chapters)</option>
+                    <option value="single">Single Chapter / Sub-Block (Surgical)</option>
+                    <option value="custom">Custom Multi-Chapter Selection</option>
+                </select>
+            </div>
+
+            <!-- Single Chapter + Sub-Block Picker -->
+            <div id="test-single-box" class="learn-row hidden">
+                <select id="test-chapter-select" onchange="handleTestSingleChapterChange()"></select>
+                <select id="test-subtopic-select" class="hidden" onchange="nextQuestion()"></select>
+            </div>
+
+            <!-- Custom Multi-Chapter Checkboxes -->
+            <div id="test-multi-box" class="multi-select-container hidden">
+                <div class="multi-select-header">
+                    <span>Select Chapters to Mix:</span>
+                    <button type="button" class="toggle-all-btn" id="toggle-all-ch-btn" onclick="toggleAllTestChapters()">Deselect All</button>
+                </div>
+                <div class="checkbox-grid" id="test-chapter-checkboxes"></div>
+            </div>
+
+            <div id="blind-toggle-row" class="blind-row">
+                <span><strong>Audio-Only</strong> (Hide prompt &amp; listen)</span>
+                <label class="switch">
+                    <input type="checkbox" id="blind-mode-toggle" onchange="nextQuestion()">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border); margin-bottom: 10px;">
+
+        <div class="prompt-header">
+            <span id="type-indicator">Loading...</span>
+            <button type="button" class="audio-replay-btn" onclick="speakPrompt()">🔊 Speak</button>
+        </div>
+        <div id="question">?</div>
+        <div id="sub-hint"></div>
+
+        <!-- Exam MCQ Area -->
+        <div id="mcq-input-area" class="mcq-grid"></div>
+
+        <!-- Typed Recall Area -->
+        <div id="native-input-area" class="native-input-wrap hidden">
+            <input
+                type="text"
+                id="vocab-answer-input"
+                placeholder="Type exact word or phrase..."
+                autocomplete="new-password"
+                autocorrect="off"
+                autocapitalize="characters"
+                spellcheck="false"
+                enterkeyhint="done"
+                onkeydown="handleInputKeydown(event)"
+            >
+            <div class="hint-strip">
+                <span id="letter-mask-hint" class="hint-pill"></span>
+                <button type="button" class="util-btn" onclick="revealNextLetterHint()">+1 Letter Hint</button>
+            </div>
+        </div>
+
+        <button id="submit-btn" class="action-btn" onclick="checkAnswer()">Submit</button>
+        <div id="feedback"></div>
+
+        <div id="stats">
+            <span>Unseen: <span id="deck-remaining">0</span></span>
+            <span>Weak Pool: <span id="pool-size">0</span></span>
+            <button type="button" class="reset-btn" onclick="resetProgress()">Reset Weights</button>
+        </div>
+    </div>
+</div>
+
+<!-- ================= GITHUB CHAPTER IMPORTER & AUTO-COMMIT ================= -->
+<div id="bank-view" class="view-panel">
+    <div class="card">
+        <div class="bank-section">
+            <label class="bank-label">1. Target Book Chapter</label>
+            <select id="import-chapter-select" style="width: 100%; margin-bottom: 6px;" onchange="handleImportChapterChange()"></select>
+            <select id="import-subtopic-select" class="hidden" style="width: 100%;"></select>
+        </div>
+
+        <div class="bank-section">
+            <label class="bank-label">2. Paste Extracted Chapter JSON (One Page at a Time)</label>
+            <div class="bank-sub">Paste the JSON array extracted from your page photo. Hindi characters are automatically stripped and duplicates are skipped.</div>
+            <textarea id="json-paste-box" placeholder='[{"w":"ABATTOIR","p":"NOUN","m":"A place where animals are slaughtered"}]'></textarea>
+            <div class="btn-row">
+                <button type="button" class="action-btn secondary" onclick="previewPastedJson()">1. Validate &amp; Preview</button>
+                <button type="button" class="action-btn" onclick="commitChapterToGitHub()">2. Append &amp; Commit to GitHub</button>
+            </div>
+            <div id="preview-box" class="preview-box hidden"></div>
+            <div id="sync-status"></div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border); margin: 12px 0;">
+
+        <div class="bank-section">
+            <label class="bank-label">3. GitHub Repository Credentials (Stored Locally on Device)</label>
+            <div class="bank-sub">Fine-grained PAT scoped strictly to your vocab repo with <code>Contents: Read &amp; write</code>. Never uploaded anywhere except <code>api.github.com</code>.</div>
+            <div class="learn-row" style="width: 100%; margin-bottom: 6px;">
+                <input type="text" id="gh-repo-input" placeholder="username/repo-name" style="margin: 0;">
+                <input type="text" id="gh-branch-input" placeholder="main" value="main" style="max-width: 90px; margin: 0;">
+            </div>
+            <div class="learn-row" style="width: 100%;">
+                <input type="password" id="gh-token-input" placeholder="github_pat_..." style="margin: 0;">
+                <button type="button" class="action-btn secondary" style="width: auto; margin: 0; padding: 9px 14px;" onclick="saveGitHubCreds()">Save</button>
+            </div>
+        </div>
+
+        <div id="stats" style="margin-top: 10px;">
+            <span>Total Entries: <span id="total-bank-count">0</span></span>
+            <button type="button" class="reset-btn" onclick="downloadCurrentChapterJson()">Download Chapter JSON</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ================= 40-CHAPTER BOOK MANIFEST (PP. 1–406) =================
+    const CHAPTER_MANIFEST = [
+        { code: "Ch-01", title: "Ch-01: Visual Vocab (pp. 1–16)", file: "data/ch-01-visual.json", defaultPos: "NOUN" },
+        { code: "Ch-02", title: "Ch-02: Vocabularies From Root (pp. 17–45)", file: "data/ch-02-roots.json", defaultPos: "ADJ" },
+        { code: "Ch-03", title: "Ch-03: Root 'Logy' (pp. 46–52)", file: "data/ch-03-logy.json", defaultPos: "NOUN" },
+        { code: "Ch-04", title: "Ch-04: Root 'Graphy' (pp. 53–54)", file: "data/ch-04-graphy.json", defaultPos: "NOUN" },
+        { code: "Ch-05", title: "Ch-05: Root 'Philia' (pp. 55–57)", file: "data/ch-05-philia.json", defaultPos: "NOUN" },
+        { code: "Ch-06", title: "Ch-06: Root 'Phobia' (pp. 58–60)", file: "data/ch-06-phobia.json", defaultPos: "NOUN" },
+        { code: "Ch-07", title: "Ch-07: Root 'Mania' (pp. 61–64)", file: "data/ch-07-mania.json", defaultPos: "NOUN" },
+        { code: "Ch-08", title: "Ch-08: Root 'Cracy & Archy' (pp. 65–67)", file: "data/ch-08-cracy.json", defaultPos: "NOUN" },
+        { code: "Ch-09", title: "Ch-09: Root 'Cide' (pp. 68–69)", file: "data/ch-09-cide.json", defaultPos: "NOUN" },
+        { code: "Ch-10", title: "Ch-10: Root 'Culture' (p. 70)", file: "data/ch-10-culture.json", defaultPos: "NOUN" },
+        { code: "Ch-11", title: "Ch-11: Root 'Latry' (pp. 71–72)", file: "data/ch-11-latry.json", defaultPos: "NOUN" },
+        { code: "Ch-12", title: "Ch-12: Root 'Theo' (p. 73)", file: "data/ch-12-theo.json", defaultPos: "NOUN" },
+        { code: "Ch-13", title: "Ch-13: One Word Substitution (pp. 74–141)", file: "data/ch-13-ows.json", defaultPos: "NOUN" },
+        { code: "Ch-14", title: "Ch-14: Idioms & Phrases (pp. 142–240)", file: "data/ch-14-idioms.json", defaultPos: "IDIOM" },
+        { code: "Ch-15", title: "Ch-15: Vocab & Idioms in Articles (pp. 241–268)", file: "data/ch-15-articles.json", defaultPos: "IDIOM" },
+        { code: "Ch-16", title: "Ch-16: Simile (p. 269)", file: "data/ch-16-simile.json", defaultPos: "IDIOM" },
+        { code: "Ch-17", title: "Ch-17: Commonly Used Foreign Words (pp. 270–273)", file: "data/ch-17-foreign.json", defaultPos: "FOREIGN" },
+        { code: "Ch-18", title: "Ch-18: Words Related to Worship (pp. 274–276)", file: "data/ch-18-worship.json", defaultPos: "NOUN" },
+        { code: "Ch-19", title: "Ch-19: Food Habit (p. 277)", file: "data/ch-19-food.json", defaultPos: "NOUN" },
+        { code: "Ch-20", title: "Ch-20: Offspring & Age Group (pp. 278–279)", file: "data/ch-20-offspring.json", defaultPos: "NOUN" },
+        { code: "Ch-21", title: "Ch-21: Instruments (pp. 280–281)", file: "data/ch-21-instruments.json", defaultPos: "NOUN" },
+        { code: "Ch-22", title: "Ch-22: Name of Places (pp. 282–284)", file: "data/ch-22-places.json", defaultPos: "NOUN" },
+        { code: "Ch-23", title: "Ch-23: Figure of Speech (pp. 285–286)", file: "data/ch-23-figures.json", defaultPos: "NOUN" },
+        { code: "Ch-24", title: "Ch-24: Literature, Speech & Works (pp. 287–288)", file: "data/ch-24-literature.json", defaultPos: "NOUN" },
+        { code: "Ch-25", title: "Ch-25: Life & Death (p. 289)", file: "data/ch-25-lifedeath.json", defaultPos: "NOUN" },
+        { code: "Ch-26", title: "Ch-26: Geography (pp. 290–294)", file: "data/ch-26-geography.json", defaultPos: "NOUN" },
+        { code: "Ch-27", title: "Ch-27: History (pp. 295–296)", file: "data/ch-27-history.json", defaultPos: "NOUN" },
+        { code: "Ch-28", title: "Ch-28: Biology (pp. 297–299)", file: "data/ch-28-biology.json", defaultPos: "NOUN" },
+        { code: "Ch-29", title: "Ch-29: Physics (p. 300)", file: "data/ch-29-physics.json", defaultPos: "NOUN" },
+        { code: "Ch-30", title: "Ch-30: Chemistry (pp. 301–302)", file: "data/ch-30-chemistry.json", defaultPos: "NOUN" },
+        { code: "Ch-31", title: "Ch-31: Animal Traits (p. 303)", file: "data/ch-31-animal-traits.json", defaultPos: "ADJ" },
+        { code: "Ch-32", title: "Ch-32: Personality Traits (pp. 304–306)", file: "data/ch-32-personality.json", defaultPos: "ADJ" },
+        { code: "Ch-33", title: "Ch-33: Professions (pp. 307–310)", file: "data/ch-33-professions.json", defaultPos: "NOUN" },
+        { code: "Ch-34", title: "Ch-34: Habitat & Birth Wise (p. 311)", file: "data/ch-34-habitat.json", defaultPos: "ADJ" },
+        { code: "Ch-35", title: "Ch-35: He, She, Baby, Abode & Groups (p. 312)", file: "data/ch-35-groups.json", defaultPos: "NOUN" },
+        { code: "Ch-36", title: "Ch-36: Can Be & Cannot Be (p. 313)", file: "data/ch-36-canbe.json", defaultPos: "ADJ" },
+        { code: "Ch-37", title: "Ch-37: Hyphenated Phrases (pp. 314–315)", file: "data/ch-37-hyphenated.json", defaultPos: "NOUN" },
+        { code: "Ch-38", title: "Ch-38: Tone of the Passage (pp. 316–317)", file: "data/ch-38-tone.json", defaultPos: "ADJ" },
+        { code: "Ch-39", title: "Ch-39: Synonyms & Antonyms (pp. 318–399)", file: "data/ch-39-syn-ant.json", defaultPos: "ADJ" },
+        { code: "Ch-40", title: "Ch-40: Homonyms (pp. 400–406)", file: "data/ch-40-homonyms.json", defaultPos: "NOUN" }
+    ];
+
+    const CH14_SUBTOPICS = [
+        { code: "14.1", title: "14.1 Idioms on Human Being (pp. 142–143)" },
+        { code: "14.2", title: "14.2 Idioms on Body Parts (pp. 144–156)" },
+        { code: "14.3", title: "14.3 Idioms on Animals & Birds (pp. 157–162)" },
+        { code: "14.4", title: "14.4 Idioms on Objects & Weapons (pp. 163–164)" },
+        { code: "14.5", title: "14.5 Idioms on Colours (pp. 165–170)" },
+        { code: "14.6", title: "14.6 Idioms on Food Items (pp. 171–172)" },
+        { code: "14.7", title: "14.7 Idioms on Love (pp. 173–176)" },
+        { code: "14.8", title: "14.8 Idioms on Man & Related Terms (pp. 177–183)" },
+        { code: "14.9", title: "14.9 Pair Idioms (pp. 184–185)" },
+        { code: "14.10", title: "14.10 Common Idioms (pp. 186–240)" }
+    ];
+
+    const STORAGE_CACHE_KEY = 'book_mastery_chapter_cache_v1';
+    const STORAGE_WEIGHTS_KEY = 'book_mastery_weights_v1';
+    const STORAGE_UNSEEN_KEY = 'book_mastery_unseen_v1';
+    const STORAGE_HISTORY_KEY = 'book_mastery_history_v1';
+    const STORAGE_GH_CREDS_KEY = 'book_mastery_gh_creds_v1';
+    const PAGE_SIZE = 100;
+
+    // Seed sample entries across chapters so the app works immediately out of the box
+    const SEED_BY_CHAPTER = {
+        "Ch-11": [
+            { w: "BIBLIOLATRY", p: "NOUN", m: "Excessive devotion to or worship of books" },
+            { w: "IDOLATRY", p: "NOUN", m: "The worship of idols or physical images" },
+            { w: "PLUTOLATRY", p: "NOUN", m: "The worship of wealth or money" },
+            { w: "PYROLATRY", p: "NOUN", m: "The worship of fire" }
+        ],
+        "Ch-13": [
+            { w: "ABATTOIR", p: "NOUN", m: "A place where animals are slaughtered for consumption as food" },
+            { w: "ALTRUIST", p: "NOUN", m: "A person who makes an unselfish concern for the welfare of others" },
+            { w: "AMNESTY", p: "NOUN", m: "An official pardon for people who have been convicted of political offences" },
+            { w: "APIARY", p: "NOUN", m: "A place where bees are kept; a collection of beehives" },
+            { w: "AVIARY", p: "NOUN", m: "A large cage, building, or enclosure for keeping birds in" },
+            { w: "EPHEMERAL", p: "ADJ", m: "Lasting for a very short time" }
+        ],
+        "Ch-14": [
+            { sub: "14.2", w: "APPLE OF ONE'S EYE", p: "IDIOM", m: "Someone very precious or dear" },
+            { sub: "14.2", w: "TURN A BLIND EYE", p: "IDIOM", m: "Pretend not to notice something wrong" },
+            { sub: "14.2", w: "ALL EARS", p: "IDIOM", m: "Listening eagerly and attentively" },
+            { sub: "14.5", w: "ONCE IN A BLUE MOON", p: "IDIOM", m: "Very rarely" },
+            { sub: "14.5", w: "CAUGHT RED-HANDED", p: "IDIOM", m: "Apprehended in the very act of committing a wrongdoing" },
+            { sub: "14.5", w: "WHITE ELEPHANT", p: "IDIOM", m: "A costly but useless possession" }
+        ],
+        "Ch-17": [
+            { w: "ALMA MATER", p: "FOREIGN", m: "School, college, or university one once attended" },
+            { w: "BONA FIDE", p: "FOREIGN", m: "Genuine; in good faith" },
+            { w: "CARTE BLANCHE", p: "FOREIGN", m: "Complete freedom to act as one wishes" },
+            { w: "FAUX PAS", p: "FOREIGN", m: "An embarrassing social blunder" }
+        ],
+        "Ch-39": [
+            { w: "ABATE", p: "VERB", m: "Become less intense or widespread", s: ["Subside", "Diminish", "Wane", "Dwindle"], a: ["Intensify", "Escalate", "Aggravate"] },
+            { w: "BENEVOLENT", p: "ADJ", m: "Well-meaning and kindly", s: ["Compassionate", "Altruistic", "Benign"], a: ["Malevolent", "Cruel", "Malicious"] },
+            { w: "GARRULOUS", p: "ADJ", m: "Excessively talkative on trivial matters", s: ["Loquacious", "Verbose", "Voluble"], a: ["Reticent", "Taciturn", "Laconic"] },
+            { w: "MITIGATE", p: "VERB", m: "Make less severe, serious, or painful", s: ["Alleviate", "Assuage", "Allay"], a: ["Aggravate", "Exacerbate", "Intensify"] }
+        ],
+        "Ch-40": [
+            [
+                { w: "AFFECT", p: "VERB", m: "To influence or make a difference to" },
+                { w: "EFFECT", p: "NOUN", m: "A change which is a result or consequence of an action" }
+            ],
+            [
+                { w: "CITE", p: "VERB", m: "Quote as evidence or justification" },
+                { w: "SITE", p: "NOUN", m: "An area of ground on which a town, building, or monument is constructed" },
+                { w: "SIGHT", p: "NOUN", m: "The faculty or power of seeing" }
+            ],
+            [
+                { w: "RAISE", p: "VERB", m: "Lift or move to a higher position" },
+                { w: "RAZE", p: "VERB", m: "Completely destroy or demolish a building or town" },
+                { w: "RAYS", p: "NOUN", m: "Beams of light or radiation" }
+            ]
+        ]
+    };
+
+    let chapterDataMap = {}; // { "Ch-11": [rawEntries...] }
+    let flatEntries = [];    // Normalized searchable/testable items
+    let weightsMap = {};
+    let unseenDeckIds = new Set();
+    let recentHistoryIds = [];
+    let currentPage = 0;
+    let feedbackLockUntil = 0;
+    let validatedPreviewEntries = null;
+
+    function stripDevanagari(str) {
+        return (str || '').replace(/[\u0900-\u097F]+/g, '').replace(/\s+/g, ' ').trim();
+    }
+
+    function loadLocalState() {
+        try {
+            const cached = localStorage.getItem(STORAGE_CACHE_KEY);
+            chapterDataMap = cached ? JSON.parse(cached) : JSON.parse(JSON.stringify(SEED_BY_CHAPTER));
+        } catch (e) {
+            chapterDataMap = JSON.parse(JSON.stringify(SEED_BY_CHAPTER));
+        }
+
+        try {
+            weightsMap = JSON.parse(localStorage.getItem(STORAGE_WEIGHTS_KEY) || '{}');
+            unseenDeckIds = new Set(JSON.parse(localStorage.getItem(STORAGE_UNSEEN_KEY) || '[]'));
+            recentHistoryIds = JSON.parse(localStorage.getItem(STORAGE_HISTORY_KEY) || '[]');
+        } catch (e) {}
+
+        try {
+            const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
+            if (creds.repo) document.getElementById('gh-repo-input').value = creds.repo;
+            if (creds.branch) document.getElementById('gh-branch-input').value = creds.branch;
+            if (creds.token) document.getElementById('gh-token-input').value = creds.token;
+        } catch (e) {}
+
+        rebuildFlatEntries();
+    }
+
+    function saveChapterCache() {
+        try {
+            localStorage.setItem(STORAGE_CACHE_KEY, JSON.stringify(chapterDataMap));
+        } catch (e) {}
+    }
+
+    function saveWeights() {
+        try {
+            const map = {};
+            flatEntries.forEach(item => { if (item.weight > 1) map[item.id] = item.weight; });
+            localStorage.setItem(STORAGE_WEIGHTS_KEY, JSON.stringify(map));
+        } catch (e) {}
+    }
+
+    function saveSessionTracking() {
+        try {
+            localStorage.setItem(STORAGE_UNSEEN_KEY, JSON.stringify(Array.from(unseenDeckIds)));
+            localStorage.setItem(STORAGE_HISTORY_KEY, JSON.stringify(recentHistoryIds.slice(-50)));
+        } catch (e) {}
+    }
+
+    // Fetch any existing ./data/ch-XX.json files hosted in the GitHub repository
+    async function syncAllRepoChapterFiles() {
+        let updatedAny = false;
+        await Promise.all(CHAPTER_MANIFEST.map(async (meta) => {
+            try {
+                const res = await fetch(`./${meta.file}`, { cache: 'no-store' });
+                if (!res.ok) return;
+                const json = await res.json();
+                if (Array.isArray(json) && json.length > 0) {
+                    chapterDataMap[meta.code] = json;
+                    updatedAny = true;
+                }
+            } catch (e) {}
+        }));
+
+        if (updatedAny) {
+            saveChapterCache();
+            rebuildFlatEntries();
+            renderLearnList();
+        }
+    }
+
+    function rebuildFlatEntries() {
+        flatEntries = [];
+        let loadedChapterCount = 0;
+
+        CHAPTER_MANIFEST.forEach(meta => {
+            const rawList = chapterDataMap[meta.code];
+            if (!Array.isArray(rawList) || rawList.length === 0) return;
+            loadedChapterCount++;
+
+            rawList.forEach((rawItem, idx) => {
+                // Chapter 40 Homonym Cluster (array of 2 to 5 confusable words)
+                if (Array.isArray(rawItem)) {
+                    const clusterId = `${meta.code}_cl_${idx}`;
+                    const clusterMembers = rawItem.map((m, mIdx) => ({
+                        id: `${clusterId}_${mIdx}`,
+                        ch: meta.code,
+                        chTitle: meta.title,
+                        sub: '',
+                        serial: idx + 1,
+                        clusterId,
+                        word: stripDevanagari(m.w || m.word || '').toUpperCase(),
+                        pos: (m.p || m.pos || 'NOUN').toUpperCase(),
+                        meaning: stripDevanagari(m.m || m.meaning || ''),
+                        syn: [],
+                        ant: []
+                    })).filter(x => x.word && x.meaning);
+
+                    clusterMembers.forEach(member => {
+                        member.clusterSiblings = clusterMembers;
+                        member.weight = weightsMap[member.id] || 1;
+                        flatEntries.push(member);
+                    });
+                } else if (rawItem && (rawItem.w || rawItem.word)) {
+                    const word = stripDevanagari(rawItem.w || rawItem.word).toUpperCase();
+                    const meaning = stripDevanagari(rawItem.m || rawItem.meaning);
+                    if (!word || !meaning) return;
+                    const id = `${meta.code}_${idx}_${word.slice(0, 8)}`;
+                    flatEntries.push({
+                        id,
+                        ch: meta.code,
+                        chTitle: meta.title,
+                        sub: rawItem.sub || '',
+                        serial: idx + 1,
+                        clusterId: null,
+                        word,
+                        pos: (rawItem.p || rawItem.pos || meta.defaultPos).toUpperCase(),
+                        meaning,
+                        syn: Array.isArray(rawItem.s || rawItem.syn) ? (rawItem.s || rawItem.syn).map(stripDevanagari) : [],
+                        ant: Array.isArray(rawItem.a || rawItem.ant) ? (rawItem.a || rawItem.ant).map(stripDevanagari) : [],
+                        weight: weightsMap[id] || 1
+                    });
+                }
+            });
+        });
+
+        if (unseenDeckIds.size === 0) {
+            flatEntries.forEach(e => unseenDeckIds.add(e.id));
+        }
+
+        document.getElementById('loaded-chapters-badge').innerText = `${loadedChapterCount}/40 chapters loaded`;
+        document.getElementById('total-bank-count').innerText = flatEntries.length;
+    }
+
+    // ================= INITIALIZE SELECTORS =================
+    function initSelectors() {
+        const learnCh = document.getElementById('learn-chapter-select');
+        const testCh = document.getElementById('test-chapter-select');
+        const importCh = document.getElementById('import-chapter-select');
+        const multiGrid = document.getElementById('test-chapter-checkboxes');
+
+        learnCh.innerHTML = `<option value="ALL">All Loaded Chapters (pp. 1–406)</option>` +
+            CHAPTER_MANIFEST.map(c => `<option value="${c.code}">${c.title}</option>`).join('');
+
+        const chOpts = CHAPTER_MANIFEST.map(c => `<option value="${c.code}">${c.title}</option>`).join('');
+        testCh.innerHTML = chOpts;
+        importCh.innerHTML = chOpts;
+
+        const subOpts = `<option value="ALL">All Ch-14 Sub-Topics</option>` +
+            CH14_SUBTOPICS.map(s => `<option value="${s.code}">${s.title}</option>`).join('');
+        document.getElementById('learn-subtopic-select').innerHTML = subOpts;
+        document.getElementById('test-subtopic-select').innerHTML = subOpts;
+        document.getElementById('import-subtopic-select').innerHTML = CH14_SUBTOPICS.map(s => `<option value="${s.code}">${s.title}</option>`).join('');
+
+        multiGrid.innerHTML = CHAPTER_MANIFEST.map(c => `
+            <label class="checkbox-label">
+                <input type="checkbox" value="${c.code}" class="ch-cb" checked onchange="nextQuestion()">
+                <span>${c.code}: ${c.title.split(': ')[1].split(' (')[0]}</span>
+            </label>
+        `).join('');
+    }
+
+    function handleLearnChapterChange() {
+        const ch = document.getElementById('learn-chapter-select').value;
+        document.getElementById('learn-subtopic-select').classList.toggle('hidden', ch !== 'Ch-14');
+        resetPageAndRender();
+    }
+
+    function handleImportChapterChange() {
+        const ch = document.getElementById('import-chapter-select').value;
+        document.getElementById('import-subtopic-select').classList.toggle('hidden', ch !== 'Ch-14');
+        validatedPreviewEntries = null;
+        document.getElementById('preview-box').classList.add('hidden');
+    }
+
+    // ================= DRONE AUDIO =================
+    let droneQueue = [];
+    let droneIndex = 0;
+    let isDronePlaying = false;
+    let droneTimer = null;
+    const droneRates = [0.9, 1.0, 1.25];
+    let droneRateIdx = 1;
+
+    function cycleDroneRate() {
+        droneRateIdx = (droneRateIdx + 1) % droneRates.length;
+        document.getElementById('drone-rate-btn').innerText = `${droneRates[droneRateIdx].toFixed(1)}x`;
+    }
+
+    function toggleDroneAudio() {
+        if (document.getElementById('drone-audio-toggle').checked) startDrone();
+        else stopDrone();
+    }
+
+    function startDrone() {
+        stopDrone();
+        const items = Array.from(document.getElementById('learn-list').children).filter(el => el.dataset.speech);
+        if (items.length === 0) return;
+        droneQueue = items.map(el => ({ text: el.dataset.speech, domElement: el }));
+        isDronePlaying = true;
+        droneIndex = 0;
+        speakNextDroneItem();
+    }
+
+    function speakNextDroneItem() {
+        if (!isDronePlaying || droneQueue.length === 0) return;
+        if (droneIndex >= droneQueue.length) droneIndex = 0;
+
+        droneQueue.forEach(item => item.domElement.classList.remove('speaking-highlight'));
+        const current = droneQueue[droneIndex];
+        current.domElement.classList.add('speaking-highlight');
+        current.domElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        if (!window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(current.text);
+        utter.rate = droneRates[droneRateIdx];
+        utter.onend = () => { if (isDronePlaying) { droneIndex++; droneTimer = setTimeout(speakNextDroneItem, 450); } };
+        utter.onerror = () => { if (isDronePlaying) { droneIndex++; droneTimer = setTimeout(speakNextDroneItem, 450); } };
+        window.speechSynthesis.speak(utter);
+    }
+
+    function stopDrone() {
+        isDronePlaying = false;
+        if (droneTimer) clearTimeout(droneTimer);
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        droneQueue.forEach(item => { if (item.domElement) item.domElement.classList.remove('speaking-highlight'); });
+    }
+
+    // ================= NAVIGATION & LEARN LIST =================
+    function switchView(view) {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.view-panel').forEach(p => p.classList.remove('active'));
+        stopDrone();
+        document.getElementById('drone-audio-toggle').checked = false;
+
+        if (view === 'learn') {
+            document.querySelectorAll('.tab-btn')[0].classList.add('active');
+            document.getElementById('learn-view').classList.add('active');
+            renderLearnList();
+        } else if (view === 'test') {
+            document.querySelectorAll('.tab-btn')[1].classList.add('active');
+            document.getElementById('test-view').classList.add('active');
+            nextQuestion();
+        } else {
+            document.querySelectorAll('.tab-btn')[2].classList.add('active');
+            document.getElementById('bank-view').classList.add('active');
+            document.getElementById('total-bank-count').innerText = flatEntries.length;
+        }
+    }
+
+    function resetPageAndRender() {
+        currentPage = 0;
+        renderLearnList();
+    }
+
+    function changePage(delta) {
+        currentPage = Math.max(0, currentPage + delta);
+        renderLearnList();
+    }
+
+    function jumpToPage(val) {
+        currentPage = parseInt(val, 10) || 0;
+        renderLearnList();
+    }
+
+    function renderLearnList() {
+        const ch = document.getElementById('learn-chapter-select').value;
+        const sub = document.getElementById('learn-subtopic-select').value;
+        const pos = document.getElementById('learn-pos-select').value;
+        const sortMode = document.getElementById('learn-filter-select').value;
+        const search = document.getElementById('learn-search').value.trim().toLowerCase();
+
+        let filtered = flatEntries.filter(item => {
+            if (ch !== 'ALL' && item.ch !== ch) return false;
+            if (ch === 'Ch-14' && sub !== 'ALL' && item.sub !== sub) return false;
+            if (pos !== 'ALL' && item.pos !== pos) return false;
+            if (sortMode === 'weak' && item.weight <= 1) return false;
+            if (search) {
+                const hay = `${item.word} ${item.meaning} ${(item.syn || []).join(' ')} ${(item.ant || []).join(' ')}`.toLowerCase();
+                if (!hay.includes(search)) return false;
+            }
+            return true;
+        });
+
+        if (sortMode === 'az') {
+            filtered = [...filtered].sort((a, b) => a.word.localeCompare(b.word));
+        }
+
+        const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+        if (currentPage >= totalPages) currentPage = totalPages - 1;
+
+        const chunkBar = document.getElementById('chunk-bar');
+        if (filtered.length > PAGE_SIZE) {
+            chunkBar.classList.remove('hidden');
+            let opts = '';
+            for (let p = 0; p < totalPages; p++) {
+                const s = p * PAGE_SIZE + 1;
+                const e = Math.min(filtered.length, (p + 1) * PAGE_SIZE);
+                opts += `<option value="${p}" ${p === currentPage ? 'selected' : ''}>#${s}–${e} (${filtered[s - 1].word.slice(0, 7)}…)</option>`;
+            }
+            document.getElementById('chunk-select').innerHTML = opts;
+            document.getElementById('prev-chunk-btn').disabled = currentPage === 0;
+            document.getElementById('next-chunk-btn').disabled = currentPage >= totalPages - 1;
+        } else {
+            chunkBar.classList.add('hidden');
+        }
+
+        const startIdx = currentPage * PAGE_SIZE;
+        const pageItems = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+        document.getElementById('visible-count-label').innerText = `Showing ${pageItems.length} of ${filtered.length} entries`;
+
+        const listEl = document.getElementById('learn-list');
+        if (pageItems.length === 0) {
+            listEl.innerHTML = `<div class="vocab-item"><div class="vocab-meaning">No entries loaded for this chapter yet. Paste a page in GitHub Sync to add it.</div></div>`;
+            return;
+        }
+
+        // Group Ch-40 Homonym clusters cleanly in Learn View
+        const renderedClusters = new Set();
+        let html = '';
+
+        pageItems.forEach((item, idx) => {
+            if (item.clusterId) {
+                if (renderedClusters.has(item.clusterId)) return;
+                renderedClusters.add(item.clusterId);
+                const siblings = item.clusterSiblings || [item];
+                const speech = siblings.map(s => `${s.word}: ${s.meaning}`).join('. ');
+                html += `
+                    <div class="vocab-item" data-speech="${speech.replace(/"/g, '&quot;')}">
+                        <div class="vocab-item-top">
+                            <span class="serial-num">#${item.serial} · Confusable Set (${siblings.length} words)</span>
+                            <span class="vocab-tag">${item.ch}</span>
+                        </div>
+                        ${siblings.map(s => `
+                            <div class="cluster-member">
+                                <span class="vocab-word">${s.word}</span> <span class="pos-badge">${s.pos}</span>
+                                <div class="vocab-meaning">${s.meaning}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                return;
+            }
+
+            const synHtml = item.syn?.length
+                ? `<div class="pill-row"><span class="pill-label">SYN:</span>${item.syn.map(s => `<span class="syn-pill">${s}</span>`).join('')}</div>`
+                : '';
+            const antHtml = item.ant?.length
+                ? `<div class="pill-row"><span class="pill-label">ANT:</span>${item.ant.map(a => `<span class="ant-pill">${a}</span>`).join('')}</div>`
+                : '';
+            const speech = `${item.word}. ${item.meaning}.${item.syn?.length ? ' Synonyms: ' + item.syn.slice(0, 3).join(', ') : ''}${item.ant?.length ? '. Antonyms: ' + item.ant.slice(0, 3).join(', ') : ''}`;
+
+            html += `
+                <div class="vocab-item" data-speech="${speech.replace(/"/g, '&quot;')}">
+                    <div class="vocab-item-top">
+                        <div class="vocab-title-group">
+                            <span class="serial-num">#${startIdx + idx + 1}</span>
+                            <span class="vocab-word">${item.word}</span>
+                            <span class="pos-badge">${item.pos}</span>
+                        </div>
+                        <span class="vocab-tag">${item.sub ? `Ch-${item.sub}` : item.ch}${item.weight > 1 ? ` · W${item.weight}` : ''}</span>
+                    </div>
+                    <div class="vocab-meaning">${item.meaning}</div>
+                    ${synHtml}
+                    ${antHtml}
+                </div>
+            `;
+        });
+
+        listEl.innerHTML = html;
+        if (document.getElementById('drone-audio-toggle').checked) startDrone();
+    }
+
+    // ================= TEST ENGINE (SURGICAL + RANDOM + EXAM MCQ / TYPED) =================
+    let answerInputMode = 'mcq';     // 'mcq' | 'typed'
+    let testDirection = 'reverse';   // 'reverse' | 'mixed' | 'forward'
+    let activeDirection = 'reverse';
+    let isBlindActive = false;
+    let currentQuestion = null;
+    let currentMcqTargetText = '';
+    let isShowingFeedback = false;
+    let questionStartTime = 0;
+    let revealedLettersCount = 0;
+    let mcqOptions = [];
+    let selectedMcqIndex = -1;
+
+    function setAnswerInputMode(mode) {
+        answerInputMode = mode;
+        document.querySelectorAll('[data-mode]').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+        isShowingFeedback = false;
+        nextQuestion();
+    }
+
+    function setTestDirection(dir) {
+        testDirection = dir;
+        document.querySelectorAll('[data-dir]').forEach(b => b.classList.toggle('active', b.dataset.dir === dir));
+        document.getElementById('blind-toggle-row').classList.toggle('hidden', dir === 'forward');
+        isShowingFeedback = false;
+        nextQuestion();
+    }
+
+    function handleTestScopeChange() {
+        const scope = document.getElementById('test-scope-select').value;
+        document.getElementById('test-single-box').classList.toggle('hidden', scope !== 'single');
+        document.getElementById('test-multi-box').classList.toggle('hidden', scope !== 'custom');
+        if (scope === 'single') handleTestSingleChapterChange();
+        else nextQuestion();
+    }
+
+    function handleTestSingleChapterChange() {
+        const ch = document.getElementById('test-chapter-select').value;
+        document.getElementById('test-subtopic-select').classList.toggle('hidden', ch !== 'Ch-14');
+        nextQuestion();
+    }
+
+    function toggleAllTestChapters() {
+        const cbs = document.querySelectorAll('.ch-cb');
+        const btn = document.getElementById('toggle-all-ch-btn');
+        const checkAll = btn.innerText === 'Select All';
+        cbs.forEach(cb => cb.checked = checkAll);
+        btn.innerText = checkAll ? 'Deselect All' : 'Select All';
+        nextQuestion();
+    }
+
+    function getActiveTestPool() {
+        const scope = document.getElementById('test-scope-select').value;
+        if (scope === 'single') {
+            const ch = document.getElementById('test-chapter-select').value;
+            const sub = document.getElementById('test-subtopic-select').value;
+            return flatEntries.filter(e => e.ch === ch && (ch !== 'Ch-14' || sub === 'ALL' || e.sub === sub));
+        }
+        if (scope === 'custom') {
+            const allowed = new Set(Array.from(document.querySelectorAll('.ch-cb:checked')).map(c => c.value));
+            return flatEntries.filter(e => allowed.has(e.ch));
+        }
+        return flatEntries;
+    }
+
+    function pickNonRepeating(pool) {
+        const cooldown = Math.min(12, Math.max(1, pool.length - 1));
+        const recentSet = new Set(recentHistoryIds.slice(-cooldown));
+        let candidates = pool.filter(q => unseenDeckIds.has(q.id) && !recentSet.has(q.id));
+        if (candidates.length === 0) {
+            pool.forEach(q => unseenDeckIds.add(q.id));
+            candidates = pool.filter(q => !recentSet.has(q.id));
+        }
+        if (candidates.length === 0) candidates = pool;
+
+        const totalWeight = candidates.reduce((s, q) => s + q.weight, 0);
+        let r = Math.random() * totalWeight;
+        let chosen = candidates[0];
+        for (const q of candidates) {
+            r -= q.weight;
+            if (r <= 0) { chosen = q; break; }
+        }
+
+        unseenDeckIds.delete(chosen.id);
+        recentHistoryIds.push(chosen.id);
+        if (recentHistoryIds.length > 50) recentHistoryIds.shift();
+        saveSessionTracking();
+        return chosen;
+    }
+
+    function shuffleArray(arr) {
+        const copy = [...arr];
+        for (let i = copy.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+    }
+
+    function buildExamMcq(item, dir) {
+        // 1. Chapter-40 Homonyms: pull distractors directly from the same confusable cluster
+        if (item.clusterId && item.clusterSiblings?.length > 1) {
+            const siblings = item.clusterSiblings;
+            const otherPool = shuffleArray(flatEntries.filter(e => e.clusterId !== item.clusterId && e.ch === 'Ch-40'));
+            const combined = [...siblings, ...otherPool].slice(0, Math.max(4, siblings.length));
+            const uniqueItems = Array.from(new Map(combined.map(x => [x.id, x])).values()).slice(0, 4);
+
+            if (dir === 'forward') {
+                mcqOptions = shuffleArray(uniqueItems.map(u => ({ text: u.meaning, isCorrect: u.id === item.id })));
+                currentMcqTargetText = item.meaning;
+            } else {
+                mcqOptions = shuffleArray(uniqueItems.map(u => ({ text: u.word, isCorrect: u.id === item.id })));
+                currentMcqTargetText = item.word;
+            }
+            renderMcqButtons();
+            return;
+        }
+
+        // 2. Chapter-39 Synonyms & Antonyms: test Synonym or Antonym with opposite-polarity trap
+        if (item.ch === 'Ch-39' && (item.syn?.length || item.ant?.length)) {
+            const askAntonym = item.ant?.length > 0 && (item.syn?.length === 0 || Math.random() < 0.5);
+            const targetList = askAntonym ? item.ant : item.syn;
+            const trapList = askAntonym ? item.syn : item.ant;
+            const correctWord = targetList[Math.floor(Math.random() * targetList.length)].toUpperCase();
+
+            document.getElementById('type-indicator').innerText = askAntonym ? 'CH-39 · FIND ANTONYM' : 'CH-39 · FIND SYNONYM';
+            document.getElementById('question').classList.add('word-mode');
+            document.getElementById('question').innerText = item.word;
+            document.getElementById('sub-hint').innerText = `Meaning: ${item.meaning}`;
+
+            const distractors = [];
+            if (trapList?.length) distractors.push(trapList[0].toUpperCase()); // Opposite-polarity exam trap
+            const otherCh39 = shuffleArray(flatEntries.filter(e => e.ch === 'Ch-39' && e.id !== item.id));
+            for (const o of otherCh39) {
+                const candidate = (o.syn?.[0] || o.word).toUpperCase();
+                if (candidate !== correctWord && !distractors.includes(candidate)) distractors.push(candidate);
+                if (distractors.length >= 3) break;
+            }
+            while (distractors.length < 3) distractors.push('NONE OF THESE');
+
+            mcqOptions = shuffleArray([
+                { text: correctWord, isCorrect: true },
+                ...distractors.slice(0, 3).map(t => ({ text: t, isCorrect: false }))
+            ]);
+            currentMcqTargetText = correctWord;
+            renderMcqButtons();
+            return;
+        }
+
+        // 3. Standard Chapters (OWS, Roots, Idioms, Foreign Words, Topical Chapters)
+        let sameBucket = flatEntries.filter(e => e.id !== item.id && e.ch === item.ch && (!item.sub || e.sub === item.sub));
+        if (sameBucket.length < 3) {
+            const chapterFallback = flatEntries.filter(e => e.id !== item.id && e.ch === item.ch);
+            sameBucket = [...sameBucket, ...shuffleArray(chapterFallback)];
+        }
+        if (sameBucket.length < 3) {
+            const globalFallback = flatEntries.filter(e => e.id !== item.id && e.pos === item.pos);
+            sameBucket = [...sameBucket, ...shuffleArray(globalFallback)];
+        }
+
+        const uniqueDistractors = Array.from(new Map(shuffleArray(sameBucket).map(x => [x.id, x])).values()).slice(0, 3);
+
+        if (dir === 'forward') {
+            mcqOptions = shuffleArray([
+                { text: item.meaning, isCorrect: true },
+                ...uniqueDistractors.map(d => ({ text: d.meaning, isCorrect: false }))
+            ]);
+            currentMcqTargetText = item.meaning;
+        } else {
+            mcqOptions = shuffleArray([
+                { text: item.word, isCorrect: true },
+                ...uniqueDistractors.map(d => ({ text: d.word, isCorrect: false }))
+            ]);
+            currentMcqTargetText = item.word;
+        }
+        renderMcqButtons();
+    }
+
+    function renderMcqButtons() {
+        selectedMcqIndex = -1;
+        document.getElementById('mcq-input-area').innerHTML = mcqOptions.map((opt, idx) => `
+            <button type="button" class="mcq-btn" onclick="selectMcq(${idx})">${opt.text}</button>
+        `).join('');
+    }
+
+    function selectMcq(idx) {
+        if (isShowingFeedback) return;
+        selectedMcqIndex = idx;
+        document.querySelectorAll('.mcq-btn').forEach((b, i) => b.classList.toggle('selected', i === idx));
+    }
+
+    function updateLetterMaskDisplay() {
+        if (!currentQuestion || revealedLettersCount === 0) {
+            document.getElementById('letter-mask-hint').innerText = '';
+            return;
+        }
+        const target = currentQuestion.word;
+        document.getElementById('letter-mask-hint').innerText = target.split('').map((ch, i) => {
+            if (ch === ' ') return '   ';
+            return i < revealedLettersCount ? ch : '_';
+        }).join(' ');
+    }
+
+    function revealNextLetterHint() {
+        if (isShowingFeedback || !currentQuestion) return;
+        const target = currentQuestion.word;
+        if (revealedLettersCount < target.length) {
+            revealedLettersCount++;
+            if (target[revealedLettersCount - 1] === ' ' && revealedLettersCount < target.length) revealedLettersCount++;
+            updateLetterMaskDisplay();
+            const inputEl = document.getElementById('vocab-answer-input');
+            const prefix = target.slice(0, revealedLettersCount);
+            if (!inputEl.value.toUpperCase().startsWith(prefix)) inputEl.value = prefix;
+            inputEl.focus();
+            currentQuestion.weight += 1;
+            saveWeights();
+        }
+    }
+
+    function speakPrompt() {
+        if (!currentQuestion || !window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const txt = activeDirection === 'forward' ? currentQuestion.word : currentQuestion.meaning;
+        const u = new SpeechSynthesisUtterance(txt);
+        u.rate = 1.0;
+        window.speechSynthesis.speak(u);
+    }
+
+    function handleInputKeydown(e) {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            checkAnswer();
+        }
+    }
+
+    function nextQuestion() {
+        isShowingFeedback = false;
+        selectedMcqIndex = -1;
+        revealedLettersCount = 0;
+        document.getElementById('feedback').innerText = '';
+        const submitBtn = document.getElementById('submit-btn');
+        submitBtn.innerText = 'Submit';
+        submitBtn.classList.remove('hidden');
+
+        const pool = getActiveTestPool();
+        const typeEl = document.getElementById('type-indicator');
+        const qEl = document.getElementById('question');
+        const hintEl = document.getElementById('sub-hint');
+        const mcqArea = document.getElementById('mcq-input-area');
+        const typedArea = document.getElementById('native-input-area');
+        const inputEl = document.getElementById('vocab-answer-input');
+
+        if (pool.length === 0) {
+            typeEl.innerText = 'NO ENTRIES';
+            qEl.classList.remove('word-mode');
+            qEl.innerText = 'No entries in selected chapter(s)';
+            hintEl.innerText = 'Add pages via GitHub Sync or pick another chapter';
+            mcqArea.classList.add('hidden');
+            typedArea.classList.add('hidden');
+            submitBtn.classList.add('hidden');
+            return;
+        }
+
+        activeDirection = testDirection === 'mixed' ? (Math.random() < 0.5 ? 'reverse' : 'forward') : testDirection;
+        isBlindActive = (activeDirection === 'reverse') && document.getElementById('blind-mode-toggle').checked;
+        currentQuestion = pickNonRepeating(pool);
+
+        // Typed Recall forces Reverse mode (Definition -> Type Word/Idiom)
+        const useTyped = (answerInputMode === 'typed') && !(currentQuestion.ch === 'Ch-39' && activeDirection === 'forward');
+
+        if (useTyped) {
+            mcqArea.classList.add('hidden');
+            typedArea.classList.remove('hidden');
+            qEl.classList.remove('word-mode');
+
+            typeEl.innerText = `${currentQuestion.sub ? 'CH-' + currentQuestion.sub : currentQuestion.ch} · TYPED RECALL`;
+            qEl.innerText = isBlindActive ? '🎧 Listen to the clue...' : currentQuestion.meaning;
+            hintEl.innerText = currentQuestion.clusterId
+                ? `Confusable Homonym (${currentQuestion.pos})`
+                : `Type matching ${currentQuestion.pos.toLowerCase()}`;
+
+            inputEl.value = '';
+            updateLetterMaskDisplay();
+            inputEl.focus();
+            if (isBlindActive) speakPrompt();
+        } else {
+            typedArea.classList.add('hidden');
+            mcqArea.classList.remove('hidden');
+
+            if (activeDirection === 'forward') {
+                typeEl.innerText = `${currentQuestion.sub ? 'CH-' + currentQuestion.sub : currentQuestion.ch} · FORWARD MCQ`;
+                qEl.classList.add('word-mode');
+                qEl.innerText = currentQuestion.word;
+                hintEl.innerText = 'Select the matching meaning';
+            } else {
+                typeEl.innerText = isBlindActive
+                    ? `${currentQuestion.ch} · AUDIO MCQ`
+                    : `${currentQuestion.sub ? 'CH-' + currentQuestion.sub : currentQuestion.ch} · REVERSE MCQ`;
+                qEl.classList.remove('word-mode');
+                qEl.innerText = isBlindActive ? '🎧 Listen to the clue...' : currentQuestion.meaning;
+                hintEl.innerText = currentQuestion.clusterId
+                    ? `Select the exact homonym (${currentQuestion.pos})`
+                    : 'Select the matching word / phrase';
+                if (isBlindActive) speakPrompt();
+            }
+            buildExamMcq(currentQuestion, activeDirection);
+        }
+
+        document.getElementById('deck-remaining').innerText = pool.filter(e => unseenDeckIds.has(e.id)).length;
+        document.getElementById('pool-size').innerText = flatEntries.filter(e => e.weight > 1).length;
+        questionStartTime = performance.now();
+    }
+
+    function normalizeStr(s) {
+        return s.toUpperCase().replace(/[^A-Z0-9\s'-]/g, '').replace(/\s+/g, ' ').trim();
+    }
+
+    function checkAnswer() {
+        const feedbackEl = document.getElementById('feedback');
+        const submitBtn = document.getElementById('submit-btn');
+
+        if (isShowingFeedback) {
+            if (performance.now() < feedbackLockUntil) return;
+            nextQuestion();
+            return;
+        }
+        if (!currentQuestion) return;
+
+        const elapsedMs = performance.now() - questionStartTime;
+        const elapsedSec = (elapsedMs / 1000).toFixed(1);
+        const isTypedVisible = !document.getElementById('native-input-area').classList.contains('hidden');
+        const allowedMs = isTypedVisible ? 12000 : 8000;
+        const isSlow = elapsedMs > allowedMs;
+
+        let isCorrect = false;
+        let revealAnswer = currentQuestion.word;
+
+        if (isTypedVisible) {
+            const inputEl = document.getElementById('vocab-answer-input');
+            const typed = normalizeStr(inputEl.value);
+            if (!typed) {
+                feedbackEl.className = 'wrong';
+                feedbackEl.innerText = 'Type your answer first!';
+                inputEl.focus();
+                return;
+            }
+            isCorrect = (typed === normalizeStr(currentQuestion.word));
+        } else {
+            if (selectedMcqIndex === -1) {
+                feedbackEl.className = 'wrong';
+                feedbackEl.innerText = 'Select an option first!';
+                return;
+            }
+            isCorrect = mcqOptions[selectedMcqIndex].isCorrect;
+            revealAnswer = currentMcqTargetText;
+            const btns = document.querySelectorAll('.mcq-btn');
+            mcqOptions.forEach((opt, idx) => {
+                if (opt.isCorrect) btns[idx].classList.add('reveal-correct');
+                else if (idx === selectedMcqIndex) btns[idx].classList.add('reveal-wrong');
+            });
+        }
+
+        isShowingFeedback = true;
+        feedbackLockUntil = performance.now() + 350;
+        if (isBlindActive) document.getElementById('question').innerText = currentQuestion.meaning;
+
+        const extra = currentQuestion.syn?.length ? ` | Syn: ${currentQuestion.syn.slice(0, 3).join(', ')}` : '';
+        if (isCorrect) {
+            if (isSlow) {
+                feedbackEl.className = 'slow';
+                feedbackEl.innerText = `Slow (${elapsedSec}s) — kept in weak pool: ${revealAnswer}${extra}`;
+                currentQuestion.weight += 1;
+            } else {
+                feedbackEl.className = 'correct';
+                feedbackEl.innerText = `Correct! (${elapsedSec}s) — ${revealAnswer}${extra}`;
+                if (currentQuestion.weight > 1) currentQuestion.weight -= 1;
+            }
+        } else {
+            feedbackEl.className = 'wrong';
+            feedbackEl.innerText = `Wrong! Answer: ${revealAnswer}${extra}`;
+            currentQuestion.weight += 2;
+        }
+
+        saveWeights();
+        submitBtn.innerText = 'Next Question';
+    }
+
+    function resetProgress() {
+        flatEntries.forEach(e => { e.weight = 1; });
+        try { localStorage.removeItem(STORAGE_WEIGHTS_KEY); } catch (e) {}
+        recentHistoryIds = [];
+        flatEntries.forEach(e => unseenDeckIds.add(e.id));
+        saveSessionTracking();
+        nextQuestion();
+    }
+
+    // ================= GITHUB CHAPTER IMPORTER & AUTO-COMMIT =================
+    function saveGitHubCreds() {
+        const repo = document.getElementById('gh-repo-input').value.trim();
+        const branch = document.getElementById('gh-branch-input').value.trim() || 'main';
+        const token = document.getElementById('gh-token-input').value.trim();
+        localStorage.setItem(STORAGE_GH_CREDS_KEY, JSON.stringify({ repo, branch, token }));
+        document.getElementById('sync-status').innerText = 'Saved GitHub credentials locally on this device.';
+    }
+
+    function sanitizeExtractedArray(parsed, chCode, subCode) {
+        if (!Array.isArray(parsed)) throw new Error('JSON must be an array [...]');
+        const cleaned = [];
+
+        parsed.forEach(row => {
+            if (chCode === 'Ch-40' && Array.isArray(row)) {
+                const cluster = row.map(m => ({
+                    w: stripDevanagari(m.w || m.word || '').toUpperCase(),
+                    p: (m.p || m.pos || 'NOUN').toUpperCase(),
+                    m: stripDevanagari(m.m || m.meaning || '')
+                })).filter(x => x.w && x.m);
+                if (cluster.length >= 2) cleaned.push(cluster);
+            } else if (row && (row.w || row.word)) {
+                const w = stripDevanagari(row.w || row.word).toUpperCase();
+                const m = stripDevanagari(row.m || row.meaning || '');
+                if (!w || !m) return;
+                const entry = {
+                    w,
+                    p: (row.p || row.pos || 'NOUN').toUpperCase(),
+                    m
+                };
+                if (chCode === 'Ch-14' && subCode) entry.sub = subCode;
+                const syns = row.s || row.syn;
+                const ants = row.a || row.ant;
+                if (Array.isArray(syns) && syns.length) entry.s = syns.map(stripDevanagari).filter(Boolean);
+                if (Array.isArray(ants) && ants.length) entry.a = ants.map(stripDevanagari).filter(Boolean);
+                cleaned.push(entry);
+            }
+        });
+
+        if (cleaned.length === 0) throw new Error('No valid entries found in pasted JSON.');
+        return cleaned;
+    }
+
+    function previewPastedJson() {
+        const statusEl = document.getElementById('sync-status');
+        const previewEl = document.getElementById('preview-box');
+        const chCode = document.getElementById('import-chapter-select').value;
+        const subCode = document.getElementById('import-subtopic-select').value;
+
+        try {
+            const parsed = JSON.parse(document.getElementById('json-paste-box').value);
+            const cleaned = sanitizeExtractedArray(parsed, chCode, subCode);
+            validatedPreviewEntries = cleaned;
+
+            previewEl.classList.remove('hidden');
+            previewEl.innerHTML = cleaned.slice(0, 6).map((item, i) => {
+                if (Array.isArray(item)) {
+                    return `<div class="preview-row"><strong>#${i + 1} Cluster:</strong> ${item.map(x => `${x.w} (${x.m})`).join(' / ')}</div>`;
+                }
+                const extra = item.s ? ` | Syn: ${item.s.join(', ')}` : '';
+                return `<div class="preview-row"><strong>#${i + 1} ${item.w}</strong> [${item.p}]: ${item.m}${extra}</div>`;
+            }).join('') + (cleaned.length > 6 ? `<div class="preview-row"><em>...and ${cleaned.length - 6} more valid entries</em></div>` : '');
+
+            statusEl.innerText = `Validated ${cleaned.length} clean entries for ${chCode}. Ready to commit.`;
+        } catch (e) {
+            validatedPreviewEntries = null;
+            previewEl.classList.add('hidden');
+            statusEl.innerText = `Validation Error: ${e.message}`;
+        }
+    }
+
+    function mergeChapterEntries(existingList, incomingList, chCode) {
+        const merged = Array.isArray(existingList) ? [...existingList] : [];
+        if (chCode === 'Ch-40') {
+            const seenClusters = new Set(merged.map(cl => Array.isArray(cl) ? cl.map(x => x.w).join('|') : ''));
+            let added = 0;
+            incomingList.forEach(cl => {
+                const key = cl.map(x => x.w).join('|');
+                if (!seenClusters.has(key)) {
+                    seenClusters.add(key);
+                    merged.push(cl);
+                    added++;
+                }
+            });
+            return { merged, added };
+        } else {
+            const seenWords = new Set(merged.map(x => (x.w || x.word || '').toUpperCase()));
+            let added = 0;
+            incomingList.forEach(item => {
+                if (!seenWords.has(item.w)) {
+                    seenWords.add(item.w);
+                    merged.push(item);
+                    added++;
+                }
+            });
+            return { merged, added };
+        }
+    }
+
+    async function commitChapterToGitHub() {
+        const statusEl = document.getElementById('sync-status');
+        const chCode = document.getElementById('import-chapter-select').value;
+        const subCode = document.getElementById('import-subtopic-select').value;
+        const meta = CHAPTER_MANIFEST.find(c => c.code === chCode);
+
+        let incoming;
+        try {
+            incoming = validatedPreviewEntries || sanitizeExtractedArray(JSON.parse(document.getElementById('json-paste-box').value), chCode, subCode);
+        } catch (e) {
+            statusEl.innerText = `Fix JSON first: ${e.message}`;
+            return;
+        }
+
+        // Always save locally first so progress is never lost
+        const localMerge = mergeChapterEntries(chapterDataMap[chCode], incoming, chCode);
+        chapterDataMap[chCode] = localMerge.merged;
+        saveChapterCache();
+        rebuildFlatEntries();
+        renderLearnList();
+
+        const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
+        if (!creds.repo || !creds.token) {
+            statusEl.innerText = `Saved ${localMerge.added} entries locally (add GitHub repo & token below to auto-commit to ${meta.file}).`;
+            return;
+        }
+
+        statusEl.innerText = `Syncing ${meta.file} with GitHub...`;
+        const branch = creds.branch || 'main';
+        const apiUrl = `https://api.github.com/repos/${creds.repo}/contents/${meta.file}`;
+
+        try {
+            let remoteSha = null;
+            let remoteList = [];
+
+            const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, {
+                headers: {
+                    'Authorization': `Bearer ${creds.token}`,
+                    'Accept': 'application/vnd.github+json'
+                }
+            });
+
+            if (getRes.ok) {
+                const fileJson = await getRes.json();
+                remoteSha = fileJson.sha;
+                const decoded = decodeURIComponent(escape(atob(fileJson.content.replace(/\n/g, ''))));
+                remoteList = JSON.parse(decoded);
+            } else if (getRes.status !== 404) {
+                throw new Error(`GitHub GET failed (${getRes.status})`);
+            }
+
+            const { merged, added } = mergeChapterEntries(remoteList, incoming, chCode);
+            chapterDataMap[chCode] = merged;
+            saveChapterCache();
+            rebuildFlatEntries();
+            renderLearnList();
+
+            const contentStr = JSON.stringify(merged, null, 2);
+            const encodedBase64 = btoa(unescape(encodeURIComponent(contentStr)));
+
+            const putBody = {
+                message: `Add ${added} entries to ${meta.file}`,
+                content: encodedBase64,
+                branch
+            };
+            if (remoteSha) putBody.sha = remoteSha;
+
+            const putRes = await fetch(apiUrl, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `Bearer ${creds.token}`,
+                    'Accept': 'application/vnd.github+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(putBody)
+            });
+
+            if (!putRes.ok) {
+                const errData = await putRes.json().catch(() => ({}));
+                throw new Error(errData.message || `GitHub PUT failed (${putRes.status})`);
+            }
+
+            validatedPreviewEntries = null;
+            document.getElementById('json-paste-box').value = '';
+            document.getElementById('preview-box').classList.add('hidden');
+            statusEl.innerText = `Committed +${added} new entries to ${meta.file} (Total in chapter: ${merged.length}).`;
+        } catch (e) {
+            statusEl.innerText = `Saved locally, but GitHub sync failed: ${e.message}`;
+        }
+    }
+
+    function downloadCurrentChapterJson() {
+        const chCode = document.getElementById('import-chapter-select').value;
+        const meta = CHAPTER_MANIFEST.find(c => c.code === chCode);
+        const data = chapterDataMap[chCode] || [];
+        const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = meta.file.split('/')[1];
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+    }
+
+    // Boot
+    initSelectors();
+    loadLocalState();
+    renderLearnList();
+    syncAllRepoChapterFiles();
+</script>
+
+</body>
+</html>

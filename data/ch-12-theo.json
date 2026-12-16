@@ -1,0 +1,42 @@
+[
+  {
+    "w": "THEIST",
+    "p": "NOUN",
+    "m": "One who believes in the existence of God"
+  },
+  {
+    "w": "ATHEIST",
+    "p": "NOUN",
+    "m": "One who does not believe in the existence of God"
+  },
+  {
+    "w": "AGNOSTIC",
+    "p": "NOUN",
+    "m": "One who is doubtful about the existence of God"
+  },
+  {
+    "w": "HENOTHEIST",
+    "p": "NOUN",
+    "m": "One who worships one god without denying the existence of other gods"
+  },
+  {
+    "w": "DEISM",
+    "p": "NOUN",
+    "m": "Belief in a single god who does not influence events"
+  },
+  {
+    "w": "MONOTHEISM",
+    "p": "NOUN",
+    "m": "Belief in a single god"
+  },
+  {
+    "w": "POLYTHEISM",
+    "p": "NOUN",
+    "m": "Belief in multiple gods"
+  },
+  {
+    "w": "THEOLOGIAN",
+    "p": "NOUN",
+    "m": "A person who is engaged in or is an expert in study of religion"
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "w": "TEMPLE",
+    "p": "NOUN",
+    "m": "Where Hindus worship"
+  },
+  {
+    "w": "CHURCH",
+    "p": "NOUN",
+    "m": "Where Christians worship"
+  },
+  {
+    "w": "GURUDWARA",
+    "p": "NOUN",
+    "m": "Where Sikhs worship"
+  },
+  {
+    "w": "MOSQUE",
+    "p": "NOUN",
+    "m": "Where Muslims worship"
+  },
+  {
+    "w": "SYNAGOGUE",
+    "p": "NOUN",
+    "m": "Where Jews worship"
+  },
+  {
+    "w": "CONVENT",
+    "p": "NOUN",
+    "m": "Where Nuns live"
+  },
+  {
+    "w": "VIHARA",
+    "p": "NOUN",
+    "m": "Where Buddhist monks live"
+  },
+  {
+    "w": "MONASTERY",
+    "p": "NOUN",
+    "m": "Where Monks live"
+  },
+  {
+    "w": "SHRINE",
+    "p": "NOUN",
+    "m": "A place of worship that is holy because of a connection with a holy person or object"
+  },
+  {
+    "w": "STUPA",
+    "p": "NOUN",
+    "m": "A dome-shaped structure erected as a Buddhist shrine"
+  },
+  {
+    "w": "MONK",
+    "p": "NOUN",
+    "m": "A member of a religious group of unmarried men who live in a monastery"
+  },
+  {
+    "w": "NUN",
+    "p": "NOUN",
+    "m": "A member of a female religious group who live in chastity and do not marry"
+  },
+  {
+    "w": "ALTAR",
+    "p": "NOUN",
+    "m": "A high table like structure that is the centre of a religious ceremony or used for making offerings to god"
+  },
+  {
+    "w": "CRUCIFIX",
+    "p": "NOUN",
+    "m": "A small model of a cross with a Jesus on it"
+  },
+  {
+    "w": "STOUP",
+    "p": "NOUN",
+    "m": "A basin for holy water especially on the wall near the door of a Church"
+  },
+  {
+    "w": "CONFESSIONAL",
+    "p": "NOUN",
+    "m": "An enclosed stall in a church divided by a curtain in which a priest sits to hear confessions"
+  },
+  {
+    "w": "SANCTUARY",
+    "p": "NOUN",
+    "m": "A sacred place set apart from the ordinary world / a place where animals are protected from being hunted"
+  }
+]

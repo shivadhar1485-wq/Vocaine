@@ -1,0 +1,442 @@
+[
+  {
+    "w": "ABLUTOMANIA",
+    "p": "NOUN",
+    "m": "Obsession for washing and bathing"
+  },
+  {
+    "w": "ABOULOMANIA",
+    "p": "NOUN",
+    "m": "Pathological indecisiveness (not able to make one's own decisions)"
+  },
+  {
+    "w": "AGORAMANIA",
+    "p": "NOUN",
+    "m": "Intense desire to be in open space"
+  },
+  {
+    "w": "ANDROMANIA",
+    "p": "NOUN",
+    "m": "Extreme sexual desire in females"
+  },
+  {
+    "w": "ANGLOMANIA",
+    "p": "NOUN",
+    "m": "Obsession for English and things related to the English"
+  },
+  {
+    "w": "ANTHOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal obsession with flowers"
+  },
+  {
+    "w": "APHRODISIOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal sexual interest"
+  },
+  {
+    "w": "ARITHMOMANIA",
+    "p": "NOUN",
+    "m": "Obsessive preoccupation with numbers"
+  },
+  {
+    "w": "BIBLIOMANIA",
+    "p": "NOUN",
+    "m": "Obsession for books"
+  },
+  {
+    "w": "BRUXOMANIA",
+    "p": "NOUN",
+    "m": "Compulsion for grinding teeth"
+  },
+  {
+    "w": "CACODEMOMANIA",
+    "p": "NOUN",
+    "m": "Pathological belief that one is inhabited by an evil spirit"
+  },
+  {
+    "w": "CHOREOMANIA",
+    "p": "NOUN",
+    "m": "Extreme obsession for dance"
+  },
+  {
+    "w": "CLINOMANIA",
+    "p": "NOUN",
+    "m": "Excessive desire to stay in bed"
+  },
+  {
+    "w": "COPROMANIA",
+    "p": "NOUN",
+    "m": "Obsession with faeces"
+  },
+  {
+    "w": "CYTHEROMANIA / HYSTEROMANIA",
+    "p": "NOUN",
+    "m": "Extreme sexual desire in woman (Andromania)"
+  },
+  {
+    "w": "DACNOMANIA",
+    "p": "NOUN",
+    "m": "A compulsive urge to bite people"
+  },
+  {
+    "w": "DEMONOMANIA",
+    "p": "NOUN",
+    "m": "Pathological belief that one is possessed by demons"
+  },
+  {
+    "w": "DINOMANIA",
+    "p": "NOUN",
+    "m": "Strong interest in dinosaurs"
+  },
+  {
+    "w": "DIPSOMANIA",
+    "p": "NOUN",
+    "m": "Excessive obsession for drinks"
+  },
+  {
+    "w": "DOROMANIA",
+    "p": "NOUN",
+    "m": "Obsession with giving gifts"
+  },
+  {
+    "w": "DRAPETOMANIA",
+    "p": "NOUN",
+    "m": "Intense desire to run away from home; dromomania"
+  },
+  {
+    "w": "ECDEMOMANIA",
+    "p": "NOUN",
+    "m": "Compulsive longing to travel or wander without purpose"
+  },
+  {
+    "w": "EGOMANIA",
+    "p": "NOUN",
+    "m": "Irrational self-centred attitude or self-praise"
+  },
+  {
+    "w": "ELEUTHEROMANIA",
+    "p": "NOUN",
+    "m": "Maniac desire for freedom"
+  },
+  {
+    "w": "ENOSIMANIA",
+    "p": "NOUN",
+    "m": "Pathological belief that one has committed an unpardonable sin"
+  },
+  {
+    "w": "EPOMANIA",
+    "p": "NOUN",
+    "m": "Craze for writing epics"
+  },
+  {
+    "w": "ERGASIOMANIA / ERGOMANIA",
+    "p": "NOUN",
+    "m": "Excessive desire to work; workaholism"
+  },
+  {
+    "w": "EROTOMANIA",
+    "p": "NOUN",
+    "m": "Abnormally powerful sex drive"
+  },
+  {
+    "w": "ETHNOMANIA",
+    "p": "NOUN",
+    "m": "Obsessive devotion to one's own people"
+  },
+  {
+    "w": "FLORIMANIA",
+    "p": "NOUN",
+    "m": "Craze for flowers; anthomania"
+  },
+  {
+    "w": "GAMOMANIA",
+    "p": "NOUN",
+    "m": "Obsession to marry again and again"
+  },
+  {
+    "w": "GRAPHOMANIA",
+    "p": "NOUN",
+    "m": "Obsession with writing"
+  },
+  {
+    "w": "GYNAECOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal sexual desire for women"
+  },
+  {
+    "w": "HAGIOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal obsession for sainthood"
+  },
+  {
+    "w": "HIEROMANIA",
+    "p": "NOUN",
+    "m": "Religious frenzy"
+  },
+  {
+    "w": "HIPPOMANIA",
+    "p": "NOUN",
+    "m": "Obsession with horses"
+  },
+  {
+    "w": "HYDROMANIA",
+    "p": "NOUN",
+    "m": "Irrational craving for water"
+  },
+  {
+    "w": "HYLOMANIA",
+    "p": "NOUN",
+    "m": "Excessive craziness towards materialism"
+  },
+  {
+    "w": "HYPERMANIA",
+    "p": "NOUN",
+    "m": "Severe mania"
+  },
+  {
+    "w": "HYPOMANIA",
+    "p": "NOUN",
+    "m": "Minor mania"
+  },
+  {
+    "w": "ICONOMANIA",
+    "p": "NOUN",
+    "m": "Obsession with icons or portraits"
+  },
+  {
+    "w": "IDOLOMANIA",
+    "p": "NOUN",
+    "m": "Obsessive devotion to idols"
+  },
+  {
+    "w": "INFOMANIA",
+    "p": "NOUN",
+    "m": "Excessive devotion to accumulating facts and information"
+  },
+  {
+    "w": "KLEPTOMANIA",
+    "p": "NOUN",
+    "m": "Obsession to steal"
+  },
+  {
+    "w": "LALOMANIA",
+    "p": "NOUN",
+    "m": "Obsession to talk a lot"
+  },
+  {
+    "w": "LOGOMANIA",
+    "p": "NOUN",
+    "m": "Extreme talkativeness"
+  },
+  {
+    "w": "MACROMANIA",
+    "p": "NOUN",
+    "m": "Obsession for huge things"
+  },
+  {
+    "w": "MEGALOMANIA",
+    "p": "NOUN",
+    "m": "Obsession for money, name and fame"
+  },
+  {
+    "w": "MELOMANIA",
+    "p": "NOUN",
+    "m": "Craze for music"
+  },
+  {
+    "w": "MICROMANIA",
+    "p": "NOUN",
+    "m": "Pathological belief that one is very small or one's body part has become small"
+  },
+  {
+    "w": "MONOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal obsession with a single thought or idea"
+  },
+  {
+    "w": "MYTHOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal tendency to tell lies; pseudomania"
+  },
+  {
+    "w": "NECROMANIA",
+    "p": "NOUN",
+    "m": "Sexual obsession or intercourse with dead bodies"
+  },
+  {
+    "w": "NOSOMANIA",
+    "p": "NOUN",
+    "m": "Morbid belief that one is suffering from a disease; hypochondria"
+  },
+  {
+    "w": "NOSTOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal desire to go back to familiar places or one's home"
+  },
+  {
+    "w": "NYMPHOMANIA",
+    "p": "NOUN",
+    "m": "Excessive sexual desire"
+  },
+  {
+    "w": "ONIOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal impulse to buy things"
+  },
+  {
+    "w": "ONOMAMANIA / ONOMATOMANIA",
+    "p": "NOUN",
+    "m": "Obsession with a particular word which the person uses repeatedly"
+  },
+  {
+    "w": "ONYCHOTILLOMANIA",
+    "p": "NOUN",
+    "m": "Compulsive urge to chew one's nails"
+  },
+  {
+    "w": "OPSOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal love for one kind of food"
+  },
+  {
+    "w": "PATHOMANIA",
+    "p": "NOUN",
+    "m": "Moral insanity"
+  },
+  {
+    "w": "PHAGOMANIA",
+    "p": "NOUN",
+    "m": "Excessive desire for food or eating"
+  },
+  {
+    "w": "PHARMACOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal obsession with drugs"
+  },
+  {
+    "w": "PHONOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal love for noise"
+  },
+  {
+    "w": "PHOTOMANIA",
+    "p": "NOUN",
+    "m": "Pathological desire for light or a fascination with photography"
+  },
+  {
+    "w": "PHYTOMANIA",
+    "p": "NOUN",
+    "m": "Obsession with plants"
+  },
+  {
+    "w": "PLANOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal desire to disobey social norms"
+  },
+  {
+    "w": "PLUTOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal desire for money"
+  },
+  {
+    "w": "POLEMOMANIA",
+    "p": "NOUN",
+    "m": "Obsession with war"
+  },
+  {
+    "w": "POLYMANIA",
+    "p": "NOUN",
+    "m": "Mania affecting several different mental faculties; total insanity"
+  },
+  {
+    "w": "PORIOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal compulsion to wander"
+  },
+  {
+    "w": "PORNOMANIA",
+    "p": "NOUN",
+    "m": "Obsession with pornography"
+  },
+  {
+    "w": "PYROMANIA",
+    "p": "NOUN",
+    "m": "Obsession to set things on fire"
+  },
+  {
+    "w": "RHINOTILLEXOMANIA",
+    "p": "NOUN",
+    "m": "Compulsive nose picking"
+  },
+  {
+    "w": "SATYROMANIA",
+    "p": "NOUN",
+    "m": "Excessive sexual desire in men; satyriasis"
+  },
+  {
+    "w": "SEBASTOMANIA",
+    "p": "NOUN",
+    "m": "Religious insanity"
+  },
+  {
+    "w": "EUTHENICS",
+    "p": "NOUN",
+    "m": "Science concerned with improving living conditions"
+  },
+  {
+    "w": "SITIOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal craving for food"
+  },
+  {
+    "w": "SOPHOMANIA",
+    "p": "NOUN",
+    "m": "Delusion that one has superior intelligence"
+  },
+  {
+    "w": "SQUANDERMANIA",
+    "p": "NOUN",
+    "m": "Irrational craziness for spending money wastefully"
+  },
+  {
+    "w": "THEOMANIA",
+    "p": "NOUN",
+    "m": "Belief that one is a god"
+  },
+  {
+    "w": "TOXICOMANIA",
+    "p": "NOUN",
+    "m": "Morbid craving for poison"
+  },
+  {
+    "w": "TRICHOTILLOMANIA",
+    "p": "NOUN",
+    "m": "A compulsive desire to pull out one's hair"
+  },
+  {
+    "w": "VERBOMANIA",
+    "p": "NOUN",
+    "m": "Craze for words; an abnormal talkativeness"
+  },
+  {
+    "w": "XENOMANIA",
+    "p": "NOUN",
+    "m": "Abnormal attachment to foreign things"
+  },
+  {
+    "w": "ZOOMANIA",
+    "p": "NOUN",
+    "m": "Insane fondness for animals"
+  },
+  {
+    "w": "LYPEMANIA",
+    "p": "ADJ",
+    "m": "Sad or tending to be sad or melancholic"
+  },
+  {
+    "w": "NARUOMANIA",
+    "p": "NOUN",
+    "m": "An uncontrollable desire for narcotics"
+  }
+]

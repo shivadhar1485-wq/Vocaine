@@ -1478,25 +1478,21 @@
     }
 
     function buildExamMcq(item, dir) {
-        // 1. Chapter-40 Homonyms: pull distractors directly from the same confusable cluster
+        // 1. Chapter-40 Homonyms: show ONLY the exact siblings in the confusable set
         if (item.clusterId && item.clusterSiblings?.length > 1) {
             const siblings = item.clusterSiblings;
-            const otherPool = shuffleArray(flatEntries.filter(e => e.clusterId !== item.clusterId && e.ch === 'Ch-40'));
-            const combined = [...siblings, ...otherPool].slice(0, Math.max(4, siblings.length));
-            const uniqueItems = Array.from(new Map(combined.map(x => [x.id, x])).values()).slice(0, 4);
-
             if (dir === 'forward') {
-                mcqOptions = shuffleArray(uniqueItems.map(u => ({ text: u.meaning, isCorrect: u.id === item.id })));
+                mcqOptions = shuffleArray(siblings.map(u => ({ text: u.meaning, isCorrect: u.id === item.id })));
                 currentMcqTargetText = item.meaning;
             } else {
-                mcqOptions = shuffleArray(uniqueItems.map(u => ({ text: u.word, isCorrect: u.id === item.id })));
+                mcqOptions = shuffleArray(siblings.map(u => ({ text: u.word, isCorrect: u.id === item.id })));
                 currentMcqTargetText = item.word;
             }
             renderMcqButtons();
             return;
         }
 
-        // 2. Chapter-39 Synonyms & Antonyms: test Synonym or Antonym with opposite-polarity trap
+        // 2. Chapter-39 Synonyms & Antonyms: 1 target + up to 3 opposites from the SAME word
         if (item.ch === 'Ch-39' && (item.syn?.length || item.ant?.length)) {
             const askAntonym = item.ant?.length > 0 && (item.syn?.length === 0 || Math.random() < 0.5);
             const targetList = askAntonym ? item.ant : item.syn;
@@ -1509,12 +1505,20 @@
             document.getElementById('sub-hint').innerText = `Meaning: ${item.meaning}`;
 
             const distractors = [];
-            if (trapList?.length) distractors.push(trapList[0].toUpperCase()); // Opposite-polarity exam trap
-            const otherCh39 = shuffleArray(flatEntries.filter(e => e.ch === 'Ch-39' && e.id !== item.id));
-            for (const o of otherCh39) {
-                const candidate = (o.syn?.[0] || o.word).toUpperCase();
-                if (candidate !== correctWord && !distractors.includes(candidate)) distractors.push(candidate);
+            // Prioritize up to 3 opposite-polarity words from the SAME headword
+            for (const t of shuffleArray(trapList || [])) {
+                const up = t.toUpperCase();
+                if (up !== correctWord && !distractors.includes(up)) distractors.push(up);
                 if (distractors.length >= 3) break;
+            }
+            // Only fall back to other Ch-39 words if the word has fewer than 3 opposites
+            if (distractors.length < 3) {
+                const otherCh39 = shuffleArray(flatEntries.filter(e => e.ch === 'Ch-39' && e.id !== item.id));
+                for (const o of otherCh39) {
+                    const candidate = (o.syn?.[0] || o.word).toUpperCase();
+                    if (candidate !== correctWord && !distractors.includes(candidate)) distractors.push(candidate);
+                    if (distractors.length >= 3) break;
+                }
             }
             while (distractors.length < 3) distractors.push('NONE OF THESE');
 
@@ -1527,14 +1531,31 @@
             return;
         }
 
-        // 3. Standard Chapters (OWS, Roots, Idioms, Foreign Words, Topical Chapters)
-        let sameBucket = flatEntries.filter(e => e.id !== item.id && e.ch === item.ch && (!item.sub || e.sub === item.sub));
+        // 3. Standard Chapters (OWS, Roots, Idioms, Foreign Words, Topical Chapters, Ch-01, Ch-16, Ch-23)
+        // Exclude identical meanings or identical headwords so synonyms/examples never compete
+        let sameBucket = flatEntries.filter(e =>
+            e.id !== item.id &&
+            e.ch === item.ch &&
+            (!item.sub || e.sub === item.sub) &&
+            e.meaning.toLowerCase() !== item.meaning.toLowerCase() &&
+            e.word.toUpperCase() !== item.word.toUpperCase()
+        );
         if (sameBucket.length < 3) {
-            const chapterFallback = flatEntries.filter(e => e.id !== item.id && e.ch === item.ch);
+            const chapterFallback = flatEntries.filter(e =>
+                e.id !== item.id &&
+                e.ch === item.ch &&
+                e.meaning.toLowerCase() !== item.meaning.toLowerCase() &&
+                e.word.toUpperCase() !== item.word.toUpperCase()
+            );
             sameBucket = [...sameBucket, ...shuffleArray(chapterFallback)];
         }
         if (sameBucket.length < 3) {
-            const globalFallback = flatEntries.filter(e => e.id !== item.id && e.pos === item.pos);
+            const globalFallback = flatEntries.filter(e =>
+                e.id !== item.id &&
+                e.pos === item.pos &&
+                e.meaning.toLowerCase() !== item.meaning.toLowerCase() &&
+                e.word.toUpperCase() !== item.word.toUpperCase()
+            );
             sameBucket = [...sameBucket, ...shuffleArray(globalFallback)];
         }
 

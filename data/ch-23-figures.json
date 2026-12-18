@@ -1,0 +1,67 @@
+[
+  {
+    "w": "SIMILE",
+    "p": "NOUN",
+    "m": "Compares two different things using 'like' or 'as'. (Eg: He fought as a tiger.)"
+  },
+  {
+    "w": "METAPHOR",
+    "p": "NOUN",
+    "m": "Directly refers to one thing by mentioning another. (Eg: Life is a journey.)"
+  },
+  {
+    "w": "PERSONIFICATION",
+    "p": "NOUN",
+    "m": "A non-living thing is described to look like a person. (Eg: Love is blind.)"
+  },
+  {
+    "w": "ALLITERATION",
+    "p": "NOUN",
+    "m": "Two or more neighbouring words have the same consonant sound. (Eg: Peter Piper picked a peck of pickled peppers.)"
+  },
+  {
+    "w": "HYPERBOLE",
+    "p": "NOUN",
+    "m": "Exaggeration is used for emphasis or effect. (Eg: I am so hungry that I can eat a horse.)"
+  },
+  {
+    "w": "ONOMATOPOEIA",
+    "p": "NOUN",
+    "m": "Words are based on the actual sound the thing produces. (Eg: Splash, buzz, hiss, pop, boom.)"
+  },
+  {
+    "w": "PARADOX",
+    "p": "NOUN",
+    "m": "The statement appears to contradict itself. (Eg: Less is more.)"
+  },
+  {
+    "w": "IRONY",
+    "p": "NOUN",
+    "m": "Use of words to convey a meaning opposite to what is actually said. (Eg: The unsinkable Titanic sank on its first voyage.)"
+  },
+  {
+    "w": "ALLUSION",
+    "p": "NOUN",
+    "m": "Refers to a famous person, place or historical event directly or through implication. (Eg: He met his Waterloo.)"
+  },
+  {
+    "w": "PUN",
+    "p": "NOUN",
+    "m": "Involves words with similar sound but different meaning. (Eg: A bicycle cannot stand as it is two tired.)"
+  },
+  {
+    "w": "EUPHEMISM",
+    "p": "NOUN",
+    "m": "Mild or indirect term substituting a harsh or offensive term. (Eg: He passed away.)"
+  },
+  {
+    "w": "OXYMORON",
+    "p": "NOUN",
+    "m": "Two words with opposite meanings used together. (Eg: Deafening silence.)"
+  },
+  {
+    "w": "ALLEGORY",
+    "p": "NOUN",
+    "m": "A story, play or picture where each character or event represents an idea or quality such as truth or evil. (Eg: Ramayana is an allegory of the triumph of good over evil.)"
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "w": "FLAMBOYANT",
+    "p": "ADJ",
+    "m": "Showy, noticeable in such a way that attracts a lot of attention"
+  },
+  {
+    "w": "OSTENTATIOUS",
+    "p": "ADJ",
+    "m": "Showy, noticeable in such a way that attracts a lot of attention"
+  },
+  {
+    "w": "POMPOUS",
+    "p": "ADJ",
+    "m": "Showy, noticeable in such a way that attracts a lot of attention"
+  },
+  {
+    "w": "PRETENTIOUS",
+    "p": "ADJ",
+    "m": "Showy, noticeable in such a way that attracts a lot of attention"
+  },
+  {
+    "w": "OBLIGED",
+    "p": "ADJ",
+    "m": "Thankful"
+  },
+  {
+    "w": "GRATEFUL",
+    "p": "ADJ",
+    "m": "Thankful"
+  },
+  {
+    "w": "BOOZE",
+    "p": "NOUN/VERB",
+    "m": "Liquor; to drink"
+  },
+  {
+    "w": "DRUNKARD",
+    "p": "NOUN",
+    "m": "One who drinks too much"
+  },
+  {
+    "w": "COLLABORATION",
+    "p": "NOUN",
+    "m": "Working together; partnership"
+  },
+  {
+    "w": "COLLUSION",
+    "p": "NOUN",
+    "m": "Collaboration for dishonest purpose"
+  },
+  {
+    "w": "MOROSE",
+    "p": "ADJ",
+    "m": "Sad, dejected, glum (similar idioms: in the doldrums, in the blues, to pull a long face)"
+  },
+  {
+    "w": "GLOOMY",
+    "p": "ADJ",
+    "m": "Sad, dejected, glum"
+  },
+  {
+    "w": "GLOOM",
+    "p": "NOUN",
+    "m": "Sadness, dejection"
+  },
+  {
+    "w": "ECSTATIC",
+    "p": "ADJ",
+    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
+  },
+  {
+    "w": "EUPHORIC",
+    "p": "ADJ",
+    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
+  },
+  {
+    "w": "GLEEFUL",
+    "p": "ADJ",
+    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
+  },
+  {
+    "w": "BLISSFUL",
+    "p": "ADJ",
+    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
+  },
+  {
+    "w": "IDIOSYNCRASY",
+    "p": "NOUN",
+    "m": "Weird or strange behaviour, eccentric"
+  },
+  {
+    "w": "AT HOME",
+    "p": "PHRASE",
+    "m": "Comfortable, at ease"
+  },
+  {
+    "w": "TO LET ONE'S HAIR DOWN",
+    "p": "PHRASE",
+    "m": "Comfortable, at ease; to relax"
+  },
+  {
+    "w": "SLOTHFUL",
+    "p": "ADJ",
+    "m": "Lazy, indolent, idle, lethargic, sluggish, languid, dormant, inactive (similar idioms: to let the grass grow under one's feet, kick one's heels)"
+  },
+  {
+    "w": "ENERVATED",
+    "p": "ADJ",
+    "m": "With little or no energy"
+  },
+  {
+    "w": "AMIABLE",
+    "p": "ADJ",
+    "m": "Friendly, amicable, cordial, genial"
+  },
+  {
+    "w": "AFFABLE",
+    "p": "ADJ",
+    "m": "Friendly, amicable, cordial, genial"
+  },
+  {
+    "w": "AMITY",
+    "p": "NOUN",
+    "m": "Friendship"
+  },
+  {
+    "w": "CUDDLE",
+    "p": "VERB/NOUN",
+    "m": "To hold someone/something closely in your arm, hug, embrace, snuggle"
+  },
+  {
+    "w": "DEBONAIR",
+    "p": "ADJ",
+    "m": "Having a sophisticated charm, suave, sophisticated, urbane, cultured"
+  },
+  {
+    "w": "FURIOUS",
+    "p": "ADJ",
+    "m": "Very angry"
+  },
+  {
+    "w": "WRATHFUL",
+    "p": "ADJ",
+    "m": "Very angry"
+  },
+  {
+    "w": "IRATE",
+    "p": "ADJ",
+    "m": "Very angry"
+  },
+  {
+    "w": "OUTRAGED",
+    "p": "ADJ",
+    "m": "Very angry"
+  },
+  {
+    "w": "INDIGNANT",
+    "p": "ADJ",
+    "m": "Very angry"
+  },
+  {
+    "w": "BASK",
+    "p": "VERB",
+    "m": "To lie or sit in a place where you can enjoy the warmth"
+  },
+  {
+    "w": "DROWSY",
+    "p": "ADJ",
+    "m": "Sleepy"
+  },
+  {
+    "w": "SOMNOLENT",
+    "p": "ADJ",
+    "m": "Sleepy (similar: forty winks, cat nap, nap, siesta)"
+  },
+  {
+    "w": "DOZE OFF",
+    "p": "PHRASAL VERB",
+    "m": "Take short sleep"
+  },
+  {
+    "w": "APPLAUD",
+    "p": "VERB",
+    "m": "To praise, exalt, acclaim, appreciate"
+  },
+  {
+    "w": "EXTOL",
+    "p": "VERB",
+    "m": "To praise, exalt, acclaim, appreciate"
+  },
+  {
+    "w": "LAUD",
+    "p": "VERB/NOUN",
+    "m": "To praise, exalt, acclaim, appreciate"
+  },
+  {
+    "w": "ADULATION",
+    "p": "NOUN",
+    "m": "Praise, exaltation, acclaim, appreciation"
+  },
+  {
+    "w": "APPROBATION",
+    "p": "NOUN",
+    "m": "Praise, approval, appreciation"
+  },
+  {
+    "w": "OVATION",
+    "p": "NOUN",
+    "m": "Praise, acclaim, appreciation"
+  },
+  {
+    "w": "HATS OFF",
+    "p": "PHRASE",
+    "m": "To praise, appreciate"
+  },
+  {
+    "w": "CHILDISH",
+    "p": "ADJ",
+    "m": "Foolish, immature, puerile, nitwit, asinine, silly, nincompoop"
+  },
+  {
+    "w": "LUDICROUS",
+    "p": "ADJ",
+    "m": "Foolish, immature, puerile, nitwit, asinine, silly, nincompoop"
+  },
+  {
+    "w": "FASTIDIOUS",
+    "p": "ADJ",
+    "m": "Hard to please, snobbish"
+  },
+  {
+    "w": "GLUTTON",
+    "p": "NOUN",
+    "m": "One who eats too much, voracious eater"
+  },
+  {
+    "w": "GOURMAND",
+    "p": "NOUN",
+    "m": "One who eats too much, voracious eater"
+  },
+  {
+    "w": "THRILLED",
+    "p": "ADJ",
+    "m": "Excited and happy, enthusiastic"
+  },
+  {
+    "w": "EXHILARATED",
+    "p": "ADJ",
+    "m": "Excited and happy, enthusiastic"
+  },
+  {
+    "w": "ELATED",
+    "p": "ADJ",
+    "m": "Excited and happy, enthusiastic"
+  },
+  {
+    "w": "WINK",
+    "p": "VERB",
+    "m": "To close and open one eye quickly"
+  },
+  {
+    "w": "IRKED",
+    "p": "ADJ",
+    "m": "A little angry or upset, piqued"
+  },
+  {
+    "w": "MIFFED",
+    "p": "ADJ",
+    "m": "A little angry or upset, piqued"
+  },
+  {
+    "w": "ANNOYED",
+    "p": "ADJ",
+    "m": "A little angry or upset, piqued"
+  },
+  {
+    "w": "AGHAST",
+    "p": "ADJ",
+    "m": "Filled with extreme surprise"
+  },
+  {
+    "w": "FLABBERGAST",
+    "p": "ADJ",
+    "m": "Filled with extreme surprise"
+  },
+  {
+    "w": "DUMBFOUNDED",
+    "p": "ADJ",
+    "m": "Filled with extreme surprise"
+  },
+  {
+    "w": "HILARIOUS",
+    "p": "ADJ",
+    "m": "Extremely funny, comic"
+  },
+  {
+    "w": "SUPERB",
+    "p": "ADJ",
+    "m": "Very impressive and attractive"
+  },
+  {
+    "w": "OUTSTANDING",
+    "p": "ADJ",
+    "m": "Very impressive and attractive"
+  },
+  {
+    "w": "MAGNIFICENT",
+    "p": "ADJ",
+    "m": "Very impressive and attractive"
+  },
+  {
+    "w": "STUPENDOUS",
+    "p": "ADJ",
+    "m": "Very impressive and attractive"
+  },
+  {
+    "w": "SPLENDID",
+    "p": "ADJ",
+    "m": "Very impressive and attractive"
+  },
+  {
+    "w": "SPECTACULAR",
+    "p": "ADJ",
+    "m": "Very impressive and attractive"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "w": "ANNAL",
+    "p": "NOUN",
+    "m": "A record of the events of one year / A record of one item in a chronicle"
+  },
+  {
+    "w": "ANTIQUITY",
+    "p": "NOUN",
+    "m": "The ancient past, a building or object from ancient times"
+  },
+  {
+    "w": "ARCHIVE",
+    "p": "NOUN",
+    "m": "A place where historical documents are kept"
+  },
+  {
+    "w": "ARTE-FACT",
+    "p": "NOUN",
+    "m": "An ornament, tool or any object made by a human being"
+  },
+  {
+    "w": "BARBARIAN",
+    "p": "NOUN",
+    "m": "An uncivilized person with no culture"
+  },
+  {
+    "w": "CIVILIZED",
+    "p": "ADJ",
+    "m": "Well organized having a high level of social and cultural development"
+  },
+  {
+    "w": "BIBLIOGRAPHY",
+    "p": "NOUN",
+    "m": "A list of books and articles used by someone when writing a particular book"
+  },
+  {
+    "w": "BOURGEOISIE",
+    "p": "NOUN",
+    "m": "Of middle class"
+  },
+  {
+    "w": "CHARTER",
+    "p": "NOUN",
+    "m": "A written statement of the rights, beliefs and purposes of an organization"
+  },
+  {
+    "w": "CHRONOLOGY",
+    "p": "NOUN",
+    "m": "The order in which a series of events happened"
+  },
+  {
+    "w": "CIRCA",
+    "p": "ADV",
+    "m": "(Used with dates) about, approximately"
+  },
+  {
+    "w": "COLONY",
+    "p": "NOUN",
+    "m": "A country ruled by another"
+  },
+  {
+    "w": "DOSSIER",
+    "p": "NOUN",
+    "m": "A collection of papers containing detailed information about a person, an event or a subject"
+  },
+  {
+    "w": "ENLIGHTENMENT",
+    "p": "NOUN",
+    "m": "The process of gaining knowledge and understanding something"
+  },
+  {
+    "w": "EPIGRAPH",
+    "p": "NOUN",
+    "m": "An inscription on a building, a monument or a quotation at the beginning of a literary work"
+  },
+  {
+    "w": "EPOCH",
+    "p": "NOUN",
+    "m": "A period of time in history that is important"
+  },
+  {
+    "w": "ERA",
+    "p": "NOUN",
+    "m": "A period of time in history"
+  },
+  {
+    "w": "FEUDALISM",
+    "p": "NOUN",
+    "m": "The social system in which people were given land and protection by people of higher rank and worked and fought for them in return"
+  },
+  {
+    "w": "FOLKLORE",
+    "p": "NOUN",
+    "m": "Traditional stories and beliefs"
+  },
+  {
+    "w": "GENEALOGY",
+    "p": "NOUN",
+    "m": "The study of family history"
+  },
+  {
+    "w": "HAGIOGRAPHY",
+    "p": "NOUN",
+    "m": "The biography of saints and of people who are treated with extreme admiration"
+  },
+  {
+    "w": "HEGEMONY",
+    "p": "NOUN",
+    "m": "Control and dominance of one country or group over another"
+  },
+  {
+    "w": "LINGUISTICS",
+    "p": "NOUN",
+    "m": "Study of languages"
+  },
+  {
+    "w": "IMPERIALISM",
+    "p": "NOUN",
+    "m": "A political system in which a rich and powerful country controls other countries"
+  },
+  {
+    "w": "JOURNAL",
+    "p": "NOUN",
+    "m": "A newspaper or a magazine, periodical"
+  },
+  {
+    "w": "LACUNA",
+    "p": "NOUN",
+    "m": "A gap or missing part especially in a book or any other piece of writing"
+  },
+  {
+    "w": "LEGEND",
+    "p": "NOUN",
+    "m": "An old story that may or may not be true"
+  },
+  {
+    "w": "LORE",
+    "p": "NOUN",
+    "m": "Set of beliefs, stories and information that is not written but passed from one person to another"
+  },
+  {
+    "w": "MANUSCRIPT",
+    "p": "NOUN",
+    "m": "A handwritten copy of a book"
+  },
+  {
+    "w": "MIGRATION",
+    "p": "NOUN",
+    "m": "The movement of large number of people from one place to another especially for livelihood"
+  },
+  {
+    "w": "MYTH",
+    "p": "NOUN",
+    "m": "A traditional or legendary story"
+  },
+  {
+    "w": "MYTHOLOGY",
+    "p": "NOUN",
+    "m": "Very old stories and the beliefs contained in them"
+  },
+  {
+    "w": "MONOGRAPH",
+    "p": "NOUN",
+    "m": "A detailed written story of a single specialized subject"
+  },
+  {
+    "w": "NUMISMATISM",
+    "p": "NOUN",
+    "m": "Study of coins and medals"
+  },
+  {
+    "w": "PALEOGRAPHY",
+    "p": "NOUN",
+    "m": "The study of the handwritings of the past"
+  },
+  {
+    "w": "PHILATELIST",
+    "p": "NOUN",
+    "m": "A person who studies postage stamps"
+  },
+  {
+    "w": "PHILOLOGY",
+    "p": "NOUN",
+    "m": "The study of the history of language"
+  },
+  {
+    "w": "RADICAL",
+    "p": "ADJ",
+    "m": "Very great, complete / wanting great social or political change"
+  },
+  {
+    "w": "RENAISSANCE",
+    "p": "NOUN",
+    "m": "A revival of or renewed interest in something"
+  },
+  {
+    "w": "REVOLUTION",
+    "p": "NOUN",
+    "m": "A sudden or complete change / An action taken by a large group of people to try to change the government of a country especially by violent action"
+  },
+  {
+    "w": "ROMANTICISM",
+    "p": "NOUN",
+    "m": "The state of being romantic in a sentimental way, a movement in the arts and literature that originated in the late 18th century"
+  },
+  {
+    "w": "SIGILLOGRAPHY",
+    "p": "NOUN",
+    "m": "The study of seals"
+  },
+  {
+    "w": "EPITAPH",
+    "p": "NOUN",
+    "m": "Inscriptions on a tomb"
+  }
+]

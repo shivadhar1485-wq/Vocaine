@@ -1,0 +1,307 @@
+[
+  {
+    "w": "ABATTOIR",
+    "p": "NOUN",
+    "m": "A place where animals are slaughtered"
+  },
+  {
+    "w": "APIARY",
+    "p": "NOUN",
+    "m": "A place where bees are kept"
+  },
+  {
+    "w": "AQUARIUM",
+    "p": "NOUN",
+    "m": "A tank for fishes"
+  },
+  {
+    "w": "ARCHIVES",
+    "p": "NOUN",
+    "m": "A place where government records are kept"
+  },
+  {
+    "w": "ARENA",
+    "p": "NOUN",
+    "m": "A place where public entertainments are held"
+  },
+  {
+    "w": "ARSENAL",
+    "p": "NOUN",
+    "m": "A place for ammunition and weapons"
+  },
+  {
+    "w": "ASYLUM",
+    "p": "NOUN",
+    "m": "A place for refugees"
+  },
+  {
+    "w": "AVIARY",
+    "p": "NOUN",
+    "m": "A place where birds are kept"
+  },
+  {
+    "w": "BURROW",
+    "p": "NOUN",
+    "m": "The dwelling place of an animal underground"
+  },
+  {
+    "w": "CACHE",
+    "p": "NOUN",
+    "m": "A place where something is hidden and stored"
+  },
+  {
+    "w": "CAGE",
+    "p": "NOUN",
+    "m": "A place for birds or animals"
+  },
+  {
+    "w": "CASINO",
+    "p": "NOUN",
+    "m": "A place to gamble"
+  },
+  {
+    "w": "CEMETERY",
+    "p": "NOUN",
+    "m": "A graveyard where the dead are buried"
+  },
+  {
+    "w": "CHALET",
+    "p": "NOUN",
+    "m": "A wooden house usually one built on a mountain area"
+  },
+  {
+    "w": "CLOAKROOM",
+    "p": "NOUN",
+    "m": "A place for luggage at a railway station"
+  },
+  {
+    "w": "CONVENT",
+    "p": "NOUN",
+    "m": "A residence for nuns"
+  },
+  {
+    "w": "COOP",
+    "p": "NOUN",
+    "m": "Where chickens live"
+  },
+  {
+    "w": "CRÈCHE",
+    "p": "NOUN",
+    "m": "A nursery where children of working parents are cared for while their parents are at work"
+  },
+  {
+    "w": "CREMATORIUM",
+    "p": "NOUN",
+    "m": "A cremation ground where the funeral rites are performed"
+  },
+  {
+    "w": "DECANTER",
+    "p": "NOUN",
+    "m": "An ornamental glass bottle for holding wine or other alcoholic drinks"
+  },
+  {
+    "w": "DISPENSARY",
+    "p": "NOUN",
+    "m": "A place where medicines are prepared for patients"
+  },
+  {
+    "w": "DORMITORY",
+    "p": "NOUN",
+    "m": "A large bedroom with a number of beds in it"
+  },
+  {
+    "w": "DOVECOT",
+    "p": "NOUN",
+    "m": "A house or box in which pigeons or doves live"
+  },
+  {
+    "w": "DOWAR",
+    "p": "NOUN",
+    "m": "A camp of tents in an Arabic country"
+  },
+  {
+    "w": "DREY",
+    "p": "NOUN",
+    "m": "A squirrel's home"
+  },
+  {
+    "w": "ELYSIUM",
+    "p": "NOUN",
+    "m": "A paradise with perfect happiness"
+  },
+  {
+    "w": "EYRIE / AERIE",
+    "p": "NOUN",
+    "m": "A nest of a bird of prey"
+  },
+  {
+    "w": "GRANARY",
+    "p": "NOUN",
+    "m": "A place for storing grains"
+  },
+  {
+    "w": "GYMNASIUM",
+    "p": "NOUN",
+    "m": "A place where people go to exercise"
+  },
+  {
+    "w": "HANGAR",
+    "p": "NOUN",
+    "m": "A place for housing aeroplanes"
+  },
+  {
+    "w": "HIVE",
+    "p": "NOUN",
+    "m": "Where honeybees live"
+  },
+  {
+    "w": "HUTCH",
+    "p": "NOUN",
+    "m": "A wooden box with a front of wire for rabbits or other small animals"
+  },
+  {
+    "w": "IGLOO",
+    "p": "NOUN",
+    "m": "The house made of ice by an Eskimo"
+  },
+  {
+    "w": "INFIRMARY",
+    "p": "NOUN",
+    "m": "A home for old and infirm persons"
+  },
+  {
+    "w": "INSECTARIUM",
+    "p": "NOUN",
+    "m": "A place for keeping or breeding insects"
+  },
+  {
+    "w": "KABITKA",
+    "p": "NOUN",
+    "m": "A circular tent used by various nomadic people"
+  },
+  {
+    "w": "KENNEL",
+    "p": "NOUN",
+    "m": "A house for a dog"
+  },
+  {
+    "w": "LAIR / DEN",
+    "p": "NOUN",
+    "m": "The resting place of a wild animal"
+  },
+  {
+    "w": "LEVERET",
+    "p": "NOUN",
+    "m": "Where a hare lives"
+  },
+  {
+    "w": "MENAGERIE",
+    "p": "NOUN",
+    "m": "A collection of wild or foreign animals kept especially for exhibition / A strange or diverse collection of people or things"
+  },
+  {
+    "w": "MINT",
+    "p": "NOUN",
+    "m": "A place where money is coined"
+  },
+  {
+    "w": "MONASTERY",
+    "p": "NOUN",
+    "m": "A residence for monks or priests"
+  },
+  {
+    "w": "MORGUE",
+    "p": "NOUN",
+    "m": "A place where dead bodies are kept"
+  },
+  {
+    "w": "MORTUARY",
+    "p": "NOUN",
+    "m": "A place where dead bodies are kept for post mortem"
+  },
+  {
+    "w": "ORCHARD",
+    "p": "NOUN",
+    "m": "A place where trees are grown for fruit"
+  },
+  {
+    "w": "ORPHANAGE",
+    "p": "NOUN",
+    "m": "A place where orphans or homeless are housed"
+  },
+  {
+    "w": "PEN / BYRE",
+    "p": "NOUN",
+    "m": "A house or shelter for cows or livestock"
+  },
+  {
+    "w": "PORTFOLIO",
+    "p": "NOUN",
+    "m": "A portable case for holding papers, photos etc."
+  },
+  {
+    "w": "RESERVOIR",
+    "p": "NOUN",
+    "m": "A place where water is collected and stored"
+  },
+  {
+    "w": "RESORT",
+    "p": "NOUN",
+    "m": "A place frequented for reasons of pleasure or health"
+  },
+  {
+    "w": "SANATORIUM",
+    "p": "NOUN",
+    "m": "A place for the sick to recover health"
+  },
+  {
+    "w": "SCULLERY",
+    "p": "NOUN",
+    "m": "A place where plates, dishes, pots and other cooking utensils are washed up"
+  },
+  {
+    "w": "SHEATH / SCABBARD",
+    "p": "NOUN",
+    "m": "A case in which the blade of sword is kept"
+  },
+  {
+    "w": "STABLE",
+    "p": "NOUN",
+    "m": "A house or shelter for a horse"
+  },
+  {
+    "w": "STY",
+    "p": "NOUN",
+    "m": "A place where pigs are kept"
+  },
+  {
+    "w": "TANNERY",
+    "p": "NOUN",
+    "m": "A place where leather is tanned"
+  },
+  {
+    "w": "WARDROBE",
+    "p": "NOUN",
+    "m": "A place or almirah for clothes"
+  },
+  {
+    "w": "WIGWAM / TEPEE",
+    "p": "NOUN",
+    "m": "A rounded structure made from a frame of poles covered with grass, cloth etc."
+  },
+  {
+    "w": "FOYER",
+    "p": "NOUN",
+    "m": "An entrance hall or other open area in a building used by the public, especially a hotel or theatre"
+  },
+  {
+    "w": "PENETRALIA",
+    "p": "NOUN",
+    "m": "The innermost parts of a building; a secret or hidden place"
+  },
+  {
+    "w": "PORTICO",
+    "p": "NOUN",
+    "m": "A covered entrance to a building"
+  }
+]

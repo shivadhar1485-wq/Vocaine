@@ -1,0 +1,127 @@
+[
+  {
+    "w": "AQUA",
+    "p": "NOUN",
+    "m": "Water / a solution especially in water"
+  },
+  {
+    "w": "AERATION",
+    "p": "NOUN",
+    "m": "The introduction of air into a material"
+  },
+  {
+    "w": "BAROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures air pressure"
+  },
+  {
+    "w": "ALLOY",
+    "p": "NOUN",
+    "m": "A mixture of two types of metals"
+  },
+  {
+    "w": "CATALYST",
+    "p": "NOUN",
+    "m": "A substance that makes a chemical reaction happen as required / A person or a thing that causes a change"
+  },
+  {
+    "w": "CLUSTER",
+    "p": "NOUN",
+    "m": "A group of things that are or grow together"
+  },
+  {
+    "w": "COMBUSTIBLE",
+    "p": "ADJ",
+    "m": "Able to catch fire easily"
+  },
+  {
+    "w": "FLAMMABLE",
+    "p": "ADJ",
+    "m": "Able to catch fire easily"
+  },
+  {
+    "w": "INFLAMMABLE",
+    "p": "ADJ",
+    "m": "Able to catch fire easily"
+  },
+  {
+    "w": "NON-COMBUSTIBLE",
+    "p": "ADJ",
+    "m": "That does not burn if exposed to fire / incombustible"
+  },
+  {
+    "w": "CONDENSATION",
+    "p": "NOUN",
+    "m": "The process of changing gas into liquid"
+  },
+  {
+    "w": "CORROSION",
+    "p": "NOUN",
+    "m": "A natural process that converts a refined metal into an oxide"
+  },
+  {
+    "w": "CRYSTAL",
+    "p": "NOUN",
+    "m": "A regular shape that some minerals form when they become solid"
+  },
+  {
+    "w": "DIFFUSION",
+    "p": "NOUN",
+    "m": "The state of being spread out or transmitted in different directions"
+  },
+  {
+    "w": "DISPERSION",
+    "p": "NOUN",
+    "m": "The process by which things are spread over a wide area"
+  },
+  {
+    "w": "EFFERVESCENCE",
+    "p": "NOUN",
+    "m": "Property of forming bubbles / the state of being active and full of energy"
+  },
+  {
+    "w": "HYDRATE",
+    "p": "VERB",
+    "m": "To make something take in water"
+  },
+  {
+    "w": "INERT",
+    "p": "ADJ",
+    "m": "Not able to move, act or react"
+  },
+  {
+    "w": "INSULATOR",
+    "p": "NOUN",
+    "m": "A material or device used to prevent heat, electricity or sound from escaping"
+  },
+  {
+    "w": "CONDUCTOR",
+    "p": "NOUN",
+    "m": "A substance that allows heat or electricity to pass through"
+  },
+  {
+    "w": "MANOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures pressure of gas or liquid"
+  },
+  {
+    "w": "PRECISION",
+    "p": "NOUN",
+    "m": "The quality of being clear or exact"
+  },
+  {
+    "w": "TARNISH",
+    "p": "VERB",
+    "m": "To become or make something less bright and shiny / to spoil the good opinion people have of someone or something"
+  },
+  {
+    "w": "VACUUM",
+    "p": "NOUN",
+    "m": "A space that is completely empty"
+  },
+  {
+    "w": "SUBLIMATION",
+    "p": "NOUN",
+    "m": "The process of changing from solid to gas / the act of expressing strong emotions"
+  }
+]

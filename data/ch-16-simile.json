@@ -1,312 +1,64 @@
 [
-  {
-    "w": "AS BALD AS A BADGER / AN EGG",
-    "p": "IDIOM",
-    "m": "Simile for completely bald (compare to: a badger / an egg)"
-  },
-  {
-    "w": "AS BLACK AS COAL",
-    "p": "IDIOM",
-    "m": "Simile for completely black (compare to: coal)"
-  },
-  {
-    "w": "AS BLIND AS A BAT / MOLE",
-    "p": "IDIOM",
-    "m": "Simile for completely blind or unable to see clearly (compare to: a bat / mole)"
-  },
-  {
-    "w": "AS BUSY AS A BEE",
-    "p": "IDIOM",
-    "m": "Simile for constantly busy and hardworking (compare to: a bee)"
-  },
-  {
-    "w": "AS HAPPY / GAY / MERRY / CHEERFUL AS A LARK",
-    "p": "IDIOM",
-    "m": "Simile for carefree and very happy (compare to: a lark)"
-  },
-  {
-    "w": "AS BRAVE AS A LION",
-    "p": "IDIOM",
-    "m": "Simile for fearless and very brave (compare to: a lion)"
-  },
-  {
-    "w": "AS BRIGHT AS THE LIGHT",
-    "p": "IDIOM",
-    "m": "Simile for extremely bright (compare to: the light)"
-  },
-  {
-    "w": "AS CLEAR AS CRYSTAL",
-    "p": "IDIOM",
-    "m": "Simile for completely transparent or easy to understand (compare to: crystal)"
-  },
-  {
-    "w": "AS COLD AS A CUCUMBER",
-    "p": "IDIOM",
-    "m": "Simile for very cold, or calm and composed (compare to: a cucumber)"
-  },
-  {
-    "w": "AS CUNNING AS A FOX",
-    "p": "IDIOM",
-    "m": "Simile for sly and clever (compare to: a fox)"
-  },
-  {
-    "w": "AS DARK AS MIDNIGHT",
-    "p": "IDIOM",
-    "m": "Simile for pitch dark (compare to: midnight)"
-  },
-  {
-    "w": "AS DEEP AS A WELL",
-    "p": "IDIOM",
-    "m": "Simile for very deep (compare to: a well)"
-  },
-  {
-    "w": "AS DRUNK AS A LORD",
-    "p": "IDIOM",
-    "m": "Simile for heavily intoxicated (compare to: a lord)"
-  },
-  {
-    "w": "AS HOT AS FIRE / FURNACE",
-    "p": "IDIOM",
-    "m": "Simile for scorching hot (compare to: fire / a furnace)"
-  },
-  {
-    "w": "AS INNOCENT AS A DOVE",
-    "p": "IDIOM",
-    "m": "Simile for pure and completely innocent (compare to: a dove)"
-  },
-  {
-    "w": "AS LIGHT AS A FEATHER",
-    "p": "IDIOM",
-    "m": "Simile for extremely light in weight (compare to: a feather)"
-  },
-  {
-    "w": "AS OBSTINATE AS A MULE",
-    "p": "IDIOM",
-    "m": "Simile for extremely stubborn (compare to: a mule)"
-  },
-  {
-    "w": "AS MERRY AS A CRICKET",
-    "p": "IDIOM",
-    "m": "Simile for lively and cheerful (compare to: a cricket)"
-  },
-  {
-    "w": "AS RED AS ROSE",
-    "p": "IDIOM",
-    "m": "Simile for bright red or flushed (compare to: a rose)"
-  },
-  {
-    "w": "AS DUMB AS A STATUE",
-    "p": "IDIOM",
-    "m": "Simile for completely silent or speechless (compare to: a statue)"
-  },
-  {
-    "w": "AS DRY AS DUST",
-    "p": "IDIOM",
-    "m": "Simile for completely dry or dull (compare to: dust)"
-  },
-  {
-    "w": "AS FREE AS THE AIR / A BIRD",
-    "p": "IDIOM",
-    "m": "Simile for completely free without restriction (compare to: the air / a bird)"
-  },
-  {
-    "w": "AS FRESH AS A DAISY",
-    "p": "IDIOM",
-    "m": "Simile for energetic, clean, and refreshed (compare to: a daisy)"
-  },
-  {
-    "w": "AS GAUDY / PROUD / VAIN AS A PEACOCK",
-    "p": "IDIOM",
-    "m": "Simile for showy, proud, or vain (compare to: a peacock)"
-  },
-  {
-    "w": "AS GENTLE AS A LAMB",
-    "p": "IDIOM",
-    "m": "Simile for mild, meek, and gentle (compare to: a lamb)"
-  },
-  {
-    "w": "AS GOOD AS GOLD",
-    "p": "IDIOM",
-    "m": "Simile for well-behaved or genuine (compare to: gold)"
-  },
-  {
-    "w": "AS GREEN AS GRASS",
-    "p": "IDIOM",
-    "m": "Simile for bright green, or naive and inexperienced (compare to: grass)"
-  },
-  {
-    "w": "AS HARD AS A STONE / NAIL",
-    "p": "IDIOM",
-    "m": "Simile for physically solid or emotionally tough (compare to: a stone / nail)"
-  },
-  {
-    "w": "AS HEAVY AS LEAD",
-    "p": "IDIOM",
-    "m": "Simile for extremely heavy (compare to: lead)"
-  },
-  {
-    "w": "AS ROUND AS A BALL",
-    "p": "IDIOM",
-    "m": "Simile for perfectly spherical or plump (compare to: a ball)"
-  },
-  {
-    "w": "AS SHARP AS A NEEDLE",
-    "p": "IDIOM",
-    "m": "Simile for keen, quick-witted, or pointed (compare to: a needle)"
-  },
-  {
-    "w": "AS SILENT AS THE DEAD / THE GRAVE",
-    "p": "IDIOM",
-    "m": "Simile for completely silent (compare to: the dead / the grave)"
-  },
-  {
-    "w": "AS SLENDER AS A THREAD",
-    "p": "IDIOM",
-    "m": "Simile for very thin or fragile (compare to: a thread)"
-  },
-  {
-    "w": "AS SMOOTH AS VELVET",
-    "p": "IDIOM",
-    "m": "Simile for remarkably soft and smooth (compare to: velvet)"
-  },
-  {
-    "w": "AS FIRM / STEADY AS A ROCK",
-    "p": "IDIOM",
-    "m": "Simile for unshakeable and reliable (compare to: a rock)"
-  },
-  {
-    "w": "AS STUPID AS A DONKEY",
-    "p": "IDIOM",
-    "m": "Simile for foolish or unintelligent (compare to: a donkey)"
-  },
-  {
-    "w": "AS SURE AS DEATH",
-    "p": "IDIOM",
-    "m": "Simile for completely certain and inevitable (compare to: death)"
-  },
-  {
-    "w": "AS SWEET AS HONEY",
-    "p": "IDIOM",
-    "m": "Simile for very sweet or pleasant (compare to: honey)"
-  },
-  {
-    "w": "AS TIMID AS A HARE",
-    "p": "IDIOM",
-    "m": "Simile for easily frightened and shy (compare to: a hare)"
-  },
-  {
-    "w": "AS UGLY AS A SCARECROW",
-    "p": "IDIOM",
-    "m": "Simile for ragged or unattractive (compare to: a scarecrow)"
-  },
-  {
-    "w": "AS WHITE AS SNOW",
-    "p": "IDIOM",
-    "m": "Simile for pure white (compare to: snow)"
-  },
-  {
-    "w": "AS WISE AS SOLOMON",
-    "p": "IDIOM",
-    "m": "Simile for extraordinarily wise (compare to: Solomon)"
-  },
-  {
-    "w": "AS YELLOW AS SAFFRON",
-    "p": "IDIOM",
-    "m": "Simile for deep golden yellow (compare to: saffron)"
-  },
-  {
-    "w": "TO SPREAD LIKE WILD FIRE",
-    "p": "IDIOM",
-    "m": "Simile for spreading rapidly and uncontrollably (compare to: wild fire)"
-  },
-  {
-    "w": "TO FOLLOW AS A SHADOW",
-    "p": "IDIOM",
-    "m": "Simile for following closely and constantly (compare to: a shadow)"
-  },
-  {
-    "w": "AS DEAD AS A DOOR NAIL",
-    "p": "IDIOM",
-    "m": "Simile for unmistakably dead or obsolete (compare to: a door nail)"
-  },
-  {
-    "w": "AS EASY AS ABC",
-    "p": "IDIOM",
-    "m": "Simile for extremely simple (compare to: ABC)"
-  },
-  {
-    "w": "AS SLOW AS A SNAIL / TORTOISE",
-    "p": "IDIOM",
-    "m": "Simile for moving very slowly (compare to: a snail / tortoise)"
-  },
-  {
-    "w": "AS SOUR AS VINEGAR",
-    "p": "IDIOM",
-    "m": "Simile for sharply sour or ill-tempered (compare to: vinegar)"
-  },
-  {
-    "w": "AS FAT AS A PIG",
-    "p": "IDIOM",
-    "m": "Simile for very fat (compare to: a pig)"
-  },
-  {
-    "w": "AS SOFT AS FUR",
-    "p": "IDIOM",
-    "m": "Simile for very soft to the touch (compare to: fur)"
-  },
-  {
-    "w": "AS FAST AS A DEER",
-    "p": "IDIOM",
-    "m": "Simile for running swiftly (compare to: a deer)"
-  },
-  {
-    "w": "AS FIT AS A FIDDLE",
-    "p": "IDIOM",
-    "m": "Simile for in excellent physical health (compare to: a fiddle)"
-  },
-  {
-    "w": "AS GRACEFUL AS A SWAN",
-    "p": "IDIOM",
-    "m": "Simile for moving with elegance and poise (compare to: a swan)"
-  },
-  {
-    "w": "AS HUNGRY AS A WOLF",
-    "p": "IDIOM",
-    "m": "Simile for ravenous or extremely hungry (compare to: a wolf)"
-  },
-  {
-    "w": "AS MEAN AS A SNAKE",
-    "p": "IDIOM",
-    "m": "Simile for spiteful, treacherous, or cruel (compare to: a snake)"
-  },
-  {
-    "w": "AS POOR AS A CHURCH MOUSE",
-    "p": "IDIOM",
-    "m": "Simile for destitute or having almost no money (compare to: a church mouse)"
-  },
-  {
-    "w": "AS SWIFT / QUICK AS A HARE / AN ARROW / LIGHTNING",
-    "p": "IDIOM",
-    "m": "Simile for moving with extreme speed (compare to: a hare / an arrow / lightning)"
-  },
-  {
-    "w": "AS ALIKE AS TWO PEAS",
-    "p": "IDIOM",
-    "m": "Simile for nearly identical in appearance (compare to: two peas)"
-  },
-  {
-    "w": "AS FLUFFY AS A COTTON CANDY",
-    "p": "IDIOM",
-    "m": "Simile for soft and airy (compare to: cotton candy)"
-  },
-  {
-    "w": "SLEEP LIKE A BABY",
-    "p": "IDIOM",
-    "m": "Simile for sleeping deeply and peacefully (compare to: a baby)"
-  },
-  {
-    "w": "EAT LIKE A PIG",
-    "p": "IDIOM",
-    "m": "Simile for eating greedily or messily (compare to: a pig)"
-  }
+  { "w": "A BADGER / AN EGG", "p": "SIMILE", "m": "As bald as ____" },
+  { "w": "COAL", "p": "SIMILE", "m": "As black as ____" },
+  { "w": "A BAT / MOLE", "p": "SIMILE", "m": "As blind as ____" },
+  { "w": "A BEE", "p": "SIMILE", "m": "As busy as ____" },
+  { "w": "A LARK", "p": "SIMILE", "m": "As happy / gay / merry / cheerful as ____" },
+  { "w": "A LION", "p": "SIMILE", "m": "As brave as ____" },
+  { "w": "THE LIGHT", "p": "SIMILE", "m": "As bright as ____" },
+  { "w": "CRYSTAL", "p": "SIMILE", "m": "As clear as ____" },
+  { "w": "A CUCUMBER", "p": "SIMILE", "m": "As cold as ____" },
+  { "w": "A FOX", "p": "SIMILE", "m": "As cunning as ____" },
+  { "w": "MIDNIGHT", "p": "SIMILE", "m": "As dark as ____" },
+  { "w": "A WELL", "p": "SIMILE", "m": "As deep as ____" },
+  { "w": "A LORD", "p": "SIMILE", "m": "As drunk as ____" },
+  { "w": "FIRE / A FURNACE", "p": "SIMILE", "m": "As hot as ____" },
+  { "w": "A DOVE", "p": "SIMILE", "m": "As innocent as ____" },
+  { "w": "A FEATHER", "p": "SIMILE", "m": "As light as ____" },
+  { "w": "A MULE", "p": "SIMILE", "m": "As obstinate as ____" },
+  { "w": "A CRICKET", "p": "SIMILE", "m": "As merry as ____" },
+  { "w": "A ROSE", "p": "SIMILE", "m": "As red as ____" },
+  { "w": "A STATUE", "p": "SIMILE", "m": "As dumb as ____" },
+  { "w": "DUST", "p": "SIMILE", "m": "As dry as ____" },
+  { "w": "THE AIR / A BIRD", "p": "SIMILE", "m": "As free as ____" },
+  { "w": "A DAISY", "p": "SIMILE", "m": "As fresh as ____" },
+  { "w": "A PEACOCK", "p": "SIMILE", "m": "As gaudy / proud / vain as ____" },
+  { "w": "A LAMB", "p": "SIMILE", "m": "As gentle as ____" },
+  { "w": "GOLD", "p": "SIMILE", "m": "As good as ____" },
+  { "w": "GRASS", "p": "SIMILE", "m": "As green as ____" },
+  { "w": "A STONE / NAIL", "p": "SIMILE", "m": "As hard as ____" },
+  { "w": "LEAD", "p": "SIMILE", "m": "As heavy as ____" },
+  { "w": "A BALL", "p": "SIMILE", "m": "As round as ____" },
+  { "w": "A NEEDLE", "p": "SIMILE", "m": "As sharp as ____" },
+  { "w": "THE DEAD / THE GRAVE", "p": "SIMILE", "m": "As silent as ____" },
+  { "w": "A THREAD", "p": "SIMILE", "m": "As slender as ____" },
+  { "w": "VELVET", "p": "SIMILE", "m": "As smooth as ____" },
+  { "w": "A ROCK", "p": "SIMILE", "m": "As firm / steady as ____" },
+  { "w": "A DONKEY", "p": "SIMILE", "m": "As stupid as ____" },
+  { "w": "DEATH", "p": "SIMILE", "m": "As sure as ____" },
+  { "w": "HONEY", "p": "SIMILE", "m": "As sweet as ____" },
+  { "w": "A HARE", "p": "SIMILE", "m": "As timid as ____" },
+  { "w": "A SCARECROW", "p": "SIMILE", "m": "As ugly as ____" },
+  { "w": "SNOW", "p": "SIMILE", "m": "As white as ____" },
+  { "w": "SOLOMON", "p": "SIMILE", "m": "As wise as ____" },
+  { "w": "SAFFRON", "p": "SIMILE", "m": "As yellow as ____" },
+  { "w": "WILD FIRE", "p": "SIMILE", "m": "To spread like ____" },
+  { "w": "A SHADOW", "p": "SIMILE", "m": "To follow as ____" },
+  { "w": "A DOOR NAIL", "p": "SIMILE", "m": "As dead as ____" },
+  { "w": "ABC", "p": "SIMILE", "m": "As easy as ____" },
+  { "w": "A SNAIL / TORTOISE", "p": "SIMILE", "m": "As slow as ____" },
+  { "w": "VINEGAR", "p": "SIMILE", "m": "As sour as ____" },
+  { "w": "A PIG", "p": "SIMILE", "m": "As fat as ____" },
+  { "w": "FUR", "p": "SIMILE", "m": "As soft as ____" },
+  { "w": "A DEER", "p": "SIMILE", "m": "As fast as ____" },
+  { "w": "A FIDDLE", "p": "SIMILE", "m": "As fit as ____" },
+  { "w": "A SWAN", "p": "SIMILE", "m": "As graceful as ____" },
+  { "w": "A WOLF", "p": "SIMILE", "m": "As hungry as ____" },
+  { "w": "A SNAKE", "p": "SIMILE", "m": "As mean as ____" },
+  { "w": "A CHURCH MOUSE", "p": "SIMILE", "m": "As poor as ____" },
+  { "w": "A HARE / AN ARROW / LIGHTNING", "p": "SIMILE", "m": "As swift / quick as ____" },
+  { "w": "TWO PEAS", "p": "SIMILE", "m": "As alike as ____" },
+  { "w": "COTTON CANDY", "p": "SIMILE", "m": "As fluffy as ____" },
+  { "w": "A BABY", "p": "SIMILE", "m": "Sleep like ____" },
+  { "w": "A PIG", "p": "SIMILE", "m": "Eat like ____" }
 ]

@@ -1,0 +1,457 @@
+[
+  {
+    "w": "ACHLUOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of darkness"
+  },
+  {
+    "w": "ACROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of height"
+  },
+  {
+    "w": "AEROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of wind / air"
+  },
+  {
+    "w": "AGORAPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of open places or public places"
+  },
+  {
+    "w": "AICHMOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of needles or pointed object; Balenophobia, Trypanophobia"
+  },
+  {
+    "w": "AILUROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of cats"
+  },
+  {
+    "w": "ALGOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of physical pain"
+  },
+  {
+    "w": "AMAXOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of driving a car"
+  },
+  {
+    "w": "ANDROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of men"
+  },
+  {
+    "w": "ANTHOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of flowers"
+  },
+  {
+    "w": "ANTHROPOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of people"
+  },
+  {
+    "w": "ARACHNOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of spiders"
+  },
+  {
+    "w": "ARITHMOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of mathematics or number"
+  },
+  {
+    "w": "ASTRAPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of thunder and lightning"
+  },
+  {
+    "w": "ASTROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of stars and celestial objects"
+  },
+  {
+    "w": "ATAXOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of disorder or untidiness"
+  },
+  {
+    "w": "ATELOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of imperfection"
+  },
+  {
+    "w": "ATYCHIPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of failure"
+  },
+  {
+    "w": "AUTOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of being alone"
+  },
+  {
+    "w": "BACTERIOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of bacteria"
+  },
+  {
+    "w": "BAROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of gravity"
+  },
+  {
+    "w": "BATHMOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of stairs or steep slopes"
+  },
+  {
+    "w": "BIBLIOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of books"
+  },
+  {
+    "w": "BOTANOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of plants"
+  },
+  {
+    "w": "CACOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of ugliness"
+  },
+  {
+    "w": "CATAGELOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of being ridiculed"
+  },
+  {
+    "w": "CHROMOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of colour"
+  },
+  {
+    "w": "CHRONOMENTROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of clocks"
+  },
+  {
+    "w": "CIBOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of food"
+  },
+  {
+    "w": "CLAUSTROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of closed or confined place"
+  },
+  {
+    "w": "COULROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of clowns"
+  },
+  {
+    "w": "CYBERPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of computers"
+  },
+  {
+    "w": "CYNOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of dogs"
+  },
+  {
+    "w": "DENDROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of trees"
+  },
+  {
+    "w": "DENTOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of dentists"
+  },
+  {
+    "w": "DOMATOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of being inside a house"
+  },
+  {
+    "w": "DYSTYCHIPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of accidents"
+  },
+  {
+    "w": "EPHEBIPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of teenagers"
+  },
+  {
+    "w": "EQUINOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of horses"
+  },
+  {
+    "w": "GAMOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of marriage"
+  },
+  {
+    "w": "GLOSSOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of speaking in public"
+  },
+  {
+    "w": "GYNOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of women"
+  },
+  {
+    "w": "HELIOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of sun"
+  },
+  {
+    "w": "HEMOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of blood"
+  },
+  {
+    "w": "HERPETOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of reptiles"
+  },
+  {
+    "w": "HYPOCHONDRIA",
+    "p": "NOUN",
+    "m": "Fear of illness"
+  },
+  {
+    "w": "IATROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of doctors"
+  },
+  {
+    "w": "KOINONIPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of rooms full of people"
+  },
+  {
+    "w": "LEUKOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of white colour"
+  },
+  {
+    "w": "LOCKIOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of childbirth"
+  },
+  {
+    "w": "LOGOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of studies"
+  },
+  {
+    "w": "MAGEIROCOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of cooking"
+  },
+  {
+    "w": "MEGALOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of large things"
+  },
+  {
+    "w": "MELANOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of colour black"
+  },
+  {
+    "w": "METROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of poetry"
+  },
+  {
+    "w": "MICROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of microscopic things"
+  },
+  {
+    "w": "MONOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of loneliness"
+  },
+  {
+    "w": "MYSOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of dirt"
+  },
+  {
+    "w": "NECROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of corpses"
+  },
+  {
+    "w": "NEOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of changes"
+  },
+  {
+    "w": "NOCTIPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of night"
+  },
+  {
+    "w": "NOSOCOMEPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of hospitals"
+  },
+  {
+    "w": "NYCTOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of night"
+  },
+  {
+    "w": "OBESOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of gaining weight"
+  },
+  {
+    "w": "OCTOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of the number 8"
+  },
+  {
+    "w": "OMBROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of rain"
+  },
+  {
+    "w": "OPHIDIOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of snakes"
+  },
+  {
+    "w": "ORNITHOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of birds"
+  },
+  {
+    "w": "PATHOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of diseases"
+  },
+  {
+    "w": "PEDOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of child"
+  },
+  {
+    "w": "PENIOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of poverty or penury"
+  },
+  {
+    "w": "PHARMACOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of medicines"
+  },
+  {
+    "w": "PHILOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of love"
+  },
+  {
+    "w": "PHOBOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of fear"
+  },
+  {
+    "w": "PTEROMERHANOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of flying"
+  },
+  {
+    "w": "PYROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of fire"
+  },
+  {
+    "w": "SCOLIONOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of school"
+  },
+  {
+    "w": "SELENOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of the moon"
+  },
+  {
+    "w": "SITOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of food"
+  },
+  {
+    "w": "SOCIOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of social evaluation"
+  },
+  {
+    "w": "SOMNIPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of sleep"
+  },
+  {
+    "w": "TACHOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of speed"
+  },
+  {
+    "w": "TECHNOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of technology"
+  },
+  {
+    "w": "THERMOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of heat or hot places"
+  },
+  {
+    "w": "TONITROPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of thunder and lightning"
+  },
+  {
+    "w": "TOXICOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of poison"
+  },
+  {
+    "w": "VENUSTRAPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of beautiful women"
+  },
+  {
+    "w": "VERMINOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of germs; germaphobia, bacillophobia"
+  },
+  {
+    "w": "XENOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of anything strange or foreign"
+  },
+  {
+    "w": "ZOOPHOBIA",
+    "p": "NOUN",
+    "m": "Fear of animals"
+  },
+  {
+    "w": "HOMOPHOBIA",
+    "p": "NOUN",
+    "m": "Dislike of or prejudice against gay people"
+  }
+]

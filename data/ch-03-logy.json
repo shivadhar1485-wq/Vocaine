@@ -363,5 +363,305 @@
     "w": "ETYMOLOGY",
     "p": "NOUN",
     "m": "Study of words from their root"
+  },
+  {
+    "w": "EULOGY",
+    "p": "NOUN",
+    "m": "A speech or writing to praise someone especially who has died"
+  },
+  {
+    "w": "EUTHENICS",
+    "p": "NOUN",
+    "m": "Science concerned with improving living conditions"
+  },
+  {
+    "w": "GASTROENTEROLOGY",
+    "p": "NOUN",
+    "m": "Study of stomach and intestines"
+  },
+  {
+    "w": "GASTRONOMY",
+    "p": "NOUN",
+    "m": "Study of fine dining"
+  },
+  {
+    "w": "GENEALOGY",
+    "p": "NOUN",
+    "m": "Study of descent of families"
+  },
+  {
+    "w": "GENESIOLOGY",
+    "p": "NOUN",
+    "m": "Study of reproduction and heredity"
+  },
+  {
+    "w": "GENETICS",
+    "p": "NOUN",
+    "m": "Study of heredity"
+  },
+  {
+    "w": "GEOGONY",
+    "p": "NOUN",
+    "m": "Study of formation of the earth"
+  },
+  {
+    "w": "GEOLOGY",
+    "p": "NOUN",
+    "m": "Study of history of the earth"
+  },
+  {
+    "w": "GEOPONICS",
+    "p": "NOUN",
+    "m": "Study of agriculture"
+  },
+  {
+    "w": "GEROCOMY",
+    "p": "NOUN",
+    "m": "Study of old age"
+  },
+  {
+    "w": "GERONTOLOGY",
+    "p": "NOUN",
+    "m": "Study of diseases related to old age"
+  },
+  {
+    "w": "GRAMINOLOGY",
+    "p": "NOUN",
+    "m": "Study of grasses"
+  },
+  {
+    "w": "HAGIOLOGY",
+    "p": "NOUN",
+    "m": "Study of saints"
+  },
+  {
+    "w": "HELIOLOGY",
+    "p": "NOUN",
+    "m": "Science of the sun"
+  },
+  {
+    "w": "HELMINTHOLOGY",
+    "p": "NOUN",
+    "m": "Study of worms"
+  },
+  {
+    "w": "HEMATOLOGY",
+    "p": "NOUN",
+    "m": "Study of blood"
+  },
+  {
+    "w": "HEPATOLOGY",
+    "p": "NOUN",
+    "m": "Study of liver"
+  },
+  {
+    "w": "HERPETOLOGY",
+    "p": "NOUN",
+    "m": "Study of reptiles and amphibians"
+  },
+  {
+    "w": "HIEROLOGY",
+    "p": "NOUN",
+    "m": "Science of sacred matters"
+  },
+  {
+    "w": "HIPPOLOGY",
+    "p": "NOUN",
+    "m": "The study of horses"
+  },
+  {
+    "w": "HISTOLOGY",
+    "p": "NOUN",
+    "m": "The study of tissues"
+  },
+  {
+    "w": "HORTICULTURE",
+    "p": "NOUN",
+    "m": "Study of gardening"
+  },
+  {
+    "w": "HYDROGEOLOGY",
+    "p": "NOUN",
+    "m": "Study of ground water"
+  },
+  {
+    "w": "HYETOLOGY",
+    "p": "NOUN",
+    "m": "Science of rainfall"
+  },
+  {
+    "w": "HYPNOLOGY",
+    "p": "NOUN",
+    "m": "Study of sleep; study of hypnosis"
+  },
+  {
+    "w": "ICHTHYOLOGY",
+    "p": "NOUN",
+    "m": "Study of fishes"
+  },
+  {
+    "w": "ICONOLOGY",
+    "p": "NOUN",
+    "m": "Study of icons, cultural history or history of visual arts"
+  },
+  {
+    "w": "KINETICS",
+    "p": "NOUN",
+    "m": "Study of forces producing or changing motion"
+  },
+  {
+    "w": "LARYNGOLOGY",
+    "p": "NOUN",
+    "m": "Study of throat"
+  },
+  {
+    "w": "LEXICOGRAPHY",
+    "p": "NOUN",
+    "m": "Art of compiling dictionary"
+  },
+  {
+    "w": "LEXICOLOGY",
+    "p": "NOUN",
+    "m": "Study of words and their meanings"
+  },
+  {
+    "w": "LINGUISTICS",
+    "p": "NOUN",
+    "m": "Study of languages"
+  },
+  {
+    "w": "LITHOLOGY",
+    "p": "NOUN",
+    "m": "Study of rocks"
+  },
+  {
+    "w": "MELITTOLOGY / APICOLOGY",
+    "p": "NOUN",
+    "m": "Study of bees"
+  },
+  {
+    "w": "METALLURGY",
+    "p": "NOUN",
+    "m": "Study of alloying and treating metals"
+  },
+  {
+    "w": "METEORITICS",
+    "p": "NOUN",
+    "m": "The study of meteors"
+  },
+  {
+    "w": "METEOROLOGY",
+    "p": "NOUN",
+    "m": "Study of weather"
+  },
+  {
+    "w": "MINERALOGY",
+    "p": "NOUN",
+    "m": "Study of minerals"
+  },
+  {
+    "w": "MYCOLOGY",
+    "p": "NOUN",
+    "m": "Study of funguses"
+  },
+  {
+    "w": "NEOLOGY",
+    "p": "NOUN",
+    "m": "Coining of a new word or phrase"
+  },
+  {
+    "w": "NEONATOLOGY",
+    "p": "NOUN",
+    "m": "Study of newborn babies"
+  },
+  {
+    "w": "NEPHROLOGY",
+    "p": "NOUN",
+    "m": "Study of kidney"
+  },
+  {
+    "w": "NEUROLOGY",
+    "p": "NOUN",
+    "m": "Study of nervous system"
+  },
+  {
+    "w": "NOSOLOGY",
+    "p": "NOUN",
+    "m": "Study of classification of diseases"
+  },
+  {
+    "w": "NUMEROLOGY",
+    "p": "NOUN",
+    "m": "Study of numbers"
+  },
+  {
+    "w": "NUMISMATICS",
+    "p": "NOUN",
+    "m": "Study of coins"
+  },
+  {
+    "w": "ODONTOLOGY",
+    "p": "NOUN",
+    "m": "Study of structure and diseases of teeth"
+  },
+  {
+    "w": "OENOLOGY",
+    "p": "NOUN",
+    "m": "Study of wines"
+  },
+  {
+    "w": "OLFACTOLOGY",
+    "p": "NOUN",
+    "m": "Study of the sense of smell"
+  },
+  {
+    "w": "ONCOLOGY",
+    "p": "NOUN",
+    "m": "Study of cancerous cells or tumours"
+  },
+  {
+    "w": "OPHIOLOGY",
+    "p": "NOUN",
+    "m": "Study of snakes"
+  },
+  {
+    "w": "OPHTHALMOLOGY",
+    "p": "NOUN",
+    "m": "Study of eye and eye diseases"
+  },
+  {
+    "w": "OPTICIAN",
+    "p": "NOUN",
+    "m": "One who checks eye sight"
+  },
+  {
+    "w": "OPTICS",
+    "p": "NOUN",
+    "m": "Study of light"
+  },
+  {
+    "w": "ORNITHOLOGY",
+    "p": "NOUN",
+    "m": "Study of birds"
+  },
+  {
+    "w": "OROLOGY",
+    "p": "NOUN",
+    "m": "Study of mountains"
+  },
+  {
+    "w": "ORTHODONTIST",
+    "p": "NOUN",
+    "m": "A doctor of bone and teeth"
+  },
+  {
+    "w": "ORTHOEPY",
+    "p": "NOUN",
+    "m": "Study of correct pronunciation"
+  },
+  {
+    "w": "ORTHOGRAPHY",
+    "p": "NOUN",
+    "m": "Study of spellings"
   }
 ]

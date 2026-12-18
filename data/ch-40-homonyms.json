@@ -482,5 +482,347 @@
       "p": "NOUN",
       "m": "A set of rooms (in a hotel)"
     }
+  ],
+  [
+    {
+      "w": "VANE",
+      "p": "NOUN",
+      "m": "A broad blade attached to a turbine or windmill"
+    },
+    {
+      "w": "VAIN",
+      "p": "ADJ",
+      "m": "Having no success / arrogant"
+    },
+    {
+      "w": "WANE",
+      "p": "VERB",
+      "m": "Decrease"
+    },
+    {
+      "w": "VEIN",
+      "p": "NOUN",
+      "m": "Blood vessel"
+    }
+  ],
+  [
+    {
+      "w": "WREAK",
+      "p": "VERB",
+      "m": "Cause (a lot of damage or harm)"
+    },
+    {
+      "w": "WRECK",
+      "p": "VERB",
+      "m": "To destroy"
+    }
+  ],
+  [
+    {
+      "w": "WITHER",
+      "p": "VERB",
+      "m": "Become dry"
+    },
+    {
+      "w": "WHITHER",
+      "p": "ADV",
+      "m": "To which place (old term for where)"
+    }
+  ],
+  [
+    {
+      "w": "WAVE",
+      "p": "VERB/NOUN",
+      "m": "To move to and fro / A long body of water curling along the shore / surge"
+    },
+    {
+      "w": "WAIVE",
+      "p": "VERB",
+      "m": "To give up claim to"
+    }
+  ],
+  [
+    {
+      "w": "WREST",
+      "p": "VERB",
+      "m": "To pull forcibly"
+    },
+    {
+      "w": "REST",
+      "p": "NOUN",
+      "m": "A state of repose or sleep"
+    }
+  ],
+  [
+    {
+      "w": "WHET",
+      "p": "VERB",
+      "m": "To excite or stimulate"
+    },
+    {
+      "w": "VET",
+      "p": "NOUN",
+      "m": "A doctor for animals"
+    },
+    {
+      "w": "WET",
+      "p": "ADJ/VERB",
+      "m": "Covered in a liquid (especially water), to cover with water"
+    }
+  ],
+  [
+    {
+      "w": "ROW",
+      "p": "NOUN",
+      "m": "A number of objects arranged in a usually straight line"
+    },
+    {
+      "w": "ROW",
+      "p": "NOUN",
+      "m": "A noisy disturbance or quarrel"
+    }
+  ],
+  [
+    {
+      "w": "TEAR",
+      "p": "VERB",
+      "m": "To rip up"
+    },
+    {
+      "w": "TEAR",
+      "p": "NOUN",
+      "m": "The drops that come out of eyes when you weep"
+    }
+  ],
+  [
+    {
+      "w": "WEAK",
+      "p": "ADJ",
+      "m": "Lacking strength"
+    },
+    {
+      "w": "WEEK",
+      "p": "NOUN",
+      "m": "Any seven consecutive days"
+    }
+  ],
+  [
+    {
+      "w": "SUN",
+      "p": "NOUN",
+      "m": "The luminous celestial body around which the earth and other planets revolve"
+    },
+    {
+      "w": "SON",
+      "p": "NOUN",
+      "m": "A human male offspring"
+    }
+  ],
+  [
+    {
+      "w": "SEE",
+      "p": "VERB",
+      "m": "To perceive by the eye"
+    },
+    {
+      "w": "SEA",
+      "p": "NOUN",
+      "m": "A great body of salt water"
+    }
+  ],
+  [
+    {
+      "w": "PLANE",
+      "p": "NOUN",
+      "m": "A flat or level surface / An aircraft"
+    },
+    {
+      "w": "PLAIN",
+      "p": "ADJ",
+      "m": "Simple"
+    }
+  ],
+  [
+    {
+      "w": "MEET",
+      "p": "VERB",
+      "m": "To come together"
+    },
+    {
+      "w": "MEAT",
+      "p": "NOUN",
+      "m": "Animal tissue considered especially as food"
+    }
+  ],
+  [
+    {
+      "w": "ADDRESS",
+      "p": "VERB",
+      "m": "To direct one's speech or attentions"
+    },
+    {
+      "w": "ADDRESS",
+      "p": "NOUN",
+      "m": "A place where a person or organization may be communicated with"
+    }
+  ],
+  [
+    {
+      "w": "BAND",
+      "p": "NOUN",
+      "m": "A group of musicians"
+    },
+    {
+      "w": "BAND",
+      "p": "NOUN",
+      "m": "A strip serving to join or hold together"
+    }
+  ],
+  [
+    {
+      "w": "BAT",
+      "p": "VERB",
+      "m": "To wink especially in surprise or emotion"
+    },
+    {
+      "w": "BAT",
+      "p": "NOUN",
+      "m": "A flying mammal"
+    },
+    {
+      "w": "BAT",
+      "p": "NOUN",
+      "m": "That you play cricket with"
+    }
+  ],
+  [
+    {
+      "w": "MATCH",
+      "p": "NOUN/VERB",
+      "m": "A person or thing equal or similar to another / to set in comparison"
+    },
+    {
+      "w": "MATCH",
+      "p": "NOUN",
+      "m": "A contest"
+    }
+  ],
+  [
+    {
+      "w": "MEAN",
+      "p": "VERB",
+      "m": "To have in the mind as a purpose"
+    },
+    {
+      "w": "MEAN",
+      "p": "ADJ",
+      "m": "Worthy of little regard"
+    }
+  ],
+  [
+    {
+      "w": "CLIP",
+      "p": "VERB",
+      "m": "To clasp or fasten"
+    },
+    {
+      "w": "CLIP",
+      "p": "VERB",
+      "m": "To make (something) shorter or smaller with the use of a cutting instrument"
+    }
+  ],
+  [
+    {
+      "w": "DATE",
+      "p": "NOUN",
+      "m": "A romantic appointment"
+    },
+    {
+      "w": "DATE",
+      "p": "NOUN",
+      "m": "Days of month"
+    },
+    {
+      "w": "DATE",
+      "p": "NOUN",
+      "m": "A brown coloured fruit"
+    }
+  ],
+  [
+    {
+      "w": "DROP",
+      "p": "VERB",
+      "m": "To cause to fall"
+    },
+    {
+      "w": "DROP",
+      "p": "VERB",
+      "m": "To stop doing (something) permanently"
+    },
+    {
+      "w": "DROP",
+      "p": "NOUN",
+      "m": "A small round portion of liquid"
+    }
+  ],
+  [
+    {
+      "w": "FLY",
+      "p": "VERB",
+      "m": "To move through the air"
+    },
+    {
+      "w": "FLY",
+      "p": "NOUN",
+      "m": "A small insect with two wings"
+    }
+  ],
+  [
+    {
+      "w": "PARK",
+      "p": "NOUN",
+      "m": "A tract of land that often includes lawns etc."
+    },
+    {
+      "w": "PARK",
+      "p": "VERB",
+      "m": "To bring (a vehicle) to a stop somewhere"
+    }
+  ],
+  [
+    {
+      "w": "POINT",
+      "p": "NOUN",
+      "m": "A dot"
+    },
+    {
+      "w": "POINT",
+      "p": "VERB",
+      "m": "To show something with finger or something"
+    }
+  ],
+  [
+    {
+      "w": "RULER",
+      "p": "NOUN",
+      "m": "One who governs as the head of a state or monarchy"
+    },
+    {
+      "w": "RULER",
+      "p": "NOUN",
+      "m": "A smooth-edged strip (as of wood or metal) that is usually marked off in units"
+    }
+  ],
+  [
+    {
+      "w": "ROSE",
+      "p": "NOUN",
+      "m": "A type of flower"
+    },
+    {
+      "w": "ROSE",
+      "p": "VERB",
+      "m": "V2 of rise"
+    }
   ]
 ]

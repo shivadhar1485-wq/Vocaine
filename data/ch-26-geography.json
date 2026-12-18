@@ -318,5 +318,195 @@
     "w": "FLOOD",
     "p": "NOUN",
     "m": "A large quantity of water from a river or sea / to fill a place with water or something in a large quantity or number"
+  },
+  {
+    "w": "GRID",
+    "p": "NOUN",
+    "m": "A pattern of straight lines that cross one another to form a square"
+  },
+  {
+    "w": "GROVE",
+    "p": "NOUN",
+    "m": "A small group of trees without much undergrowth"
+  },
+  {
+    "w": "CLUMP",
+    "p": "NOUN",
+    "m": "A small group of trees growing together"
+  },
+  {
+    "w": "GULF",
+    "p": "NOUN",
+    "m": "A part of a sea almost surrounded by land (A gulf is larger than a bay)"
+  },
+  {
+    "w": "HABITAT",
+    "p": "NOUN",
+    "m": "The natural home of a plant or an animal"
+  },
+  {
+    "w": "HAMLET",
+    "p": "NOUN",
+    "m": "A very small village"
+  },
+  {
+    "w": "HEARTH",
+    "p": "NOUN",
+    "m": "The place where you have an open fire in the house or the area in front of it"
+  },
+  {
+    "w": "HINTERLAND",
+    "p": "NOUN",
+    "m": "The area of a country away from the coast, banks of a large river or from the main cities"
+  },
+  {
+    "w": "INLET",
+    "p": "NOUN",
+    "m": "A narrow area of water that stretches into the land from the sea or a lake"
+  },
+  {
+    "w": "ISLAND",
+    "p": "NOUN",
+    "m": "A piece of land surrounded by water"
+  },
+  {
+    "w": "ISLET",
+    "p": "NOUN",
+    "m": "A very small island"
+  },
+  {
+    "w": "ISOPLETH",
+    "p": "NOUN",
+    "m": "A line drawn on a map through all points having the same numerical value as of population etc."
+  },
+  {
+    "w": "LAGOON",
+    "p": "NOUN",
+    "m": "A lake of salt water separated from the sea by sand or rock"
+  },
+  {
+    "w": "LANDSCAPE",
+    "p": "NOUN",
+    "m": "Everything that you can see when you look across a large area of land"
+  },
+  {
+    "w": "PANORAMA",
+    "p": "NOUN",
+    "m": "A view over a wide area of land"
+  },
+  {
+    "w": "LEEWARD",
+    "p": "ADV",
+    "m": "On the side of a hill, building etc. that is protected from the wind"
+  },
+  {
+    "w": "WINDWARD",
+    "p": "ADV",
+    "m": "On the side of a hill, building etc. towards which the wind is blowing"
+  },
+  {
+    "w": "OASIS",
+    "p": "NOUN",
+    "m": "A place in the desert where there is water and where plants grow"
+  },
+  {
+    "w": "MIRAGE",
+    "p": "NOUN",
+    "m": "An image you think you see in a very hot weather but which does not exist"
+  },
+  {
+    "w": "PASTURE",
+    "p": "NOUN",
+    "m": "A field covered with grass where cows etc. can graze"
+  },
+  {
+    "w": "PEAK",
+    "p": "NOUN",
+    "m": "The highest point, summit, acme"
+  },
+  {
+    "w": "RANGE",
+    "p": "NOUN",
+    "m": "A chain of hills or mountains / A variety of things of the same group / the limits between which something can vary"
+  },
+  {
+    "w": "RIDGE",
+    "p": "NOUN",
+    "m": "A long, narrow piece of highland along the top of hill or mountains"
+  },
+  {
+    "w": "SHALLOWS",
+    "p": "NOUN",
+    "m": "An area of the sea, lake or a river where the water is not very deep"
+  },
+  {
+    "w": "SMOG",
+    "p": "NOUN",
+    "m": "A mixture of smoke and fog"
+  },
+  {
+    "w": "STREAM",
+    "p": "NOUN",
+    "m": "A small river"
+  },
+  {
+    "w": "VENT",
+    "p": "NOUN",
+    "m": "A hole through which air, lava etc. can come out"
+  },
+  {
+    "w": "MEADOW",
+    "p": "NOUN",
+    "m": "A field of grass"
+  },
+  {
+    "w": "DRAUGHT",
+    "p": "NOUN",
+    "m": "A current of cold air coming into a room or vehicle that makes you uncomfortable"
+  },
+  {
+    "w": "ALLUVIUM",
+    "p": "NOUN",
+    "m": "Clay, silt, sand, gravel, or similar material deposited by running water"
+  },
+  {
+    "w": "AVALANCHE",
+    "p": "NOUN",
+    "m": "A large mass of snow, ice, earth, rock and other material in swift motion down a mountainside"
+  },
+  {
+    "w": "BLIZZARD",
+    "p": "NOUN",
+    "m": "A long severe snowstorm"
+  },
+  {
+    "w": "CHASM",
+    "p": "NOUN",
+    "m": "A deep hole in the ground"
+  },
+  {
+    "w": "CLAY",
+    "p": "NOUN",
+    "m": "Soil composed chiefly of material having finer particles less than a specified size"
+  },
+  {
+    "w": "COMET",
+    "p": "NOUN",
+    "m": "A celestial body that appears as a fuzzy head usually surrounding a bright nucleus"
+  },
+  {
+    "w": "PLANET",
+    "p": "NOUN",
+    "m": "A celestial body moving in an elliptical orbit round a star"
+  },
+  {
+    "w": "SILT",
+    "p": "NOUN",
+    "m": "Sand, soil or mud that collects at the sides or on the bottom of a river"
+  },
+  {
+    "w": "TYPHOON",
+    "p": "NOUN",
+    "m": "A tropical storm in the region of the Indian or western Pacific ocean"
   }
 ]

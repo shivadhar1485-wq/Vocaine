@@ -1,0 +1,292 @@
+[
+  {
+    "w": "DRONE",
+    "p": "MALE",
+    "m": "Male ant or bee"
+  },
+  {
+    "w": "GYNES",
+    "p": "FEMALE",
+    "m": "Female ant"
+  },
+  {
+    "w": "FORMICARY",
+    "p": "HOME",
+    "m": "Home of an ant (ant nest)"
+  },
+  {
+    "w": "JACK",
+    "p": "MALE",
+    "m": "Male ass or hare"
+  },
+  {
+    "w": "JENNY",
+    "p": "FEMALE",
+    "m": "Female ass"
+  },
+  {
+    "w": "FOAL",
+    "p": "OFFSPRING",
+    "m": "Young ass or horse"
+  },
+  {
+    "w": "PACE",
+    "p": "GROUP",
+    "m": "A group of asses"
+  },
+  {
+    "w": "APIARY",
+    "p": "HOME",
+    "m": "Place where bees are kept"
+  },
+  {
+    "w": "ERST",
+    "p": "GROUP",
+    "m": "A group of bees"
+  },
+  {
+    "w": "BOAR",
+    "p": "MALE",
+    "m": "Male bear"
+  },
+  {
+    "w": "SOW",
+    "p": "FEMALE",
+    "m": "Female bear"
+  },
+  {
+    "w": "SLOTH",
+    "p": "GROUP",
+    "m": "A group of bears"
+  },
+  {
+    "w": "SLEUTH",
+    "p": "GROUP",
+    "m": "A group of bears"
+  },
+  {
+    "w": "BYRE",
+    "p": "HOME",
+    "m": "Shelter for cattle (cow shed)"
+  },
+  {
+    "w": "DROVE",
+    "p": "GROUP",
+    "m": "A group of cattle, asses, or goats"
+  },
+  {
+    "w": "TOM CAT",
+    "p": "MALE",
+    "m": "Male cat"
+  },
+  {
+    "w": "CATTERY",
+    "p": "HOME",
+    "m": "Home or shelter for cats"
+  },
+  {
+    "w": "CLOWDER",
+    "p": "GROUP",
+    "m": "A group of cats"
+  },
+  {
+    "w": "CARAVAN",
+    "p": "GROUP",
+    "m": "A group of camels"
+  },
+  {
+    "w": "ROOSTER",
+    "p": "MALE",
+    "m": "Male chicken (cock)"
+  },
+  {
+    "w": "COOP",
+    "p": "HOME",
+    "m": "Home for hens / chickens"
+  },
+  {
+    "w": "BROOD",
+    "p": "GROUP",
+    "m": "A group of hens / chicks"
+  },
+  {
+    "w": "KENNEL",
+    "p": "HOME",
+    "m": "Home for a dog"
+  },
+  {
+    "w": "LITTER",
+    "p": "GROUP",
+    "m": "A group of puppies"
+  },
+  {
+    "w": "BUCK",
+    "p": "MALE",
+    "m": "Male deer, goat, or hare"
+  },
+  {
+    "w": "STAG",
+    "p": "MALE",
+    "m": "Male deer"
+  },
+  {
+    "w": "DOE",
+    "p": "FEMALE",
+    "m": "Female deer, goat, or hare"
+  },
+  {
+    "w": "FAWN",
+    "p": "OFFSPRING",
+    "m": "Young deer"
+  },
+  {
+    "w": "DRAKE",
+    "p": "MALE",
+    "m": "Male duck"
+  },
+  {
+    "w": "BRACE",
+    "p": "GROUP",
+    "m": "A group of ducks"
+  },
+  {
+    "w": "PADDLING",
+    "p": "GROUP",
+    "m": "A group of ducks (on water)"
+  },
+  {
+    "w": "TADPOLE",
+    "p": "OFFSPRING",
+    "m": "Young frog"
+  },
+  {
+    "w": "FROGGERY",
+    "p": "HOME",
+    "m": "Home for frogs"
+  },
+  {
+    "w": "KNOT",
+    "p": "GROUP",
+    "m": "A group of frogs or toads"
+  },
+  {
+    "w": "VIXEN",
+    "p": "FEMALE",
+    "m": "Female fox"
+  },
+  {
+    "w": "SKULK",
+    "p": "GROUP",
+    "m": "A group of foxes"
+  },
+  {
+    "w": "ALEVIN",
+    "p": "OFFSPRING",
+    "m": "Newly hatched fish"
+  },
+  {
+    "w": "FRY",
+    "p": "OFFSPRING",
+    "m": "Young fish"
+  },
+  {
+    "w": "FINGERLING",
+    "p": "OFFSPRING",
+    "m": "Young fish about the size of a finger"
+  },
+  {
+    "w": "SHOAL",
+    "p": "GROUP",
+    "m": "A group of fish"
+  },
+  {
+    "w": "GANDER",
+    "p": "MALE",
+    "m": "Male goose"
+  },
+  {
+    "w": "GOSLING",
+    "p": "OFFSPRING",
+    "m": "Young goose"
+  },
+  {
+    "w": "GAGGLE",
+    "p": "GROUP",
+    "m": "A group of geese"
+  },
+  {
+    "w": "SKEIN",
+    "p": "GROUP",
+    "m": "A group of geese (in flight)"
+  },
+  {
+    "w": "BILLY",
+    "p": "MALE",
+    "m": "Male goat"
+  },
+  {
+    "w": "NANNY",
+    "p": "FEMALE",
+    "m": "Female goat"
+  },
+  {
+    "w": "KID",
+    "p": "OFFSPRING",
+    "m": "Young goat"
+  },
+  {
+    "w": "STALLION",
+    "p": "MALE",
+    "m": "Male horse"
+  },
+  {
+    "w": "GELDING",
+    "p": "MALE",
+    "m": "Castrated male horse"
+  },
+  {
+    "w": "MARE",
+    "p": "FEMALE",
+    "m": "Female horse"
+  },
+  {
+    "w": "COLT",
+    "p": "OFFSPRING",
+    "m": "Young male horse"
+  },
+  {
+    "w": "FILLY",
+    "p": "OFFSPRING",
+    "m": "Young female horse"
+  },
+  {
+    "w": "STABLE",
+    "p": "HOME",
+    "m": "Home for a horse"
+  },
+  {
+    "w": "LEVERET",
+    "p": "OFFSPRING",
+    "m": "Young hare"
+  },
+  {
+    "w": "BURROW",
+    "p": "HOME",
+    "m": "Home of a hare"
+  },
+  {
+    "w": "PRIDE",
+    "p": "GROUP",
+    "m": "A group of lions"
+  },
+  {
+    "w": "EWE",
+    "p": "FEMALE",
+    "m": "Female sheep"
+  },
+  {
+    "w": "LAMB",
+    "p": "OFFSPRING",
+    "m": "Young sheep"
+  }
+]

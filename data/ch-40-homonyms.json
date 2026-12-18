@@ -824,5 +824,361 @@
       "p": "VERB",
       "m": "V2 of rise"
     }
+  ],
+  [
+    {
+      "w": "RING",
+      "p": "VERB",
+      "m": "To make jingle sound"
+    },
+    {
+      "w": "RING",
+      "p": "NOUN",
+      "m": "A piece of jewellery that you wear around your finger"
+    },
+    {
+      "w": "RING",
+      "p": "NOUN",
+      "m": "A circular strip"
+    },
+    {
+      "w": "WRING",
+      "p": "VERB",
+      "m": "Squeeze and twist"
+    }
+  ],
+  [
+    {
+      "w": "ROCK",
+      "p": "VERB",
+      "m": "To shake something violently"
+    },
+    {
+      "w": "ROCK",
+      "p": "NOUN",
+      "m": "A piece out of mountain or boulder"
+    }
+  ],
+  [
+    {
+      "w": "SPRING",
+      "p": "NOUN",
+      "m": "An act of leaping into the air"
+    },
+    {
+      "w": "SPRING",
+      "p": "NOUN",
+      "m": "A season"
+    }
+  ],
+  [
+    {
+      "w": "STALK",
+      "p": "VERB",
+      "m": "To follow a person over a period of time"
+    },
+    {
+      "w": "STALK",
+      "p": "NOUN",
+      "m": "Long thin part of a plant"
+    },
+    {
+      "w": "STOCK",
+      "p": "NOUN",
+      "m": "The goods kept in warehouse for sale or distribution"
+    }
+  ],
+  [
+    {
+      "w": "SHIP",
+      "p": "NOUN",
+      "m": "A large craft to travel by water"
+    },
+    {
+      "w": "SHIP",
+      "p": "VERB",
+      "m": "To transport"
+    }
+  ],
+  [
+    {
+      "w": "SINK",
+      "p": "VERB",
+      "m": "Go down below the surface of a liquid; become submerged"
+    },
+    {
+      "w": "SINK",
+      "p": "NOUN",
+      "m": "A bowl-shaped plumbing fixture for dishwashing"
+    }
+  ],
+  [
+    {
+      "w": "TIE",
+      "p": "VERB",
+      "m": "To gather into a tight mass by means of a rope"
+    },
+    {
+      "w": "TIE",
+      "p": "NOUN",
+      "m": "A situation in which neither participant in a contest wins"
+    }
+  ],
+  [
+    {
+      "w": "TRIP",
+      "p": "NOUN",
+      "m": "Going from one place to another usually for pleasure"
+    },
+    {
+      "w": "TRIP",
+      "p": "VERB",
+      "m": "To go down from an upright position suddenly and involuntarily"
+    }
+  ],
+  [
+    {
+      "w": "WELL",
+      "p": "ADV/ADJ",
+      "m": "In a good way, in good health"
+    },
+    {
+      "w": "WELL",
+      "p": "NOUN",
+      "m": "A hole dug on ground for water"
+    }
+  ],
+  [
+    {
+      "w": "PRINCIPLE",
+      "p": "NOUN",
+      "m": "A rule of conduct"
+    },
+    {
+      "w": "PRINCIPAL",
+      "p": "ADJ/NOUN",
+      "m": "Main, primary, chief / the head of a school or college"
+    }
+  ],
+  [
+    {
+      "w": "EXPECT",
+      "p": "VERB",
+      "m": "To believe that something will happen"
+    },
+    {
+      "w": "ASPECT",
+      "p": "NOUN",
+      "m": "Any specific feature"
+    }
+  ],
+  [
+    {
+      "w": "EXCEPT",
+      "p": "PREP/VERB",
+      "m": "To exclude"
+    },
+    {
+      "w": "ACCEPT",
+      "p": "VERB",
+      "m": "To receive"
+    }
+  ],
+  [
+    {
+      "w": "PERSONAL",
+      "p": "ADJ",
+      "m": "Of or belonging to one particular person"
+    },
+    {
+      "w": "PERSONNEL",
+      "p": "NOUN",
+      "m": "The people who work for a large organization or for one of the armed forces"
+    }
+  ],
+  [
+    {
+      "w": "PAIN",
+      "p": "NOUN",
+      "m": "A bodily suffering"
+    },
+    {
+      "w": "PANE",
+      "p": "NOUN",
+      "m": "Glass covering"
+    }
+  ],
+  [
+    {
+      "w": "PREY",
+      "p": "NOUN",
+      "m": "A victim"
+    },
+    {
+      "w": "PRAY",
+      "p": "VERB",
+      "m": "To direct one's words and thoughts to god"
+    }
+  ],
+  [
+    {
+      "w": "TAIL",
+      "p": "NOUN",
+      "m": "The hindmost long part of an animal"
+    },
+    {
+      "w": "TALE",
+      "p": "NOUN",
+      "m": "A story about events that are not real"
+    }
+  ],
+  [
+    {
+      "w": "COUNCIL",
+      "p": "NOUN",
+      "m": "A committee that governs"
+    },
+    {
+      "w": "COUNSEL",
+      "p": "NOUN",
+      "m": "Lawyer"
+    }
+  ],
+  [
+    {
+      "w": "FAN",
+      "p": "NOUN/VERB",
+      "m": "A device for moving air / to make air blow on someone or something"
+    },
+    {
+      "w": "FEIGN",
+      "p": "VERB",
+      "m": "To make false show or pretence"
+    },
+    {
+      "w": "FAIN",
+      "p": "ADJ/ADV",
+      "m": "Pleased"
+    }
+  ],
+  [
+    {
+      "w": "COMPLIMENTED",
+      "p": "VERB",
+      "m": "To praise"
+    },
+    {
+      "w": "COMPLEMENTED",
+      "p": "VERB",
+      "m": "To complete"
+    }
+  ],
+  [
+    {
+      "w": "OPPOSITE",
+      "p": "ADJ",
+      "m": "Completely different"
+    },
+    {
+      "w": "APPOSITE",
+      "p": "ADJ",
+      "m": "Appropriate"
+    }
+  ],
+  [
+    {
+      "w": "APPRISE",
+      "p": "VERB",
+      "m": "Inform"
+    },
+    {
+      "w": "APPRAISE",
+      "p": "VERB",
+      "m": "To judge the value or quality of somebody/something"
+    }
+  ],
+  [
+    {
+      "w": "ECONOMICAL",
+      "p": "ADJ",
+      "m": "Frugal, thrifty"
+    },
+    {
+      "w": "ECONOMIC",
+      "p": "ADJ",
+      "m": "Connected with the supply of money, business, industry, etc."
+    }
+  ],
+  [
+    {
+      "w": "EMIGRANTS",
+      "p": "NOUN",
+      "m": "A person who has gone to live in another country"
+    },
+    {
+      "w": "IMMIGRANTS",
+      "p": "NOUN",
+      "m": "A person who has come into a foreign country to live there permanently"
+    }
+  ],
+  [
+    {
+      "w": "INVENT",
+      "p": "VERB",
+      "m": "To think of or make something for the first time"
+    },
+    {
+      "w": "DISCOVER",
+      "p": "VERB",
+      "m": "To find or learn something that nobody had found or knew before"
+    }
+  ],
+  [
+    {
+      "w": "METAL",
+      "p": "NOUN",
+      "m": "An opaque and lustrous element that is good conductor of heat and electricity"
+    },
+    {
+      "w": "METTLE",
+      "p": "NOUN",
+      "m": "A person's ability to cope well with difficulties"
+    }
+  ],
+  [
+    {
+      "w": "TOE",
+      "p": "NOUN",
+      "m": "The fore end of a foot"
+    },
+    {
+      "w": "TOW",
+      "p": "VERB",
+      "m": "To pull a car or boat behind another vehicle"
+    }
+  ],
+  [
+    {
+      "w": "VOCATION",
+      "p": "NOUN",
+      "m": "Profession"
+    },
+    {
+      "w": "VACATION",
+      "p": "NOUN",
+      "m": "Holiday"
+    }
+  ],
+  [
+    {
+      "w": "OAR",
+      "p": "NOUN",
+      "m": "A long pole with wide end to move a boat through water"
+    },
+    {
+      "w": "ORE",
+      "p": "NOUN",
+      "m": "Rock from which metal can be extracted profitably"
+    }
   ]
 ]

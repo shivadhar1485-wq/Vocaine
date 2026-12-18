@@ -173,5 +173,205 @@
     "w": "OENOLOGIST",
     "p": "NOUN",
     "m": "The one who is involved in scientific study of wines and winemaking"
+  },
+  {
+    "w": "OPTICIAN",
+    "p": "NOUN",
+    "m": "A maker of or dealer in optical items and instruments"
+  },
+  {
+    "w": "PALAEONTOLOGIST",
+    "p": "NOUN",
+    "m": "One who studies the forms of life existing in prehistoric or geologic times, especially as represented by fossils"
+  },
+  {
+    "w": "PARAMEDIC",
+    "p": "NOUN",
+    "m": "A person who works in a health field by helping a physician (as by taking X-rays or giving injections)"
+  },
+  {
+    "w": "PAWNBROKER",
+    "p": "NOUN",
+    "m": "A person who lends monetary loans at interest, taking personal property as a collateral security"
+  },
+  {
+    "w": "PHILATELIST",
+    "p": "NOUN",
+    "m": "A person who collects and studies postage stamps"
+  },
+  {
+    "w": "PIANIST",
+    "p": "NOUN",
+    "m": "A person who plays the piano"
+  },
+  {
+    "w": "PIRATE",
+    "p": "NOUN",
+    "m": "A person who commits robbery on ships"
+  },
+  {
+    "w": "PLUMBER",
+    "p": "NOUN",
+    "m": "A person who puts in or repairs the pipes and fixtures involved in the distribution and use of water in a building"
+  },
+  {
+    "w": "PORTER",
+    "p": "NOUN",
+    "m": "A person who carries baggage (as at a station)"
+  },
+  {
+    "w": "PSEPHOLOGIST",
+    "p": "NOUN",
+    "m": "One who studies the pattern of voting in elections"
+  },
+  {
+    "w": "SCAVENGER",
+    "p": "NOUN",
+    "m": "Someone who searches through rubbish for food or useful things / An animal that feeds on decaying matter such as carrion"
+  },
+  {
+    "w": "SNAKE CHARMER",
+    "p": "NOUN",
+    "m": "An entertainer who appears to make snakes move by playing music"
+  },
+  {
+    "w": "TAILOR",
+    "p": "NOUN",
+    "m": "A person who stitches garments"
+  },
+  {
+    "w": "TAXIDERMIST",
+    "p": "NOUN",
+    "m": "One who prepares, stuffs and mounts skins of animals"
+  },
+  {
+    "w": "UFOLOGIST",
+    "p": "NOUN",
+    "m": "One who studies about unidentified flying object or an alien spacecraft"
+  },
+  {
+    "w": "VAGRANT",
+    "p": "NOUN",
+    "m": "A person with no home or job and who asks people for money, mendicant"
+  },
+  {
+    "w": "VEXILLOGRAPHER",
+    "p": "NOUN",
+    "m": "A person who designs flags professionally or semi-professionally"
+  },
+  {
+    "w": "ANTIQUARY",
+    "p": "NOUN",
+    "m": "A person who studies or collects very old and outdated things"
+  },
+  {
+    "w": "APPRENTICE",
+    "p": "NOUN",
+    "m": "A person who is learning a trade or art by experience under a skilled worker"
+  },
+  {
+    "w": "ARCHER",
+    "p": "NOUN",
+    "m": "A person who uses a bow and arrow"
+  },
+  {
+    "w": "ARCHITECT",
+    "p": "NOUN",
+    "m": "A person who designs buildings and in many cases also supervises their construction"
+  },
+  {
+    "w": "ARTISAN",
+    "p": "NOUN",
+    "m": "Makes things skilfully especially with his hands"
+  },
+  {
+    "w": "COLLEAGUES",
+    "p": "NOUN",
+    "m": "A person who works at the same place as you"
+  },
+  {
+    "w": "MASON",
+    "p": "NOUN",
+    "m": "A person who makes things from stone"
+  },
+  {
+    "w": "USHER",
+    "p": "NOUN",
+    "m": "A person who shows people to their seats in a theatre, church, etc."
+  },
+  {
+    "w": "SOLOIST",
+    "p": "NOUN",
+    "m": "A musician who performs solo"
+  },
+  {
+    "w": "BLUE-COLLAR JOB",
+    "p": "NOUN",
+    "m": "A job of manual labour"
+  },
+  {
+    "w": "WHITE-COLLAR JOB",
+    "p": "NOUN",
+    "m": "Skilled job"
+  },
+  {
+    "w": "BLACK-COLLAR JOB",
+    "p": "NOUN",
+    "m": "A job in mines and factories"
+  },
+  {
+    "w": "GOLD-COLLAR JOB",
+    "p": "NOUN",
+    "m": "Highly skilled job (of doctors, scientists etc.)"
+  },
+  {
+    "w": "GREY-COLLAR JOB",
+    "p": "NOUN",
+    "m": "Not exactly a blue collar or white collar job (fire fighters etc.)"
+  },
+  {
+    "w": "GREEN-COLLAR JOB",
+    "p": "NOUN",
+    "m": "A job in alternate energy sources, solar panels etc."
+  },
+  {
+    "w": "OPEN COLLAR JOB",
+    "p": "NOUN",
+    "m": "Work from home"
+  },
+  {
+    "w": "SCARLET-COLLAR JOB",
+    "p": "NOUN",
+    "m": "A job in pornography industry"
+  },
+  {
+    "w": "PINK COLLAR JOB",
+    "p": "NOUN",
+    "m": "Jobs typically held by women earlier, service sector (salesperson, waiter, florist, nurse)"
+  },
+  {
+    "w": "RED COLLAR JOB",
+    "p": "NOUN",
+    "m": "Government jobs"
+  },
+  {
+    "w": "NO COLLAR JOB",
+    "p": "NOUN",
+    "m": "Artist and free spirit"
+  },
+  {
+    "w": "BROWN-COLLAR JOB",
+    "p": "NOUN",
+    "m": "Military personnel"
+  },
+  {
+    "w": "SILVER COLLAR JOB",
+    "p": "NOUN",
+    "m": "A job of skilled labourers (Eg: electricians)"
+  },
+  {
+    "w": "ORANGE COLLAR JOB",
+    "p": "NOUN",
+    "m": "Working as prison inmates"
   }
 ]

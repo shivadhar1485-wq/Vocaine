@@ -663,5 +663,240 @@
     "w": "ORTHOGRAPHY",
     "p": "NOUN",
     "m": "Study of spellings"
+  },
+  {
+    "w": "ORTHOPAEDIST",
+    "p": "NOUN",
+    "m": "One who specialises in diseases related to bones"
+  },
+  {
+    "w": "OSPHRESIOLOGY",
+    "p": "NOUN",
+    "m": "Study of the sense of smell"
+  },
+  {
+    "w": "OSTEOLOGY",
+    "p": "NOUN",
+    "m": "Study of bones"
+  },
+  {
+    "w": "OTOLOGY",
+    "p": "NOUN",
+    "m": "Study of the ear"
+  },
+  {
+    "w": "OTORHINOLARYNGOLOGY",
+    "p": "NOUN",
+    "m": "Study of ear, nose and throat"
+  },
+  {
+    "w": "PAEDIATRIST",
+    "p": "NOUN",
+    "m": "One who specialises in diseases related to children"
+  },
+  {
+    "w": "PAEDOLOGY",
+    "p": "NOUN",
+    "m": "Study of children's behaviour and development"
+  },
+  {
+    "w": "PAIDONOSOLOGY / PEDIATRICS",
+    "p": "NOUN",
+    "m": "Study of children's diseases"
+  },
+  {
+    "w": "PALAEONTOLOGY",
+    "p": "NOUN",
+    "m": "Study of fossils"
+  },
+  {
+    "w": "PATHOLOGY",
+    "p": "NOUN",
+    "m": "Study of diseases"
+  },
+  {
+    "w": "PEDAGOGY",
+    "p": "NOUN",
+    "m": "Study of teaching"
+  },
+  {
+    "w": "PEDOLOGY",
+    "p": "NOUN",
+    "m": "Study of soils"
+  },
+  {
+    "w": "PETROLOGY",
+    "p": "NOUN",
+    "m": "Study of rocks, their structure and composition"
+  },
+  {
+    "w": "PHARMACOLOGY",
+    "p": "NOUN",
+    "m": "Study of drugs"
+  },
+  {
+    "w": "PHARYNGOLOGY",
+    "p": "NOUN",
+    "m": "Study of the throat"
+  },
+  {
+    "w": "PHRENOLOGY",
+    "p": "NOUN",
+    "m": "The detailed study of the shape and size of the cranium as a supposed indication of character and mental abilities"
+  },
+  {
+    "w": "PHILATELY",
+    "p": "NOUN",
+    "m": "Study of postage stamps"
+  },
+  {
+    "w": "PHILOSOPHY",
+    "p": "NOUN",
+    "m": "Science of knowledge or wisdom"
+  },
+  {
+    "w": "PHONOLOGY",
+    "p": "NOUN",
+    "m": "Study of speech sounds"
+  },
+  {
+    "w": "PODIATRIST",
+    "p": "NOUN",
+    "m": "The branch of medicine concerned with the feet"
+  },
+  {
+    "w": "PODIATRY",
+    "p": "NOUN",
+    "m": "Study and treatment of disorders of the foot; chiropody"
+  },
+  {
+    "w": "PSEPHOLOGY",
+    "p": "NOUN",
+    "m": "Statistical study of elections and trends in voting"
+  },
+  {
+    "w": "PSYCHOLOGY",
+    "p": "NOUN",
+    "m": "Study of mind"
+  },
+  {
+    "w": "QUACK",
+    "p": "NOUN",
+    "m": "One who pretends to have skills of a doctor"
+  },
+  {
+    "w": "RADIOLOGY",
+    "p": "NOUN",
+    "m": "Study of X-rays and their medical applications"
+  },
+  {
+    "w": "RHINOLOGY",
+    "p": "NOUN",
+    "m": "Study of nose diseases"
+  },
+  {
+    "w": "SEISMOLOGY",
+    "p": "NOUN",
+    "m": "Study of earthquakes"
+  },
+  {
+    "w": "SELENOLOGY",
+    "p": "NOUN",
+    "m": "Study of the moon"
+  },
+  {
+    "w": "SEMANTIC",
+    "p": "NOUN",
+    "m": "Study of meaning of words"
+  },
+  {
+    "w": "SOCIOLOGY",
+    "p": "NOUN",
+    "m": "Study of society"
+  },
+  {
+    "w": "SPELEOLOGY",
+    "p": "NOUN",
+    "m": "Study and exploration of caves"
+  },
+  {
+    "w": "SPERMOLOGY",
+    "p": "NOUN",
+    "m": "Study of seeds"
+  },
+  {
+    "w": "STORIOLOGY",
+    "p": "NOUN",
+    "m": "Study of folk tales"
+  },
+  {
+    "w": "SYNTAX",
+    "p": "NOUN",
+    "m": "Study of the structure of sentences"
+  },
+  {
+    "w": "TAXIDERMY",
+    "p": "NOUN",
+    "m": "Art of curing and stuffing animals"
+  },
+  {
+    "w": "THEOLOGY",
+    "p": "NOUN",
+    "m": "Study of religion"
+  },
+  {
+    "w": "THERMOLOGY",
+    "p": "NOUN",
+    "m": "Study of heat"
+  },
+  {
+    "w": "TOPOLOGY",
+    "p": "NOUN",
+    "m": "Study of places and their natural features"
+  },
+  {
+    "w": "TOXICOLOGY",
+    "p": "NOUN",
+    "m": "Study of toxic substances or poisons"
+  },
+  {
+    "w": "TROPHOLOGY",
+    "p": "NOUN",
+    "m": "Study of nutrition"
+  },
+  {
+    "w": "TYPOGRAPHY",
+    "p": "NOUN",
+    "m": "Art of printing or typing"
+  },
+  {
+    "w": "UROLOGY",
+    "p": "NOUN",
+    "m": "Study of urine; urinary tract"
+  },
+  {
+    "w": "VIROLOGY",
+    "p": "NOUN",
+    "m": "Study of viruses"
+  },
+  {
+    "w": "ZOOLOGY",
+    "p": "NOUN",
+    "m": "Study of animals"
+  },
+  {
+    "w": "ZOOTAXY",
+    "p": "NOUN",
+    "m": "Science of classifying animals"
+  },
+  {
+    "w": "ZYMOLOGY",
+    "p": "NOUN",
+    "m": "Study of enzymes"
+  },
+  {
+    "w": "ZYMURGY",
+    "p": "NOUN",
+    "m": "Branch of chemistry dealing with brewing and distilling"
   }
 ]

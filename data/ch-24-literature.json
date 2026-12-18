@@ -1,0 +1,222 @@
+[
+  {
+    "w": "PEDANT",
+    "p": "NOUN",
+    "m": "One who displays one's knowledge"
+  },
+  {
+    "w": "PARABLE",
+    "p": "NOUN",
+    "m": "Moral stories"
+  },
+  {
+    "w": "FABLE",
+    "p": "NOUN",
+    "m": "Moral stories with animal characters"
+  },
+  {
+    "w": "ANECDOTE",
+    "p": "NOUN",
+    "m": "A short, narrative story of an incident"
+  },
+  {
+    "w": "PLAGIARISM",
+    "p": "NOUN",
+    "m": "Literary theft"
+  },
+  {
+    "w": "CALLIGRAPHY",
+    "p": "NOUN",
+    "m": "Art of good handwriting"
+  },
+  {
+    "w": "CACOGRAPHY",
+    "p": "NOUN",
+    "m": "Bad handwriting / Bad spellings"
+  },
+  {
+    "w": "ORTHOGRAPHY",
+    "p": "NOUN",
+    "m": "Correct spelling (Use of spellings as per standard of that language)"
+  },
+  {
+    "w": "MAIDEN SPEECH",
+    "p": "NOUN",
+    "m": "First speech"
+  },
+  {
+    "w": "EXTEMPORE",
+    "p": "NOUN",
+    "m": "Speech without preparation"
+  },
+  {
+    "w": "RHETORIC",
+    "p": "NOUN",
+    "m": "Effective speech that may not be honest"
+  },
+  {
+    "w": "HARANGUE",
+    "p": "NOUN",
+    "m": "Loud speech usually in bad taste"
+  },
+  {
+    "w": "ESOTERIC",
+    "p": "ADJ",
+    "m": "Intended or likely to be understood or enjoyed by only few people with special knowledge or interest"
+  },
+  {
+    "w": "MAXIM",
+    "p": "NOUN",
+    "m": "A brief statement of a general truth"
+  },
+  {
+    "w": "AXIOM",
+    "p": "NOUN",
+    "m": "A rule or principle that most people believe to be true"
+  },
+  {
+    "w": "EPITHET",
+    "p": "NOUN",
+    "m": "An adjective used to define a person or a place (Eg: Her charitable work earned her an epithet 'Miss philanthropy')"
+  },
+  {
+    "w": "SOLILOQUY",
+    "p": "NOUN",
+    "m": "Speaking one's thought aloud to oneself"
+  },
+  {
+    "w": "CIRCUMLOCUTION",
+    "p": "NOUN",
+    "m": "Round-about way of speaking, beating about the bush"
+  },
+  {
+    "w": "TRUISM",
+    "p": "NOUN",
+    "m": "A statement that is obviously true and says nothing new or interesting, platitude, cliche"
+  },
+  {
+    "w": "SONNET",
+    "p": "NOUN",
+    "m": "A poem that has 14 lines and a fixed pattern of rhyme"
+  },
+  {
+    "w": "ODE",
+    "p": "NOUN",
+    "m": "A poem written for a particular occasion or that speaks to a particular person or things"
+  },
+  {
+    "w": "OBITUARY",
+    "p": "NOUN",
+    "m": "Message for a dead published in newspaper etc."
+  },
+  {
+    "w": "VERBOSE",
+    "p": "ADJ",
+    "m": "Full of words"
+  },
+  {
+    "w": "VERBATIM",
+    "p": "ADV",
+    "m": "Exact repetition of the same words, word for word"
+  },
+  {
+    "w": "VERBIAGE",
+    "p": "NOUN",
+    "m": "Use of so many words that the real meaning gets lost"
+  },
+  {
+    "w": "ETYMOLOGY",
+    "p": "NOUN",
+    "m": "Formation of words from the root"
+  },
+  {
+    "w": "CATECHISM",
+    "p": "NOUN",
+    "m": "The summary of the principles of a religion in the form of questions and answers"
+  },
+  {
+    "w": "LEXICOGRAPHY",
+    "p": "NOUN",
+    "m": "Compilation of dictionary"
+  },
+  {
+    "w": "COUPLET",
+    "p": "NOUN",
+    "m": "Two-line poems"
+  },
+  {
+    "w": "HYMN",
+    "p": "NOUN",
+    "m": "Poem sung in praise of God"
+  },
+  {
+    "w": "ILLEGIBLE",
+    "p": "ADJ",
+    "m": "That cannot be read, indecipherable"
+  },
+  {
+    "w": "LEGEND",
+    "p": "NOUN",
+    "m": "The story the authenticity of which has not been proved"
+  },
+  {
+    "w": "GIFT OF THE GAB",
+    "p": "NOUN",
+    "m": "Talent for speaking"
+  },
+  {
+    "w": "WORD OF MOUTH",
+    "p": "NOUN",
+    "m": "Only in spoken form, not in written form"
+  },
+  {
+    "w": "LUCID",
+    "p": "ADJ",
+    "m": "Very clear"
+  },
+  {
+    "w": "IMPROMPTU",
+    "p": "ADJ",
+    "m": "Without preparation, extempore"
+  },
+  {
+    "w": "ANONYMOUS",
+    "p": "ADJ",
+    "m": "Without the name of the writer"
+  },
+  {
+    "w": "IN TOTO",
+    "p": "ADV",
+    "m": "Completely, entirely"
+  },
+  {
+    "w": "EPILOGUE",
+    "p": "NOUN",
+    "m": "A concluding speech at the end of a play, denouement"
+  },
+  {
+    "w": "PROLOGUE",
+    "p": "NOUN",
+    "m": "A speech at the starting of a play, prelude"
+  },
+  {
+    "w": "ERUDITE",
+    "p": "ADJ",
+    "m": "Scholarly, a person who has academic knowledge, intellectual"
+  },
+  {
+    "w": "ELEGY",
+    "p": "NOUN",
+    "m": "A poem or song that expresses sadness especially for someone who has died"
+  },
+  {
+    "w": "PLATITUDE",
+    "p": "NOUN",
+    "m": "A stale remark that becomes dull due to regular use"
+  },
+  {
+    "w": "DECIPHER",
+    "p": "VERB",
+    "m": "Decode, to read and understand the meaning"
+  }
+]

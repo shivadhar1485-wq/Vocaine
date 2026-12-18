@@ -1,0 +1,192 @@
+[
+  {
+    "w": "AEROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures weight or density of gas"
+  },
+  {
+    "w": "ALTIMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures height"
+  },
+  {
+    "w": "AMMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures electric current"
+  },
+  {
+    "w": "ANEMOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures wind velocity"
+  },
+  {
+    "w": "BAROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures air pressure"
+  },
+  {
+    "w": "CLOCK / CHRONOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures time"
+  },
+  {
+    "w": "COMPASS",
+    "p": "NOUN",
+    "m": "An instrument that measures direction"
+  },
+  {
+    "w": "CRYOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures low temperature"
+  },
+  {
+    "w": "CYTOMETER",
+    "p": "NOUN",
+    "m": "An instrument that counts cells"
+  },
+  {
+    "w": "DENDROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures dimensions of the trees"
+  },
+  {
+    "w": "ELECTROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures electrical potential"
+  },
+  {
+    "w": "FATHOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures ocean depth"
+  },
+  {
+    "w": "GALACTOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures specific gravity of milk"
+  },
+  {
+    "w": "GALVANOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures electricity"
+  },
+  {
+    "w": "GLUCOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures blood glucose"
+  },
+  {
+    "w": "HELIOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures the diameter of the sun or the angular separation between close stars"
+  },
+  {
+    "w": "HYDROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures density of liquid"
+  },
+  {
+    "w": "HYGROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures humidity"
+  },
+  {
+    "w": "LACTOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures specific gravity of milk"
+  },
+  {
+    "w": "MANOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures gas pressure"
+  },
+  {
+    "w": "MICRONOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures short periods of time"
+  },
+  {
+    "w": "ODOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures distance travelled"
+  },
+  {
+    "w": "OPTOMETER",
+    "p": "NOUN",
+    "m": "An instrument that tests vision"
+  },
+  {
+    "w": "PHONOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures sound levels"
+  },
+  {
+    "w": "PHOTOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures light intensity"
+  },
+  {
+    "w": "PYROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures high temperature"
+  },
+  {
+    "w": "RHINOSCOPE",
+    "p": "NOUN",
+    "m": "An instrument that examines the nose"
+  },
+  {
+    "w": "SEISMOGRAPH",
+    "p": "NOUN",
+    "m": "An instrument that records earthquakes"
+  },
+  {
+    "w": "SEISMOMETER ON RICHTER SCALE",
+    "p": "NOUN",
+    "m": "An instrument that measures intensity of earthquake"
+  },
+  {
+    "w": "SERIMETER",
+    "p": "NOUN",
+    "m": "An instrument that tests quality of silk"
+  },
+  {
+    "w": "SONOMETER",
+    "p": "NOUN",
+    "m": "An instrument that is used to study sound waves' properties"
+  },
+  {
+    "w": "SPECTROMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures wavelengths of light of a spectrum"
+  },
+  {
+    "w": "SPHYGMOMANOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures blood pressure"
+  },
+  {
+    "w": "TELESCOPE",
+    "p": "NOUN",
+    "m": "An instrument that views objects at great distances"
+  },
+  {
+    "w": "THERMOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures temperature"
+  },
+  {
+    "w": "UDOMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures rainfall"
+  },
+  {
+    "w": "VOLTAMETER",
+    "p": "NOUN",
+    "m": "An instrument that measures electrical current indirectly"
+  },
+  {
+    "w": "WIND VANE",
+    "p": "NOUN",
+    "m": "An instrument that measures wind direction"
+  }
+]

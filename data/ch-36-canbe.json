@@ -1,0 +1,147 @@
+[
+  {
+    "w": "INFLAMMABLE",
+    "p": "ADJ",
+    "m": "That can catch fire easily"
+  },
+  {
+    "w": "GULLIBLE / CREDULOUS",
+    "p": "ADJ",
+    "m": "One who can be fooled easily"
+  },
+  {
+    "w": "TURNCOAT",
+    "p": "NOUN",
+    "m": "One who can change his party"
+  },
+  {
+    "w": "INDEFATIGABLE",
+    "p": "ADJ",
+    "m": "One who cannot get tired"
+  },
+  {
+    "w": "POLYGLOT",
+    "p": "NOUN",
+    "m": "One who can speak many languages"
+  },
+  {
+    "w": "LINGUIST",
+    "p": "NOUN",
+    "m": "One who can speak many languages, a student of linguistics"
+  },
+  {
+    "w": "TRANSLUCENT",
+    "p": "ADJ",
+    "m": "Through which light can pass but partially"
+  },
+  {
+    "w": "OPAQUE",
+    "p": "ADJ",
+    "m": "Through which light cannot pass"
+  },
+  {
+    "w": "INEVITABLE",
+    "p": "ADJ",
+    "m": "That cannot be avoided"
+  },
+  {
+    "w": "VULNERABLE",
+    "p": "ADJ",
+    "m": "One who can be harmed"
+  },
+  {
+    "w": "INSATIABLE",
+    "p": "ADJ",
+    "m": "That cannot be satisfied"
+  },
+  {
+    "w": "INEXONERABLE",
+    "p": "ADJ",
+    "m": "That cannot be pardoned"
+  },
+  {
+    "w": "INIMITABLE",
+    "p": "ADJ",
+    "m": "That cannot be copied"
+  },
+  {
+    "w": "BRITTLE",
+    "p": "ADJ",
+    "m": "That can break easily"
+  },
+  {
+    "w": "BILINGUAL",
+    "p": "ADJ",
+    "m": "One who can speak two languages"
+  },
+  {
+    "w": "ETERNAL",
+    "p": "ADJ",
+    "m": "That can live forever"
+  },
+  {
+    "w": "FASTIDIOUS",
+    "p": "ADJ",
+    "m": "One who cannot be pleased easily"
+  },
+  {
+    "w": "ILLICIT",
+    "p": "ADJ",
+    "m": "That cannot be accepted by society"
+  },
+  {
+    "w": "IMPERCEPTIBLE",
+    "p": "ADJ",
+    "m": "That cannot be perceived or felt"
+  },
+  {
+    "w": "IMPREGNABLE",
+    "p": "ADJ",
+    "m": "That cannot be captured or conquered"
+  },
+  {
+    "w": "INSURMOUNTABLE",
+    "p": "ADJ",
+    "m": "Impossible to solve"
+  },
+  {
+    "w": "INCORRIGIBLE",
+    "p": "ADJ",
+    "m": "One who cannot be corrected or reformed"
+  },
+  {
+    "w": "INEDIBLE",
+    "p": "ADJ",
+    "m": "That cannot be eaten"
+  },
+  {
+    "w": "MALLEABLE",
+    "p": "ADJ",
+    "m": "That can be beaten into sheets"
+  },
+  {
+    "w": "DUCTILE",
+    "p": "ADJ",
+    "m": "That can be drawn into wires"
+  },
+  {
+    "w": "PALATABLE",
+    "p": "ADJ",
+    "m": "That can please our taste buds"
+  },
+  {
+    "w": "POTABLE",
+    "p": "ADJ",
+    "m": "That can be called fit to drink"
+  },
+  {
+    "w": "PORTABLE",
+    "p": "ADJ",
+    "m": "That can be moved or carried easily"
+  },
+  {
+    "w": "INVINCIBLE",
+    "p": "ADJ",
+    "m": "That cannot be defeated"
+  }
+]

@@ -323,5 +323,255 @@
     "w": "SPECTACULAR",
     "p": "ADJ",
     "m": "Very impressive and attractive"
+  },
+  {
+    "w": "BID ADIEU",
+    "p": "PHRASE",
+    "m": "Say goodbye"
+  },
+  {
+    "w": "GUFFAW",
+    "p": "VERB",
+    "m": "To laugh loudly"
+  },
+  {
+    "w": "LANGUID",
+    "p": "ADJ",
+    "m": "Slow, lazy, indolent"
+  },
+  {
+    "w": "ASTONISHED",
+    "p": "ADJ",
+    "m": "Extremely surprised"
+  },
+  {
+    "w": "STARTLED",
+    "p": "ADJ",
+    "m": "Extremely surprised"
+  },
+  {
+    "w": "STUNNED",
+    "p": "ADJ",
+    "m": "Extremely surprised"
+  },
+  {
+    "w": "ASTOUNDED",
+    "p": "ADJ",
+    "m": "Extremely surprised"
+  },
+  {
+    "w": "YEARN",
+    "p": "VERB",
+    "m": "To desire eagerly along with restless or painful feeling, long for, crave, desire"
+  },
+  {
+    "w": "REBUT",
+    "p": "VERB",
+    "m": "To state that something is not true, deny, repudiate"
+  },
+  {
+    "w": "REFUTE",
+    "p": "VERB",
+    "m": "To state that something is not true, deny, repudiate"
+  },
+  {
+    "w": "APOLOGETIC",
+    "p": "ADJ",
+    "m": "Feeling or showing that you are sorry, contrite, remorseful, repentant, rueful"
+  },
+  {
+    "w": "REGRETFUL",
+    "p": "ADJ",
+    "m": "Feeling or showing that you are sorry, contrite, remorseful, repentant, rueful"
+  },
+  {
+    "w": "TRYST",
+    "p": "NOUN",
+    "m": "A secret meeting between lovers"
+  },
+  {
+    "w": "SHRUG",
+    "p": "VERB",
+    "m": "To lift your shoulders as a way of showing that you do not know something or you are not interested"
+  },
+  {
+    "w": "PERPLEXED",
+    "p": "ADJ",
+    "m": "Confused, bewildered"
+  },
+  {
+    "w": "ADDLED",
+    "p": "ADJ",
+    "m": "Confused, bewildered"
+  },
+  {
+    "w": "MUDDLED",
+    "p": "ADJ",
+    "m": "Confused, bewildered"
+  },
+  {
+    "w": "BEFUDDLED",
+    "p": "ADJ",
+    "m": "Confused, bewildered"
+  },
+  {
+    "w": "PUZZLED",
+    "p": "ADJ",
+    "m": "Confused, bewildered"
+  },
+  {
+    "w": "YAWN",
+    "p": "VERB",
+    "m": "To open your mouth and breathe in deeply"
+  },
+  {
+    "w": "GIDDY",
+    "p": "ADJ",
+    "m": "Having the feeling that everything is going round and that you are going to fall"
+  },
+  {
+    "w": "DIZZY",
+    "p": "ADJ",
+    "m": "Having the feeling that everything is going round and that you are going to fall"
+  },
+  {
+    "w": "NOD",
+    "p": "VERB",
+    "m": "To move your head up and down as a way of saying 'yes'"
+  },
+  {
+    "w": "PHILANDERER",
+    "p": "NOUN",
+    "m": "A man who is involved in casual love affairs"
+  },
+  {
+    "w": "CASANOVA",
+    "p": "NOUN",
+    "m": "A man who is involved in casual love affairs"
+  },
+  {
+    "w": "COQUETTE",
+    "p": "NOUN",
+    "m": "A woman who is involved in casual love affairs"
+  },
+  {
+    "w": "WITCHCRAFT",
+    "p": "NOUN",
+    "m": "The use of magic"
+  },
+  {
+    "w": "SORCERY",
+    "p": "VERB",
+    "m": "The use of magic"
+  },
+  {
+    "w": "NECROMANCY",
+    "p": "NOUN",
+    "m": "The use of magic"
+  },
+  {
+    "w": "SORTILEGE",
+    "p": "NOUN",
+    "m": "The use of magic"
+  },
+  {
+    "w": "BACCHANAL",
+    "p": "NOUN",
+    "m": "A wild and drunken celebration"
+  },
+  {
+    "w": "SATURNALIA",
+    "p": "NOUN",
+    "m": "A wild and drunken celebration"
+  },
+  {
+    "w": "DEBAUCH",
+    "p": "NOUN",
+    "m": "A wild and drunken celebration"
+  },
+  {
+    "w": "SPREE",
+    "p": "NOUN",
+    "m": "A wild and drunken celebration"
+  },
+  {
+    "w": "RUN OVER",
+    "p": "PHRASAL VERB",
+    "m": "To hit someone with a vehicle and drive over them"
+  },
+  {
+    "w": "TODDLER",
+    "p": "NOUN",
+    "m": "A young child who is learning to walk"
+  },
+  {
+    "w": "DEJECT",
+    "p": "VERB",
+    "m": "To hate or dislike"
+  },
+  {
+    "w": "DESPISE",
+    "p": "VERB",
+    "m": "To hate or dislike"
+  },
+  {
+    "w": "LOATHE",
+    "p": "VERB",
+    "m": "To hate or dislike"
+  },
+  {
+    "w": "ABOMINATE",
+    "p": "VERB",
+    "m": "To hate or dislike"
+  },
+  {
+    "w": "DETEST",
+    "p": "VERB",
+    "m": "To hate or dislike"
+  },
+  {
+    "w": "ABHOR",
+    "p": "VERB",
+    "m": "To hate or dislike"
+  },
+  {
+    "w": "JITTERY",
+    "p": "ADJ",
+    "m": "Nervous"
+  },
+  {
+    "w": "ACROBAT",
+    "p": "NOUN",
+    "m": "A person who performs difficult movement of the body"
+  },
+  {
+    "w": "FUNAMBULIST",
+    "p": "NOUN",
+    "m": "One who does tight rope walking"
+  },
+  {
+    "w": "DESPOT",
+    "p": "NOUN",
+    "m": "Dictator, autocrat, tyrant"
+  },
+  {
+    "w": "FROWN",
+    "p": "VERB",
+    "m": "To make a face in anger or disapproval"
+  },
+  {
+    "w": "AURA",
+    "p": "NOUN",
+    "m": "The distinct quality that seems to surround or come from someone or something"
+  },
+  {
+    "w": "BAIT",
+    "p": "NOUN",
+    "m": "A piece of food on a hook or in a trap in order to attract and catch fish or animals"
+  },
+  {
+    "w": "BALMY",
+    "p": "ADJ",
+    "m": "Warm, calm and pleasant, comfortable"
   }
 ]

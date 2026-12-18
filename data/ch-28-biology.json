@@ -1,0 +1,277 @@
+[
+  {
+    "w": "ORAL",
+    "p": "ADJ",
+    "m": "Relating to mouth"
+  },
+  {
+    "w": "AURAL",
+    "p": "ADJ",
+    "m": "Relating to ear"
+  },
+  {
+    "w": "FOETUS",
+    "p": "NOUN",
+    "m": "An unborn baby"
+  },
+  {
+    "w": "INFANT",
+    "p": "NOUN",
+    "m": "A baby at a very early stage of development"
+  },
+  {
+    "w": "HEREDITARY",
+    "p": "ADJ",
+    "m": "Passed from the parent to the child"
+  },
+  {
+    "w": "NEUROSIS",
+    "p": "NOUN",
+    "m": "A brain disorder"
+  },
+  {
+    "w": "AUTOPSY",
+    "p": "NOUN",
+    "m": "Postmortem, necropsy"
+  },
+  {
+    "w": "BIOPSY",
+    "p": "NOUN",
+    "m": "Medical examination of a living cell"
+  },
+  {
+    "w": "MUTATION",
+    "p": "NOUN",
+    "m": "A change in the DNA sequence of an organism"
+  },
+  {
+    "w": "METAMORPHOSIS",
+    "p": "NOUN",
+    "m": "A gradual and complete change in an organism"
+  },
+  {
+    "w": "OSMOSIS",
+    "p": "NOUN",
+    "m": "The gradual passing of a liquid through a thin membrane"
+  },
+  {
+    "w": "HISTOLOGY",
+    "p": "NOUN",
+    "m": "The study of tissues"
+  },
+  {
+    "w": "CYTOLOGY",
+    "p": "NOUN",
+    "m": "Study of cells"
+  },
+  {
+    "w": "ONCOLOGY",
+    "p": "NOUN",
+    "m": "The study and treatment of tumors and cancer"
+  },
+  {
+    "w": "PARASITE",
+    "p": "NOUN",
+    "m": "A plant or animal that lives on another plant or animal"
+  },
+  {
+    "w": "SYMBIOSIS",
+    "p": "NOUN",
+    "m": "Living together"
+  },
+  {
+    "w": "PHYSIOLOGY",
+    "p": "NOUN",
+    "m": "Study of how living things function"
+  },
+  {
+    "w": "TAXONOMY",
+    "p": "NOUN",
+    "m": "Scientific process of arranging things into groups"
+  },
+  {
+    "w": "TRANSPIRATION",
+    "p": "NOUN",
+    "m": "The process of passing out of water from the surface of a leaf"
+  },
+  {
+    "w": "ASSIMILATION",
+    "p": "NOUN",
+    "m": "The act of absorbing / becoming a part of body or a community"
+  },
+  {
+    "w": "CLONE",
+    "p": "NOUN",
+    "m": "The exact copy of a plant or animal produced from its cells by scientific method"
+  },
+  {
+    "w": "DORSAL",
+    "p": "ADJ",
+    "m": "Related to the back of an animal"
+  },
+  {
+    "w": "VENTRAL",
+    "p": "ADJ",
+    "m": "Related to the front part of an animal"
+  },
+  {
+    "w": "EMBRYO",
+    "p": "NOUN",
+    "m": "An unborn baby"
+  },
+  {
+    "w": "EVOLUTION",
+    "p": "NOUN",
+    "m": "The development of an organism over thousands of years"
+  },
+  {
+    "w": "EXCRETION",
+    "p": "NOUN",
+    "m": "Physical process of eliminating waste such as urine or excreta"
+  },
+  {
+    "w": "FOSSIL",
+    "p": "NOUN",
+    "m": "Preserved hard remains of an organism that lived hundreds of years ago"
+  },
+  {
+    "w": "GESTATION",
+    "p": "NOUN",
+    "m": "The period of time that a baby develops before it is born"
+  },
+  {
+    "w": "INHERITANCE",
+    "p": "NOUN",
+    "m": "The act of receiving money, property, traits etc. from a person who has died"
+  },
+  {
+    "w": "METABOLISM",
+    "p": "NOUN",
+    "m": "The chemical process inside an organism that changes food into energy"
+  },
+  {
+    "w": "PATHOGEN",
+    "p": "NOUN",
+    "m": "Disease causing organism"
+  },
+  {
+    "w": "PECTORAL",
+    "p": "ADJ",
+    "m": "Connected with chest"
+  },
+  {
+    "w": "PUBERTY",
+    "p": "NOUN",
+    "m": "The time when a child's body is changing and becoming like an adult"
+  },
+  {
+    "w": "PROGENY",
+    "p": "NOUN",
+    "m": "Offspring of animals or plants"
+  },
+  {
+    "w": "EPIDERMIS",
+    "p": "NOUN",
+    "m": "The outer layer of the skin"
+  },
+  {
+    "w": "OVIPAROUS",
+    "p": "ADJ",
+    "m": "That lays eggs"
+  },
+  {
+    "w": "VIVIPAROUS",
+    "p": "ADJ",
+    "m": "That gives birth to young ones"
+  },
+  {
+    "w": "ZYGOTE",
+    "p": "NOUN",
+    "m": "A fertilized egg cell that results from the union of sperm and ovum"
+  },
+  {
+    "w": "ANATOMY",
+    "p": "NOUN",
+    "m": "Scientific study of human or animal body"
+  },
+  {
+    "w": "RENAL",
+    "p": "ADJ",
+    "m": "Related to kidney"
+  },
+  {
+    "w": "VOCAL",
+    "p": "ADJ",
+    "m": "Related to voice"
+  },
+  {
+    "w": "OPTIC",
+    "p": "ADJ",
+    "m": "Related to eyes or the sense of sight"
+  },
+  {
+    "w": "ALBINISM",
+    "p": "NOUN",
+    "m": "A group of inherited disorders where there is little or no production of the pigment melanin"
+  },
+  {
+    "w": "AMPHIBIAN",
+    "p": "NOUN",
+    "m": "An animal that can live both on land and in water"
+  },
+  {
+    "w": "ANOSMIA",
+    "p": "NOUN",
+    "m": "Loss or impairment of the sense of smell"
+  },
+  {
+    "w": "ASPHYXIA",
+    "p": "NOUN",
+    "m": "A lack of oxygen in the body that results in unconsciousness and often death and is usually caused by interruption of breathing or inadequate oxygen supply"
+  },
+  {
+    "w": "AUTISM",
+    "p": "NOUN",
+    "m": "A mental disorder that starts in early childhood, in which a person finds it very difficult to communicate or form relationships with others"
+  },
+  {
+    "w": "EPIPHYTE",
+    "p": "NOUN",
+    "m": "A plant that derives its moisture and nutrients from the air and rain and grows usually on another plant"
+  },
+  {
+    "w": "GLOTTIS",
+    "p": "NOUN",
+    "m": "The part of the larynx consisting of the vocal cords and the opening between them. It affects voice modulation through expansion or contraction"
+  },
+  {
+    "w": "HALOPHYTE",
+    "p": "NOUN",
+    "m": "A plant (such as saltbush or sea lavender) that grows in salty soil and usually has a physiological resemblance to a true xerophyte"
+  },
+  {
+    "w": "HYPOGEUSIA",
+    "p": "NOUN",
+    "m": "A reduced ability to taste things (to taste sweet, sour, bitter, or salty substances)"
+  },
+  {
+    "w": "MARSUPIAL",
+    "p": "NOUN",
+    "m": "An animal that carries its baby in a pocket of skin (pouch) on the mother's stomach"
+  },
+  {
+    "w": "PROSTHESIS",
+    "p": "NOUN",
+    "m": "An artificial body part, such as a limb etc."
+  },
+  {
+    "w": "PYREXIA",
+    "p": "NOUN",
+    "m": "Abnormal elevation of body temperature"
+  },
+  {
+    "w": "VESTIGES",
+    "p": "NOUN",
+    "m": "A trace, mark, or visible sign left by something (such as an ancient city or organ) vanished or lost such as appendix or tail bone in human beings"
+  }
+]

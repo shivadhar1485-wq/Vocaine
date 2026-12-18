@@ -1,0 +1,367 @@
+[
+  {
+    "w": "ACOUSTICS",
+    "p": "NOUN",
+    "m": "Science of sound"
+  },
+  {
+    "w": "AEROBIOLOGY",
+    "p": "NOUN",
+    "m": "Study of airborne organisms"
+  },
+  {
+    "w": "AERODONETICS",
+    "p": "NOUN",
+    "m": "Science or study of gliding"
+  },
+  {
+    "w": "AERODYNAMICS",
+    "p": "NOUN",
+    "m": "Dynamics of gases; science of movement in a flow of air or gas"
+  },
+  {
+    "w": "AEROLOGY",
+    "p": "NOUN",
+    "m": "Study of the atmosphere"
+  },
+  {
+    "w": "AERONAUTICS",
+    "p": "NOUN",
+    "m": "Study of navigation through air or space"
+  },
+  {
+    "w": "AEROSTATICS",
+    "p": "NOUN",
+    "m": "Science of air pressure; art of ballooning"
+  },
+  {
+    "w": "AGRIOLOGY",
+    "p": "NOUN",
+    "m": "The comparative study of primitive peoples"
+  },
+  {
+    "w": "AGROBIOLOGY",
+    "p": "NOUN",
+    "m": "Study of plant nutrition and soil yields"
+  },
+  {
+    "w": "AGROLOGY",
+    "p": "NOUN",
+    "m": "Study of agricultural soils"
+  },
+  {
+    "w": "AGRONOMICS",
+    "p": "NOUN",
+    "m": "Study of productivity of land"
+  },
+  {
+    "w": "AGRONOMY",
+    "p": "NOUN",
+    "m": "Study of scientific farming"
+  },
+  {
+    "w": "AGROSTOLOGY",
+    "p": "NOUN",
+    "m": "Study of grasses"
+  },
+  {
+    "w": "ANATOMY",
+    "p": "NOUN",
+    "m": "Study of the structure of the body"
+  },
+  {
+    "w": "ANDRAGOGY",
+    "p": "NOUN",
+    "m": "Science of teaching adults"
+  },
+  {
+    "w": "ANEMOLOGY",
+    "p": "NOUN",
+    "m": "Study of winds"
+  },
+  {
+    "w": "ANGIOLOGY",
+    "p": "NOUN",
+    "m": "Study of blood flow and lymphatic system"
+  },
+  {
+    "w": "ANTHROPOBIOLOGY",
+    "p": "NOUN",
+    "m": "Study of human biology"
+  },
+  {
+    "w": "ANTHROPOLOGY",
+    "p": "NOUN",
+    "m": "Study of development of man"
+  },
+  {
+    "w": "APIOLOGY",
+    "p": "NOUN",
+    "m": "Study of bees"
+  },
+  {
+    "w": "ARACHNOLOGY",
+    "p": "NOUN",
+    "m": "Study of spiders"
+  },
+  {
+    "w": "ARCHAEOLOGY",
+    "p": "NOUN",
+    "m": "Excavation and study of early civilization"
+  },
+  {
+    "w": "ARCHOLOGY",
+    "p": "NOUN",
+    "m": "Science of the origin of government"
+  },
+  {
+    "w": "AREOLOGY",
+    "p": "NOUN",
+    "m": "Study of Mars"
+  },
+  {
+    "w": "ARTHROLOGY",
+    "p": "NOUN",
+    "m": "Study of joints"
+  },
+  {
+    "w": "ASTHENIOLOGY",
+    "p": "NOUN",
+    "m": "Study of diseases of weakening and aging"
+  },
+  {
+    "w": "ASTROLOGY",
+    "p": "NOUN",
+    "m": "The study of effects of stars on life, people and events"
+  },
+  {
+    "w": "ASTRONOMY",
+    "p": "NOUN",
+    "m": "The scientific study of stars and heavenly objects"
+  },
+  {
+    "w": "ASTROPHYSICS",
+    "p": "NOUN",
+    "m": "Study of behaviour of interstellar matter"
+  },
+  {
+    "w": "AUDIOLOGY",
+    "p": "NOUN",
+    "m": "Study of hearing"
+  },
+  {
+    "w": "BAROLOGY",
+    "p": "NOUN",
+    "m": "Study of gravitation"
+  },
+  {
+    "w": "BIBLIOLOGY",
+    "p": "NOUN",
+    "m": "Study of books or Bible"
+  },
+  {
+    "w": "BIOLOGY",
+    "p": "NOUN",
+    "m": "Study of life"
+  },
+  {
+    "w": "BOTANY",
+    "p": "NOUN",
+    "m": "Study of plants"
+  },
+  {
+    "w": "BRONTOLOGY",
+    "p": "NOUN",
+    "m": "Scientific study of thunder"
+  },
+  {
+    "w": "CACOGENICS",
+    "p": "NOUN",
+    "m": "Study of racial degeneration"
+  },
+  {
+    "w": "CARDIOLOGY",
+    "p": "NOUN",
+    "m": "Study of the heart"
+  },
+  {
+    "w": "CARPOLOGY",
+    "p": "NOUN",
+    "m": "Study of fruit"
+  },
+  {
+    "w": "CARTOGRAPHY",
+    "p": "NOUN",
+    "m": "The science of making maps and globes"
+  },
+  {
+    "w": "CATACOUSTICS",
+    "p": "NOUN",
+    "m": "Science of echoes or reflected sounds"
+  },
+  {
+    "w": "CHEMISTRY",
+    "p": "NOUN",
+    "m": "Study of properties of substances"
+  },
+  {
+    "w": "CHIROGRAPHY",
+    "p": "NOUN",
+    "m": "Study of handwriting or penmanship"
+  },
+  {
+    "w": "CHIROLOGY",
+    "p": "NOUN",
+    "m": "Study of hands"
+  },
+  {
+    "w": "CHIROPODIST",
+    "p": "NOUN",
+    "m": "A specialist in care for hand and feet; old term for podiatrist"
+  },
+  {
+    "w": "CHIROPODY",
+    "p": "NOUN",
+    "m": "Medical science of limbs"
+  },
+  {
+    "w": "CHRONOLOGY",
+    "p": "NOUN",
+    "m": "The order in which a series of events happened"
+  },
+  {
+    "w": "CHRYSOLOGY",
+    "p": "NOUN",
+    "m": "Study of precious metals"
+  },
+  {
+    "w": "CLIMATOLOGY",
+    "p": "NOUN",
+    "m": "Study of climate"
+  },
+  {
+    "w": "COSMOLOGY",
+    "p": "NOUN",
+    "m": "Study of the universe"
+  },
+  {
+    "w": "CRYPTOLOGY",
+    "p": "NOUN",
+    "m": "The study of codes or the art of writing and solving them"
+  },
+  {
+    "w": "CYNOLOGY",
+    "p": "NOUN",
+    "m": "Scientific study of dogs"
+  },
+  {
+    "w": "CYTOLOGY",
+    "p": "NOUN",
+    "m": "The study of cells"
+  },
+  {
+    "w": "DACTYLOGRAPHY",
+    "p": "NOUN",
+    "m": "The study of fingerprints"
+  },
+  {
+    "w": "DACTYLOLOGY",
+    "p": "NOUN",
+    "m": "Study of sign language"
+  },
+  {
+    "w": "DEMOGRAPHY",
+    "p": "NOUN",
+    "m": "Study of vital and social statistic data"
+  },
+  {
+    "w": "DEMOLOGY",
+    "p": "NOUN",
+    "m": "Study of human behaviour"
+  },
+  {
+    "w": "DENDROLOGY",
+    "p": "NOUN",
+    "m": "Study of trees"
+  },
+  {
+    "w": "DERMATOLOGY",
+    "p": "NOUN",
+    "m": "Study of skin"
+  },
+  {
+    "w": "ECOLOGY",
+    "p": "NOUN",
+    "m": "The study of relationship between living things and their surroundings"
+  },
+  {
+    "w": "EDAPHOLOGY",
+    "p": "NOUN",
+    "m": "Study of soils"
+  },
+  {
+    "w": "EKISTICS",
+    "p": "NOUN",
+    "m": "Study of human settlement"
+  },
+  {
+    "w": "EMBRYOLOGY",
+    "p": "NOUN",
+    "m": "Study of embryos"
+  },
+  {
+    "w": "ENDOCRINOLOGY",
+    "p": "NOUN",
+    "m": "Study of glands; study of hormones"
+  },
+  {
+    "w": "ENTOMOLOGY",
+    "p": "NOUN",
+    "m": "The study of insects"
+  },
+  {
+    "w": "EREMOLOGY",
+    "p": "NOUN",
+    "m": "Study of deserts"
+  },
+  {
+    "w": "ERGOLOGY",
+    "p": "NOUN",
+    "m": "Study of effects of work on humans"
+  },
+  {
+    "w": "ERGONOMICS",
+    "p": "NOUN",
+    "m": "Study of people at work"
+  },
+  {
+    "w": "ESCHATOLOGY",
+    "p": "NOUN",
+    "m": "Study of death and final judgement after that"
+  },
+  {
+    "w": "ETHNOGENY",
+    "p": "NOUN",
+    "m": "Study of origins of races or ethnic groups"
+  },
+  {
+    "w": "ETHNOLOGY",
+    "p": "NOUN",
+    "m": "Study of origin of races"
+  },
+  {
+    "w": "ETHOLOGY",
+    "p": "NOUN",
+    "m": "The study of animal behaviour with emphasis on the behavioral pattern that occurs naturally"
+  },
+  {
+    "w": "ETIOLOGY",
+    "p": "NOUN",
+    "m": "Study of causes of diseases"
+  },
+  {
+    "w": "ETYMOLOGY",
+    "p": "NOUN",
+    "m": "Study of words from their root"
+  }
+]

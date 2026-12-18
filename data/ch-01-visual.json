@@ -738,5 +738,330 @@
     "w": "TAXIDERMY",
     "p": "NOUN",
     "m": "The art of preparing, stuffing and mounting the skins of animals with lifelike effect"
+  },
+  {
+    "w": "LAPIDARIST",
+    "p": "NOUN",
+    "m": "A cutter, polisher or engraver of precious stones usually other than diamonds"
+  },
+  {
+    "w": "TODDLE",
+    "p": "VERB",
+    "m": "To walk with short, unsteady steps like a young child"
+  },
+  {
+    "w": "BLISS",
+    "p": "NOUN",
+    "m": "A feeling of great happiness and excitement"
+  },
+  {
+    "w": "ECSTASY",
+    "p": "NOUN",
+    "m": "A feeling of great happiness and excitement"
+  },
+  {
+    "w": "EUPHORIA",
+    "p": "NOUN",
+    "m": "A feeling of great happiness and excitement"
+  },
+  {
+    "w": "SUMPTUOUS",
+    "p": "ADJ",
+    "m": "Very expensive, rich, or impressive"
+  },
+  {
+    "w": "BELLIGERENT",
+    "p": "ADJ",
+    "m": "Engaged in a war or fight"
+  },
+  {
+    "w": "BELLICOSE",
+    "p": "ADJ",
+    "m": "Engaged in a war or fight"
+  },
+  {
+    "w": "QUARRELSOME",
+    "p": "ADJ",
+    "m": "Engaged in a war or fight"
+  },
+  {
+    "w": "SLITHER",
+    "p": "VERB",
+    "m": "To move by sliding your entire body"
+  },
+  {
+    "w": "SKID",
+    "p": "VERB",
+    "m": "To move by sliding your entire body"
+  },
+  {
+    "w": "SLIDE",
+    "p": "VERB",
+    "m": "To move by sliding your entire body"
+  },
+  {
+    "w": "CALLIGRAPHY",
+    "p": "NOUN",
+    "m": "The art of making beautiful handwriting"
+  },
+  {
+    "w": "EXULTANT",
+    "p": "ADJ",
+    "m": "Very happy or excited, feeling or showing ecstasy"
+  },
+  {
+    "w": "NASTY",
+    "p": "ADJ",
+    "m": "Very unpleasant to see, smell or taste"
+  },
+  {
+    "w": "ABUSIVE",
+    "p": "ADJ",
+    "m": "Characterized by wrong or improper use or action"
+  },
+  {
+    "w": "VITRIOLIC",
+    "p": "ADJ",
+    "m": "Characterized by wrong or improper use or action"
+  },
+  {
+    "w": "OBSTINATE",
+    "p": "ADJ",
+    "m": "Refusing to change your behaviour or ideas; stubborn, adamant, headstrong, obdurate"
+  },
+  {
+    "w": "TURN A BLIND EYE",
+    "p": "VERB",
+    "m": "To refuse to show that you hear or see something or someone"
+  },
+  {
+    "w": "IGNORE",
+    "p": "VERB",
+    "m": "To refuse to show that you hear or see something or someone"
+  },
+  {
+    "w": "ANXIOUS",
+    "p": "ADJ",
+    "m": "Afraid or nervous especially about what may happen"
+  },
+  {
+    "w": "STRESSED",
+    "p": "ADJ",
+    "m": "Afraid or nervous especially about what may happen"
+  },
+  {
+    "w": "JEALOUS",
+    "p": "ADJ",
+    "m": "Feeling or showing envy"
+  },
+  {
+    "w": "ENVIOUS",
+    "p": "ADJ",
+    "m": "Feeling or showing envy"
+  },
+  {
+    "w": "GREEN-EYED MONSTER",
+    "p": "NOUN",
+    "m": "Feeling or showing envy"
+  },
+  {
+    "w": "GREEN WITH ENVY",
+    "p": "IDIOM",
+    "m": "Feeling or showing envy"
+  },
+  {
+    "w": "GREEN EYED",
+    "p": "ADJ",
+    "m": "Feeling or showing envy"
+  },
+  {
+    "w": "ALL EARS",
+    "p": "IDIOM",
+    "m": "Alert, vigilant"
+  },
+  {
+    "w": "ATTENTIVE",
+    "p": "ADJ",
+    "m": "Alert, vigilant"
+  },
+  {
+    "w": "CAUTIOUS",
+    "p": "ADJ",
+    "m": "Alert, vigilant"
+  },
+  {
+    "w": "CAREFUL",
+    "p": "ADJ",
+    "m": "Alert, vigilant"
+  },
+  {
+    "w": "GINGERLY",
+    "p": "ADJ",
+    "m": "Alert, vigilant"
+  },
+  {
+    "w": "VIGILANT",
+    "p": "ADJ",
+    "m": "Alert, vigilant"
+  },
+  {
+    "w": "PACIFY",
+    "p": "VERB",
+    "m": "To make (someone) less angry"
+  },
+  {
+    "w": "MOLLIFY",
+    "p": "VERB",
+    "m": "To make (someone) less angry"
+  },
+  {
+    "w": "ASSUAGE",
+    "p": "VERB",
+    "m": "To make (someone) less angry"
+  },
+  {
+    "w": "ALLEVIATE",
+    "p": "VERB",
+    "m": "To make (someone) less angry"
+  },
+  {
+    "w": "CALM DOWN",
+    "p": "PHRASAL VERB",
+    "m": "To make (someone) less angry"
+  },
+  {
+    "w": "VANISH INTO THIN AIR",
+    "p": "IDIOM",
+    "m": "To stop being visible, not lasting long"
+  },
+  {
+    "w": "VANISH",
+    "p": "VERB",
+    "m": "To stop being visible, not lasting long"
+  },
+  {
+    "w": "DISAPPEAR",
+    "p": "VERB",
+    "m": "To stop being visible, not lasting long"
+  },
+  {
+    "w": "EPHEMERAL",
+    "p": "ADJ",
+    "m": "To stop being visible, not lasting long"
+  },
+  {
+    "w": "EVANESCENT",
+    "p": "ADJ",
+    "m": "To stop being visible, not lasting long"
+  },
+  {
+    "w": "TRANSIENT",
+    "p": "ADJ",
+    "m": "To stop being visible, not lasting long"
+  },
+  {
+    "w": "NARROW ESCAPE",
+    "p": "PHRASE",
+    "m": "By an extremely short or slim margin"
+  },
+  {
+    "w": "BY A HAIR'S BREADTH",
+    "p": "PHRASE",
+    "m": "By an extremely short or slim margin"
+  },
+  {
+    "w": "BY A WHISKER",
+    "p": "PHRASE",
+    "m": "By an extremely short or slim margin"
+  },
+  {
+    "w": "BY A NARROW MARGIN",
+    "p": "PHRASE",
+    "m": "By an extremely short or slim margin"
+  },
+  {
+    "w": "CLOSE CALL",
+    "p": "PHRASE",
+    "m": "By an extremely short or slim margin"
+  },
+  {
+    "w": "CLOSE SHAVE",
+    "p": "PHRASE",
+    "m": "By an extremely short or slim margin"
+  },
+  {
+    "w": "PERFECT",
+    "p": "ADJ",
+    "m": "Perfectly clean, having no flaw or error"
+  },
+  {
+    "w": "IMMACULATE",
+    "p": "ADJ",
+    "m": "Perfectly clean, having no flaw or error"
+  },
+  {
+    "w": "IMPECCABLE",
+    "p": "ADJ",
+    "m": "Perfectly clean, having no flaw or error"
+  },
+  {
+    "w": "FLAWLESS",
+    "p": "ADJ",
+    "m": "Perfectly clean, having no flaw or error"
+  },
+  {
+    "w": "FAULTLESS",
+    "p": "ADJ",
+    "m": "Perfectly clean, having no flaw or error"
+  },
+  {
+    "w": "SPIC AND SPAN",
+    "p": "IDIOM",
+    "m": "Perfectly clean, having no flaw or error"
+  },
+  {
+    "w": "MUCKY",
+    "p": "ADJ",
+    "m": "Dirty, messy"
+  },
+  {
+    "w": "SOILED",
+    "p": "ADJ",
+    "m": "Dirty, messy"
+  },
+  {
+    "w": "GRUBBY",
+    "p": "ADJ",
+    "m": "Dirty, messy"
+  },
+  {
+    "w": "GRIMY",
+    "p": "ADJ",
+    "m": "Dirty, messy"
+  },
+  {
+    "w": "GIVE UP",
+    "p": "PHRASAL VERB",
+    "m": "Surrender"
+  },
+  {
+    "w": "YIELD",
+    "p": "VERB",
+    "m": "Surrender"
+  },
+  {
+    "w": "TO SHOW THE WHITE FLAG",
+    "p": "IDIOM",
+    "m": "Surrender"
+  },
+  {
+    "w": "CAPITULATE",
+    "p": "VERB",
+    "m": "Surrender"
+  },
+  {
+    "w": "RELINQUISH",
+    "p": "VERB",
+    "m": "Surrender"
   }
 ]

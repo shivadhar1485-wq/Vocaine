@@ -1,0 +1,486 @@
+[
+  [
+    {
+      "w": "ALTER",
+      "p": "VERB",
+      "m": "To make slight change"
+    },
+    {
+      "w": "ALTAR",
+      "p": "NOUN",
+      "m": "A platform or table used as a centre of worship or offerings"
+    }
+  ],
+  [
+    {
+      "w": "ACCEDE",
+      "p": "VERB",
+      "m": "To give consent, agree"
+    },
+    {
+      "w": "EXCEED",
+      "p": "VERB",
+      "m": "To go or be beyond the limit"
+    }
+  ],
+  [
+    {
+      "w": "AIL",
+      "p": "VERB",
+      "m": "To suffer ill health"
+    },
+    {
+      "w": "ALE",
+      "p": "NOUN",
+      "m": "A type of beer"
+    }
+  ],
+  [
+    {
+      "w": "ANTIQUE",
+      "p": "NOUN",
+      "m": "An object of an earlier period"
+    },
+    {
+      "w": "ANTIC",
+      "p": "NOUN",
+      "m": "A wildly playful or funny act or action"
+    }
+  ],
+  [
+    {
+      "w": "BIRTH",
+      "p": "NOUN",
+      "m": "The coming into existence"
+    },
+    {
+      "w": "BERTH",
+      "p": "NOUN",
+      "m": "Enough room to occupy"
+    }
+  ],
+  [
+    {
+      "w": "BEAR",
+      "p": "VERB",
+      "m": "To give birth to / to tolerate"
+    },
+    {
+      "w": "BARE",
+      "p": "ADJ",
+      "m": "Uncovered"
+    }
+  ],
+  [
+    {
+      "w": "BORNE",
+      "p": "VERB",
+      "m": "V3 of bear (to tolerate)"
+    },
+    {
+      "w": "BORN",
+      "p": "VERB",
+      "m": "To come into the world"
+    }
+  ],
+  [
+    {
+      "w": "CANVASS",
+      "p": "VERB",
+      "m": "An act of going from one place to the other for vote"
+    },
+    {
+      "w": "CANVAS",
+      "p": "NOUN",
+      "m": "A piece of cloth for painting a picture on or making shoes, tent etc."
+    }
+  ],
+  [
+    {
+      "w": "CITE",
+      "p": "VERB",
+      "m": "To mention"
+    },
+    {
+      "w": "SITE",
+      "p": "NOUN",
+      "m": "Place of construction"
+    },
+    {
+      "w": "SIGHT",
+      "p": "NOUN",
+      "m": "Something that is seen, spectacle"
+    }
+  ],
+  [
+    {
+      "w": "CEMETERY",
+      "p": "NOUN",
+      "m": "A burial ground"
+    },
+    {
+      "w": "SYMMETRY",
+      "p": "NOUN",
+      "m": "Balanced proportions"
+    }
+  ],
+  [
+    {
+      "w": "CONFIDENT",
+      "p": "ADJ",
+      "m": "Full of conviction, certain"
+    },
+    {
+      "w": "CONFIDANT",
+      "p": "NOUN",
+      "m": "One to whom secrets are entrusted"
+    }
+  ],
+  [
+    {
+      "w": "COMPLIMENT",
+      "p": "NOUN/VERB",
+      "m": "Appreciation / An expression of respect and admiration"
+    },
+    {
+      "w": "COMPLEMENT",
+      "p": "NOUN/VERB",
+      "m": "That completes / To complete"
+    }
+  ],
+  [
+    {
+      "w": "CANNON",
+      "p": "NOUN",
+      "m": "A large heavy gun usually mounted on wheels"
+    },
+    {
+      "w": "CANON",
+      "p": "NOUN",
+      "m": "A rule or general law"
+    }
+  ],
+  [
+    {
+      "w": "COMA",
+      "p": "NOUN",
+      "m": "A state of profound unconsciousness caused by disease or injury"
+    },
+    {
+      "w": "COMMA",
+      "p": "NOUN",
+      "m": "Pause, interval"
+    }
+  ],
+  [
+    {
+      "w": "COMPLAISANT",
+      "p": "ADJ",
+      "m": "Marked by an inclination to please or oblige others"
+    },
+    {
+      "w": "COMPLACENT",
+      "p": "ADJ",
+      "m": "Self-satisfied"
+    }
+  ],
+  [
+    {
+      "w": "CONFORM",
+      "p": "VERB",
+      "m": "Comply with rules"
+    },
+    {
+      "w": "CONFIRM",
+      "p": "VERB",
+      "m": "To make sure of the truth of, verify"
+    }
+  ],
+  [
+    {
+      "w": "DISEASE",
+      "p": "NOUN",
+      "m": "Illness, sickness, malady"
+    },
+    {
+      "w": "DECEASE",
+      "p": "NOUN",
+      "m": "Departure from life, death"
+    }
+  ],
+  [
+    {
+      "w": "DECENT",
+      "p": "ADJ",
+      "m": "Fairly good, of an acceptable standard"
+    },
+    {
+      "w": "DESCENT",
+      "p": "NOUN",
+      "m": "Go down / ancestry"
+    },
+    {
+      "w": "DISSENT",
+      "p": "NOUN",
+      "m": "Difference of opinion"
+    }
+  ],
+  [
+    {
+      "w": "DESERT",
+      "p": "NOUN",
+      "m": "Dry land"
+    },
+    {
+      "w": "DESERT",
+      "p": "VERB",
+      "m": "To leave forever"
+    },
+    {
+      "w": "DESSERT",
+      "p": "NOUN",
+      "m": "A sweet dish after the meal"
+    }
+  ],
+  [
+    {
+      "w": "DEFY",
+      "p": "VERB",
+      "m": "Disobey"
+    },
+    {
+      "w": "DEIFY",
+      "p": "VERB",
+      "m": "To take as an object of worship"
+    }
+  ],
+  [
+    {
+      "w": "ENVELOP",
+      "p": "VERB",
+      "m": "To surround and enclose completely with or as if with a covering"
+    },
+    {
+      "w": "ENVELOPE",
+      "p": "NOUN",
+      "m": "Something that envelops, wrapper"
+    }
+  ],
+  [
+    {
+      "w": "FEIGN",
+      "p": "VERB",
+      "m": "Induce as a false impression"
+    },
+    {
+      "w": "FAIN",
+      "p": "ADV",
+      "m": "In a willing manner, gladly"
+    },
+    {
+      "w": "FAN",
+      "p": "NOUN/VERB",
+      "m": "A device for moving air / to make air blow on someone or something"
+    }
+  ],
+  [
+    {
+      "w": "FAIR",
+      "p": "ADJ/NOUN",
+      "m": "Of clear complexion / marked by impartiality and honesty / A gathering of buyers and sellers at a particular place for trade"
+    },
+    {
+      "w": "FARE",
+      "p": "NOUN",
+      "m": "The money paid for a journey"
+    }
+  ],
+  [
+    {
+      "w": "GATE",
+      "p": "NOUN",
+      "m": "An opening in a wall or fence"
+    },
+    {
+      "w": "GAIT",
+      "p": "NOUN",
+      "m": "A manner of walking"
+    }
+  ],
+  [
+    {
+      "w": "HOARD",
+      "p": "VERB",
+      "m": "To hide and collect"
+    },
+    {
+      "w": "HORDE",
+      "p": "NOUN",
+      "m": "A wandering people or tribe"
+    }
+  ],
+  [
+    {
+      "w": "HUMAN",
+      "p": "NOUN",
+      "m": "A person"
+    },
+    {
+      "w": "HUMANE",
+      "p": "ADJ",
+      "m": "Humanistic"
+    }
+  ],
+  [
+    {
+      "w": "HAIL",
+      "p": "NOUN/VERB",
+      "m": "An exclamation of greeting or acclamation"
+    },
+    {
+      "w": "HALE",
+      "p": "ADJ",
+      "m": "Free from defect, disease, or infirmity"
+    }
+  ],
+  [
+    {
+      "w": "LIGHTNING",
+      "p": "NOUN",
+      "m": "The electrical discharge caused in clouds"
+    },
+    {
+      "w": "LIGHTENING",
+      "p": "VERB",
+      "m": "To make or become less heavy or less difficult"
+    }
+  ],
+  [
+    {
+      "w": "LOATHE",
+      "p": "VERB",
+      "m": "To hate"
+    },
+    {
+      "w": "LOATH",
+      "p": "ADJ",
+      "m": "Unwilling to do something, reluctant"
+    }
+  ],
+  [
+    {
+      "w": "PALE",
+      "p": "ADJ",
+      "m": "Deficient in colour"
+    },
+    {
+      "w": "PAIL",
+      "p": "NOUN",
+      "m": "Bucket"
+    }
+  ],
+  [
+    {
+      "w": "RAISE",
+      "p": "VERB",
+      "m": "To lift"
+    },
+    {
+      "w": "RAZE",
+      "p": "VERB",
+      "m": "To destroy to the ground, demolish"
+    }
+  ],
+  [
+    {
+      "w": "REIGN",
+      "p": "NOUN",
+      "m": "Authority, rule"
+    },
+    {
+      "w": "REIN",
+      "p": "NOUN/VERB",
+      "m": "Bridle / To check or control"
+    },
+    {
+      "w": "RAIN",
+      "p": "NOUN",
+      "m": "The drops of water that fall from the sky"
+    }
+  ],
+  [
+    {
+      "w": "RITE",
+      "p": "NOUN",
+      "m": "A fixed way of doing something in a ceremony"
+    },
+    {
+      "w": "RIGHT",
+      "p": "ADJ/NOUN",
+      "m": "Correct / A moral or legal entitlement"
+    },
+    {
+      "w": "RIOT",
+      "p": "NOUN",
+      "m": "A violent public disorder"
+    },
+    {
+      "w": "WRIGHT",
+      "p": "NOUN",
+      "m": "A maker or builder"
+    },
+    {
+      "w": "WRITE",
+      "p": "VERB",
+      "m": "To compose"
+    }
+  ],
+  [
+    {
+      "w": "STATIONERY",
+      "p": "NOUN",
+      "m": "Materials (as paper, pens, and ink) for writing or typing"
+    },
+    {
+      "w": "STATIONARY",
+      "p": "ADJ",
+      "m": "Fixed, immobile"
+    }
+  ],
+  [
+    {
+      "w": "SOAR",
+      "p": "VERB",
+      "m": "The act of going upward as in sky"
+    },
+    {
+      "w": "SORE",
+      "p": "NOUN",
+      "m": "An injured painful spot on the body"
+    }
+  ],
+  [
+    {
+      "w": "STOREY",
+      "p": "NOUN",
+      "m": "One floor or level of a building"
+    },
+    {
+      "w": "STORY",
+      "p": "NOUN",
+      "m": "An account of incidents or events"
+    }
+  ],
+  [
+    {
+      "w": "SWEET",
+      "p": "ADJ",
+      "m": "Taste that of sugar or honey"
+    },
+    {
+      "w": "SUITE",
+      "p": "NOUN",
+      "m": "A set of rooms (in a hotel)"
+    }
+  ]
+]

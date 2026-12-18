@@ -1,0 +1,322 @@
+[
+  {
+    "w": "EQUINOX",
+    "p": "NOUN",
+    "m": "The two days in a year when both the day and night are of equal duration"
+  },
+  {
+    "w": "SOLSTICE",
+    "p": "NOUN",
+    "m": "The two days in a year marked by the longest and shortest day"
+  },
+  {
+    "w": "ISTHMUS",
+    "p": "NOUN",
+    "m": "A narrow piece of land, with water on each side, that joins two larger pieces of land"
+  },
+  {
+    "w": "EPICENTRE",
+    "p": "NOUN",
+    "m": "The point on the earth's surface where the effects of earthquake are felt most strongly"
+  },
+  {
+    "w": "RICHTER SCALE",
+    "p": "NOUN",
+    "m": "Scale for expressing the magnitude of an earthquake"
+  },
+  {
+    "w": "SEISMOGRAPH",
+    "p": "NOUN",
+    "m": "An instrument that measures earthquake"
+  },
+  {
+    "w": "DELTA",
+    "p": "NOUN",
+    "m": "Flat land shaped like a triangle where a river divides into smaller rivers as it goes into the sea"
+  },
+  {
+    "w": "GEOLOGY",
+    "p": "NOUN",
+    "m": "Branch of natural science concerned with earth and rocks"
+  },
+  {
+    "w": "DEMOGRAPHY",
+    "p": "NOUN",
+    "m": "Statistical study of human population"
+  },
+  {
+    "w": "METEOROLOGY",
+    "p": "NOUN",
+    "m": "The study of weather and climate"
+  },
+  {
+    "w": "TERRAIN",
+    "p": "NOUN",
+    "m": "An area of land considering its natural features"
+  },
+  {
+    "w": "LATITUDE",
+    "p": "NOUN",
+    "m": "The angular distance North or South from the Equator on the earth's surface"
+  },
+  {
+    "w": "LONGITUDE",
+    "p": "NOUN",
+    "m": "The distance East or West on the earth's surface"
+  },
+  {
+    "w": "FLORA",
+    "p": "NOUN",
+    "m": "The vegetation of a region"
+  },
+  {
+    "w": "FAUNA",
+    "p": "NOUN",
+    "m": "The animals of a region"
+  },
+  {
+    "w": "PEDOLOGY",
+    "p": "NOUN",
+    "m": "The scientific study of soils"
+  },
+  {
+    "w": "ETHNOLOGY",
+    "p": "NOUN",
+    "m": "The scientific study of human race"
+  },
+  {
+    "w": "SWAMP",
+    "p": "NOUN",
+    "m": "An area of soft wet land"
+  },
+  {
+    "w": "TERRESTRIAL",
+    "p": "ADJ",
+    "m": "Relating to earth or land"
+  },
+  {
+    "w": "AQUATIC",
+    "p": "ADJ",
+    "m": "Relating to water"
+  },
+  {
+    "w": "MARINE",
+    "p": "ADJ",
+    "m": "Relating to sea"
+  },
+  {
+    "w": "AERIAL",
+    "p": "ADJ",
+    "m": "Relating to air"
+  },
+  {
+    "w": "NOCTURNAL",
+    "p": "ADJ",
+    "m": "(Animals) awake and active at night"
+  },
+  {
+    "w": "DIURNAL",
+    "p": "ADJ",
+    "m": "(Animals) awake and active during the day"
+  },
+  {
+    "w": "SOLAR",
+    "p": "ADJ",
+    "m": "Related to the Sun"
+  },
+  {
+    "w": "LUNAR",
+    "p": "ADJ",
+    "m": "Related to the Moon"
+  },
+  {
+    "w": "TOPOGRAPHY",
+    "p": "NOUN",
+    "m": "The natural features of land especially the shape of its surface"
+  },
+  {
+    "w": "ASTRONOMY",
+    "p": "NOUN",
+    "m": "Scientific study of heavenly objects"
+  },
+  {
+    "w": "HORIZON",
+    "p": "NOUN",
+    "m": "The line where the earth and sky appear to meet"
+  },
+  {
+    "w": "PLATEAU",
+    "p": "NOUN",
+    "m": "A large high area of flat land / a state where there is little development or change"
+  },
+  {
+    "w": "EROSION",
+    "p": "NOUN",
+    "m": "Gradual destruction and removal of rock or soil in a particular area by rivers etc."
+  },
+  {
+    "w": "VALLEY / VALE",
+    "p": "NOUN",
+    "m": "The low land between two mountains or hills"
+  },
+  {
+    "w": "GLACIER",
+    "p": "NOUN",
+    "m": "A mass of ice that moves slowly down a valley"
+  },
+  {
+    "w": "ESTUARY",
+    "p": "NOUN",
+    "m": "The wide part of a river where it joins the sea"
+  },
+  {
+    "w": "CANYON",
+    "p": "NOUN",
+    "m": "A deep valley with very steep sides"
+  },
+  {
+    "w": "PENINSULA",
+    "p": "NOUN",
+    "m": "A piece of land surrounded by water on three sides"
+  },
+  {
+    "w": "CONTINENT",
+    "p": "NOUN",
+    "m": "One of the seven large land masses on the earth's surface"
+  },
+  {
+    "w": "STRAIT",
+    "p": "NOUN",
+    "m": "A narrow piece of sea that joins two larger seas"
+  },
+  {
+    "w": "TRIBUTARY",
+    "p": "NOUN",
+    "m": "A small river that flows into a larger river"
+  },
+  {
+    "w": "BAY",
+    "p": "NOUN",
+    "m": "A part of the coast where the land curves in so that the sea is surrounded by land on three sides"
+  },
+  {
+    "w": "ARCHIPELAGO",
+    "p": "NOUN",
+    "m": "A group of islands"
+  },
+  {
+    "w": "CARTOGRAPHY",
+    "p": "NOUN",
+    "m": "The art of making maps"
+  },
+  {
+    "w": "ADRET",
+    "p": "NOUN",
+    "m": "A mountain slope which faces the sun"
+  },
+  {
+    "w": "UBAC",
+    "p": "NOUN",
+    "m": "A mountain slope which receives little sunlight"
+  },
+  {
+    "w": "ALTITUDE",
+    "p": "NOUN",
+    "m": "The distance above sea level"
+  },
+  {
+    "w": "ATLAS",
+    "p": "NOUN",
+    "m": "A book of maps"
+  },
+  {
+    "w": "AXIS",
+    "p": "NOUN",
+    "m": "An imaginary line through the middle of the earth or any object"
+  },
+  {
+    "w": "BARRAGE",
+    "p": "NOUN",
+    "m": "A structure built across a river to increase its depth or divert its flow / A continuous attack with a large number of guns"
+  },
+  {
+    "w": "BEACH",
+    "p": "NOUN",
+    "m": "An area of sand beside the sea"
+  },
+  {
+    "w": "CLIFF",
+    "p": "NOUN",
+    "m": "A high very steep area of rock"
+  },
+  {
+    "w": "CANAL",
+    "p": "NOUN",
+    "m": "An artificial waterway for navigation or irrigation"
+  },
+  {
+    "w": "CAPE",
+    "p": "NOUN",
+    "m": "A piece of high land that sticks out into the sea / A piece of clothing with no sleeves that hangs from your shoulders"
+  },
+  {
+    "w": "RAPIDS",
+    "p": "NOUN",
+    "m": "A part of a river where the water flows very fast over rocks"
+  },
+  {
+    "w": "CELESTIAL",
+    "p": "ADJ",
+    "m": "Of the sky"
+  },
+  {
+    "w": "COMPASS",
+    "p": "NOUN",
+    "m": "An instrument for finding direction / A V-shape instrument for drawing a circle"
+  },
+  {
+    "w": "CREEK",
+    "p": "NOUN",
+    "m": "A narrow piece of water where the sea flows into the land"
+  },
+  {
+    "w": "CREVASSE",
+    "p": "NOUN",
+    "m": "A deep crack in a very thick layer of ice"
+  },
+  {
+    "w": "CRUST",
+    "p": "NOUN",
+    "m": "The hard layer on the outside of the earth / bread or something"
+  },
+  {
+    "w": "MANTLE",
+    "p": "NOUN",
+    "m": "The part of the earth between the core and the crust"
+  },
+  {
+    "w": "DIASPORA",
+    "p": "NOUN",
+    "m": "The movement of people away from their own country"
+  },
+  {
+    "w": "DIKE",
+    "p": "NOUN",
+    "m": "A long thick wall that is used to prevent the sea or a river from flooding low land / A narrow space dug in the ground to take away water from the land"
+  },
+  {
+    "w": "DUNE",
+    "p": "NOUN",
+    "m": "A low hill of sand by the sea or in the desert"
+  },
+  {
+    "w": "DROUGHT",
+    "p": "NOUN",
+    "m": "A prolonged period without rain"
+  },
+  {
+    "w": "FLOOD",
+    "p": "NOUN",
+    "m": "A large quantity of water from a river or sea / to fill a place with water or something in a large quantity or number"
+  }
+]

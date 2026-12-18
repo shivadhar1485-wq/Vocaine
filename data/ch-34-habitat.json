@@ -1,0 +1,67 @@
+[
+  {
+    "w": "OVIPAROUS",
+    "p": "ADJ",
+    "m": "That lays eggs"
+  },
+  {
+    "w": "VIVIPAROUS",
+    "p": "ADJ",
+    "m": "That gives birth to young ones"
+  },
+  {
+    "w": "MARSUPIAL",
+    "p": "NOUN",
+    "m": "That gives birth to premature young ones and then keeps them in an external pouch"
+  },
+  {
+    "w": "MONOTREME",
+    "p": "NOUN",
+    "m": "That lays eggs but suckle (feed their milk) the young ones"
+  },
+  {
+    "w": "FAUNA",
+    "p": "NOUN",
+    "m": "Animals of a region"
+  },
+  {
+    "w": "FLORA",
+    "p": "NOUN",
+    "m": "Vegetation of a place"
+  },
+  {
+    "w": "TERRESTRIAL",
+    "p": "ADJ",
+    "m": "That can live on land only"
+  },
+  {
+    "w": "AQUATIC",
+    "p": "ADJ",
+    "m": "That can live in fresh water only"
+  },
+  {
+    "w": "MARINE",
+    "p": "ADJ",
+    "m": "That can live in sea water only"
+  },
+  {
+    "w": "AMPHIBIAN",
+    "p": "NOUN",
+    "m": "That can live on land as well as in water"
+  },
+  {
+    "w": "ARBOREAL",
+    "p": "ADJ",
+    "m": "That can live on trees"
+  },
+  {
+    "w": "DUCK-BILLED PLATYPUS",
+    "p": "NOUN",
+    "m": "The only egg-laying mammal"
+  },
+  {
+    "w": "MAMMAL",
+    "p": "NOUN",
+    "m": "That suckle their young ones"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "w": "CORPSE",
+    "p": "NOUN",
+    "m": "Dead body of a human being"
+  },
+  {
+    "w": "CARCASS",
+    "p": "NOUN",
+    "m": "Dead body of an animal"
+  },
+  {
+    "w": "CEMETERY / GRAVEYARD",
+    "p": "NOUN",
+    "m": "Where dead bodies are buried"
+  },
+  {
+    "w": "CREMATORIUM",
+    "p": "NOUN",
+    "m": "Where dead bodies are burnt"
+  },
+  {
+    "w": "EPITAPH",
+    "p": "NOUN",
+    "m": "Inscriptions on a tomb"
+  },
+  {
+    "w": "EUTHANASIA",
+    "p": "NOUN",
+    "m": "Mercy killing"
+  },
+  {
+    "w": "OBITUARY",
+    "p": "NOUN",
+    "m": "A message in memory of the dead"
+  },
+  {
+    "w": "PYRE",
+    "p": "NOUN",
+    "m": "Burning wood (on which a dead body is burnt)"
+  },
+  {
+    "w": "POSTHUMOUS",
+    "p": "ADJ",
+    "m": "After death"
+  },
+  {
+    "w": "EX-GRATIA",
+    "p": "NOUN",
+    "m": "Compensation after death"
+  },
+  {
+    "w": "RESURRECT",
+    "p": "VERB",
+    "m": "Revive / resuscitate"
+  },
+  {
+    "w": "DEMISE",
+    "p": "NOUN",
+    "m": "Death"
+  },
+  {
+    "w": "WAIF",
+    "p": "NOUN",
+    "m": "Homeless child"
+  },
+  {
+    "w": "FUNERAL-CORTEGE",
+    "p": "NOUN",
+    "m": "Procession taking dead body for the last rite"
+  },
+  {
+    "w": "TO BITE THE BIG ONE / ON THE OTHER SIDE OF THE WORLD / KICK THE BUCKET / GIVE UP THE GHOST",
+    "p": "IDIOM",
+    "m": "To die"
+  },
+  {
+    "w": "SIX FEET UNDER",
+    "p": "IDIOM",
+    "m": "Dead and buried"
+  },
+  {
+    "w": "MORBID",
+    "p": "ADJ",
+    "m": "Unhealthy"
+  },
+  {
+    "w": "MORTAL",
+    "p": "ADJ",
+    "m": "That will die one day"
+  },
+  {
+    "w": "MORTALITY",
+    "p": "NOUN",
+    "m": "Related to death, death rate"
+  },
+  {
+    "w": "BEREAVE",
+    "p": "VERB",
+    "m": "To mourn"
+  },
+  {
+    "w": "FATAL",
+    "p": "ADJ",
+    "m": "Deadly"
+  },
+  {
+    "w": "ANNIHILATION",
+    "p": "NOUN",
+    "m": "Destruction, devastation"
+  },
+  {
+    "w": "CATASTROPHE",
+    "p": "NOUN",
+    "m": "Disaster, holocaust, cataclysm"
+  },
+  {
+    "w": "DEATH KNELL",
+    "p": "NOUN",
+    "m": "The ringing of the bell in the church symbolising death of someone"
+  },
+  {
+    "w": "SWAN SONG",
+    "p": "NOUN",
+    "m": "A person's last piece of work"
+  },
+  {
+    "w": "NIHILIST",
+    "p": "NOUN",
+    "m": "One who destructs"
+  },
+  {
+    "w": "ETERNAL",
+    "p": "ADJ",
+    "m": "Forever, everlasting"
+  },
+  {
+    "w": "LIFE-OR-DEATH",
+    "p": "ADJ",
+    "m": "Crucial, urgent"
+  }
+]

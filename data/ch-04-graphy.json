@@ -1,0 +1,147 @@
+[
+  {
+    "w": "AUTOBIOGRAPHY",
+    "p": "NOUN",
+    "m": "Biography of a person written by oneself"
+  },
+  {
+    "w": "BIBLIOGRAPHY",
+    "p": "NOUN",
+    "m": "A list of books and articles that a writer uses when he writes a particular book or article"
+  },
+  {
+    "w": "BIOGEOGRAPHY",
+    "p": "NOUN",
+    "m": "The branch of biology that deals with the geographical distribution of plants and animals"
+  },
+  {
+    "w": "BIOGRAPHY",
+    "p": "NOUN",
+    "m": "An account of a person's life"
+  },
+  {
+    "w": "CACOGRAPHY",
+    "p": "NOUN",
+    "m": "Bad handwriting or spelling"
+  },
+  {
+    "w": "CALLIGRAPHY / CHIROGRAPHY",
+    "p": "NOUN",
+    "m": "Beautiful handwriting"
+  },
+  {
+    "w": "CARTOGRAPHY",
+    "p": "NOUN",
+    "m": "Art of making maps"
+  },
+  {
+    "w": "CHOREOGRAPHY",
+    "p": "NOUN",
+    "m": "Art of making dances"
+  },
+  {
+    "w": "CHOROGRAPHY",
+    "p": "NOUN",
+    "m": "The systematic description and mapping of particular regions"
+  },
+  {
+    "w": "CHROMATOGRAPHY",
+    "p": "NOUN",
+    "m": "A technique for the separation of a mixture into its components"
+  },
+  {
+    "w": "CINEMATOGRAPHY",
+    "p": "NOUN",
+    "m": "Art of motion pictures"
+  },
+  {
+    "w": "COSMOGRAPHY",
+    "p": "NOUN",
+    "m": "Branch of science that deals with the general features of the universe including the earth"
+  },
+  {
+    "w": "CRYPTOGRAPHY / STEGANOGRAPHY",
+    "p": "NOUN",
+    "m": "Art of writing hidden messages"
+  },
+  {
+    "w": "DEMOGRAPHY",
+    "p": "NOUN",
+    "m": "Statistical study of human population"
+  },
+  {
+    "w": "EPIGRAPHY",
+    "p": "NOUN",
+    "m": "The study of inscriptions"
+  },
+  {
+    "w": "ETHNOGRAPHY",
+    "p": "NOUN",
+    "m": "Study of different races and their culture"
+  },
+  {
+    "w": "HAGIOGRAPHY",
+    "p": "NOUN",
+    "m": "The writing of the lives of saints or a biography that treats its subject with undue reverence"
+  },
+  {
+    "w": "HYDROGRAPHY",
+    "p": "NOUN",
+    "m": "Branch of science that deals with physical features of oceans, seas, lakes and rivers"
+  },
+  {
+    "w": "ICONOGRAPHY",
+    "p": "NOUN",
+    "m": "The use of images and symbols to represent ideas"
+  },
+  {
+    "w": "LEXICOGRAPHY",
+    "p": "NOUN",
+    "m": "The making of a dictionary"
+  },
+  {
+    "w": "ORTHOGRAPHY",
+    "p": "NOUN",
+    "m": "Correct spellings"
+  },
+  {
+    "w": "PALEOGRAPHY",
+    "p": "NOUN",
+    "m": "The study of ancient writing systems and the deciphering and dating of historical manuscripts"
+  },
+  {
+    "w": "PHYSIOGRAPHY",
+    "p": "NOUN",
+    "m": "The study of physical features of the earth's surface"
+  },
+  {
+    "w": "SEISMOGRAPHY",
+    "p": "NOUN",
+    "m": "The scientific measuring and recording of earthquakes"
+  },
+  {
+    "w": "SONOGRAPHY",
+    "p": "NOUN",
+    "m": "The medical diagnostic imaging technique used to see internal organs"
+  },
+  {
+    "w": "TOPOGRAPHY",
+    "p": "NOUN",
+    "m": "The physical characteristics of an area of land especially the positions of its rivers, mountains etc."
+  },
+  {
+    "w": "PYROGRAPHY",
+    "p": "NOUN",
+    "m": "The art of decorating wood or leather by burning a design on the surface with a heated metal"
+  },
+  {
+    "w": "OROGRAPHY",
+    "p": "NOUN",
+    "m": "The branch dealing with formation and features of mountains"
+  },
+  {
+    "w": "PICTOGRAPHY",
+    "p": "NOUN",
+    "m": "Expressions and communication by means of pictures and drawings"
+  }
+]

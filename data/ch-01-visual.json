@@ -2,32 +2,14 @@
   {
     "w": "FLAMBOYANT",
     "p": "ADJ",
-    "m": "Showy, noticeable in such a way that attracts a lot of attention"
-  },
-  {
-    "w": "OSTENTATIOUS",
-    "p": "ADJ",
-    "m": "Showy, noticeable in such a way that attracts a lot of attention"
-  },
-  {
-    "w": "POMPOUS",
-    "p": "ADJ",
-    "m": "Showy, noticeable in such a way that attracts a lot of attention"
-  },
-  {
-    "w": "PRETENTIOUS",
-    "p": "ADJ",
-    "m": "Showy, noticeable in such a way that attracts a lot of attention"
+    "m": "Showy, noticeable in such a way that attracts a lot of attention",
+    "s": ["OSTENTATIOUS", "POMPOUS", "PRETENTIOUS"]
   },
   {
     "w": "OBLIGED",
     "p": "ADJ",
-    "m": "Thankful"
-  },
-  {
-    "w": "GRATEFUL",
-    "p": "ADJ",
-    "m": "Thankful"
+    "m": "Thankful",
+    "s": ["GRATEFUL"]
   },
   {
     "w": "BOOZE",
@@ -52,12 +34,8 @@
   {
     "w": "MOROSE",
     "p": "ADJ",
-    "m": "Sad, dejected, glum (similar idioms: in the doldrums, in the blues, to pull a long face)"
-  },
-  {
-    "w": "GLOOMY",
-    "p": "ADJ",
-    "m": "Sad, dejected, glum"
+    "m": "Sad, dejected, glum (similar idioms: in the doldrums, in the blues, to pull a long face)",
+    "s": ["GLOOMY"]
   },
   {
     "w": "GLOOM",
@@ -67,22 +45,8 @@
   {
     "w": "ECSTATIC",
     "p": "ADJ",
-    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
-  },
-  {
-    "w": "EUPHORIC",
-    "p": "ADJ",
-    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
-  },
-  {
-    "w": "GLEEFUL",
-    "p": "ADJ",
-    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
-  },
-  {
-    "w": "BLISSFUL",
-    "p": "ADJ",
-    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful"
+    "m": "Extremely happy, joyous, glad, joyful, exuberant, jubilant, cheerful",
+    "s": ["EUPHORIC", "GLEEFUL", "BLISSFUL", "EXULTANT"]
   },
   {
     "w": "IDIOSYNCRASY",
@@ -92,17 +56,14 @@
   {
     "w": "AT HOME",
     "p": "PHRASE",
-    "m": "Comfortable, at ease"
-  },
-  {
-    "w": "TO LET ONE'S HAIR DOWN",
-    "p": "PHRASE",
-    "m": "Comfortable, at ease; to relax"
+    "m": "Comfortable, at ease",
+    "s": ["TO LET ONE'S HAIR DOWN"]
   },
   {
     "w": "SLOTHFUL",
     "p": "ADJ",
-    "m": "Lazy, indolent, idle, lethargic, sluggish, languid, dormant, inactive (similar idioms: to let the grass grow under one's feet, kick one's heels)"
+    "m": "Lazy, indolent, idle, lethargic, sluggish, languid, dormant, inactive (similar idioms: to let the grass grow under one's feet, kick one's heels)",
+    "s": ["LANGUID"]
   },
   {
     "w": "ENERVATED",
@@ -112,12 +73,8 @@
   {
     "w": "AMIABLE",
     "p": "ADJ",
-    "m": "Friendly, amicable, cordial, genial"
-  },
-  {
-    "w": "AFFABLE",
-    "p": "ADJ",
-    "m": "Friendly, amicable, cordial, genial"
+    "m": "Friendly, amicable, cordial, genial",
+    "s": ["AFFABLE"]
   },
   {
     "w": "AMITY",
@@ -137,27 +94,8 @@
   {
     "w": "FURIOUS",
     "p": "ADJ",
-    "m": "Very angry"
-  },
-  {
-    "w": "WRATHFUL",
-    "p": "ADJ",
-    "m": "Very angry"
-  },
-  {
-    "w": "IRATE",
-    "p": "ADJ",
-    "m": "Very angry"
-  },
-  {
-    "w": "OUTRAGED",
-    "p": "ADJ",
-    "m": "Very angry"
-  },
-  {
-    "w": "INDIGNANT",
-    "p": "ADJ",
-    "m": "Very angry"
+    "m": "Very angry",
+    "s": ["WRATHFUL", "IRATE", "OUTRAGED", "INDIGNANT"]
   },
   {
     "w": "BASK",
@@ -167,12 +105,8 @@
   {
     "w": "DROWSY",
     "p": "ADJ",
-    "m": "Sleepy"
-  },
-  {
-    "w": "SOMNOLENT",
-    "p": "ADJ",
-    "m": "Sleepy (similar: forty winks, cat nap, nap, siesta)"
+    "m": "Sleepy",
+    "s": ["SOMNOLENT"]
   },
   {
     "w": "DOZE OFF",
@@ -182,47 +116,20 @@
   {
     "w": "APPLAUD",
     "p": "VERB",
-    "m": "To praise, exalt, acclaim, appreciate"
-  },
-  {
-    "w": "EXTOL",
-    "p": "VERB",
-    "m": "To praise, exalt, acclaim, appreciate"
-  },
-  {
-    "w": "LAUD",
-    "p": "VERB/NOUN",
-    "m": "To praise, exalt, acclaim, appreciate"
+    "m": "To praise, exalt, acclaim, appreciate",
+    "s": ["EXTOL", "LAUD", "HATS OFF"]
   },
   {
     "w": "ADULATION",
     "p": "NOUN",
-    "m": "Praise, exaltation, acclaim, appreciation"
-  },
-  {
-    "w": "APPROBATION",
-    "p": "NOUN",
-    "m": "Praise, approval, appreciation"
-  },
-  {
-    "w": "OVATION",
-    "p": "NOUN",
-    "m": "Praise, acclaim, appreciation"
-  },
-  {
-    "w": "HATS OFF",
-    "p": "PHRASE",
-    "m": "To praise, appreciate"
+    "m": "Praise, exaltation, acclaim, appreciation",
+    "s": ["APPROBATION", "OVATION"]
   },
   {
     "w": "CHILDISH",
     "p": "ADJ",
-    "m": "Foolish, immature, puerile, nitwit, asinine, silly, nincompoop"
-  },
-  {
-    "w": "LUDICROUS",
-    "p": "ADJ",
-    "m": "Foolish, immature, puerile, nitwit, asinine, silly, nincompoop"
+    "m": "Foolish, immature, puerile, nitwit, asinine, silly, nincompoop",
+    "s": ["LUDICROUS"]
   },
   {
     "w": "FASTIDIOUS",
@@ -232,27 +139,14 @@
   {
     "w": "GLUTTON",
     "p": "NOUN",
-    "m": "One who eats too much, voracious eater"
-  },
-  {
-    "w": "GOURMAND",
-    "p": "NOUN",
-    "m": "One who eats too much, voracious eater"
+    "m": "One who eats too much, voracious eater",
+    "s": ["GOURMAND"]
   },
   {
     "w": "THRILLED",
     "p": "ADJ",
-    "m": "Excited and happy, enthusiastic"
-  },
-  {
-    "w": "EXHILARATED",
-    "p": "ADJ",
-    "m": "Excited and happy, enthusiastic"
-  },
-  {
-    "w": "ELATED",
-    "p": "ADJ",
-    "m": "Excited and happy, enthusiastic"
+    "m": "Excited and happy, enthusiastic",
+    "s": ["EXHILARATED", "ELATED"]
   },
   {
     "w": "WINK",
@@ -262,32 +156,14 @@
   {
     "w": "IRKED",
     "p": "ADJ",
-    "m": "A little angry or upset, piqued"
-  },
-  {
-    "w": "MIFFED",
-    "p": "ADJ",
-    "m": "A little angry or upset, piqued"
-  },
-  {
-    "w": "ANNOYED",
-    "p": "ADJ",
-    "m": "A little angry or upset, piqued"
+    "m": "A little angry or upset, piqued",
+    "s": ["MIFFED", "ANNOYED"]
   },
   {
     "w": "AGHAST",
     "p": "ADJ",
-    "m": "Filled with extreme surprise"
-  },
-  {
-    "w": "FLABBERGAST",
-    "p": "ADJ",
-    "m": "Filled with extreme surprise"
-  },
-  {
-    "w": "DUMBFOUNDED",
-    "p": "ADJ",
-    "m": "Filled with extreme surprise"
+    "m": "Filled with extreme surprise",
+    "s": ["FLABBERGASTED", "DUMBFOUNDED", "ASTONISHED", "STARTLED", "STUNNED", "ASTOUNDED"]
   },
   {
     "w": "HILARIOUS",
@@ -297,32 +173,8 @@
   {
     "w": "SUPERB",
     "p": "ADJ",
-    "m": "Very impressive and attractive"
-  },
-  {
-    "w": "OUTSTANDING",
-    "p": "ADJ",
-    "m": "Very impressive and attractive"
-  },
-  {
-    "w": "MAGNIFICENT",
-    "p": "ADJ",
-    "m": "Very impressive and attractive"
-  },
-  {
-    "w": "STUPENDOUS",
-    "p": "ADJ",
-    "m": "Very impressive and attractive"
-  },
-  {
-    "w": "SPLENDID",
-    "p": "ADJ",
-    "m": "Very impressive and attractive"
-  },
-  {
-    "w": "SPECTACULAR",
-    "p": "ADJ",
-    "m": "Very impressive and attractive"
+    "m": "Very impressive and attractive",
+    "s": ["OUTSTANDING", "MAGNIFICENT", "STUPENDOUS", "SPLENDID", "SPECTACULAR"]
   },
   {
     "w": "BID ADIEU",
@@ -335,31 +187,6 @@
     "m": "To laugh loudly"
   },
   {
-    "w": "LANGUID",
-    "p": "ADJ",
-    "m": "Slow, lazy, indolent"
-  },
-  {
-    "w": "ASTONISHED",
-    "p": "ADJ",
-    "m": "Extremely surprised"
-  },
-  {
-    "w": "STARTLED",
-    "p": "ADJ",
-    "m": "Extremely surprised"
-  },
-  {
-    "w": "STUNNED",
-    "p": "ADJ",
-    "m": "Extremely surprised"
-  },
-  {
-    "w": "ASTOUNDED",
-    "p": "ADJ",
-    "m": "Extremely surprised"
-  },
-  {
     "w": "YEARN",
     "p": "VERB",
     "m": "To desire eagerly along with restless or painful feeling, long for, crave, desire"
@@ -367,22 +194,14 @@
   {
     "w": "REBUT",
     "p": "VERB",
-    "m": "To state that something is not true, deny, repudiate"
-  },
-  {
-    "w": "REFUTE",
-    "p": "VERB",
-    "m": "To state that something is not true, deny, repudiate"
+    "m": "To state that something is not true, deny, repudiate",
+    "s": ["REFUTE"]
   },
   {
     "w": "APOLOGETIC",
     "p": "ADJ",
-    "m": "Feeling or showing that you are sorry, contrite, remorseful, repentant, rueful"
-  },
-  {
-    "w": "REGRETFUL",
-    "p": "ADJ",
-    "m": "Feeling or showing that you are sorry, contrite, remorseful, repentant, rueful"
+    "m": "Feeling or showing that you are sorry, contrite, remorseful, repentant, rueful",
+    "s": ["REGRETFUL"]
   },
   {
     "w": "TRYST",
@@ -397,27 +216,8 @@
   {
     "w": "PERPLEXED",
     "p": "ADJ",
-    "m": "Confused, bewildered"
-  },
-  {
-    "w": "ADDLED",
-    "p": "ADJ",
-    "m": "Confused, bewildered"
-  },
-  {
-    "w": "MUDDLED",
-    "p": "ADJ",
-    "m": "Confused, bewildered"
-  },
-  {
-    "w": "BEFUDDLED",
-    "p": "ADJ",
-    "m": "Confused, bewildered"
-  },
-  {
-    "w": "PUZZLED",
-    "p": "ADJ",
-    "m": "Confused, bewildered"
+    "m": "Confused, bewildered",
+    "s": ["ADDLED", "MUDDLED", "BEFUDDLED", "PUZZLED", "BAFFLED"]
   },
   {
     "w": "YAWN",
@@ -427,12 +227,8 @@
   {
     "w": "GIDDY",
     "p": "ADJ",
-    "m": "Having the feeling that everything is going round and that you are going to fall"
-  },
-  {
-    "w": "DIZZY",
-    "p": "ADJ",
-    "m": "Having the feeling that everything is going round and that you are going to fall"
+    "m": "Having the feeling that everything is going round and that you are going to fall",
+    "s": ["DIZZY"]
   },
   {
     "w": "NOD",
@@ -442,12 +238,8 @@
   {
     "w": "PHILANDERER",
     "p": "NOUN",
-    "m": "A man who is involved in casual love affairs"
-  },
-  {
-    "w": "CASANOVA",
-    "p": "NOUN",
-    "m": "A man who is involved in casual love affairs"
+    "m": "A man who is involved in casual love affairs",
+    "s": ["CASANOVA"]
   },
   {
     "w": "COQUETTE",
@@ -457,42 +249,14 @@
   {
     "w": "WITCHCRAFT",
     "p": "NOUN",
-    "m": "The use of magic"
-  },
-  {
-    "w": "SORCERY",
-    "p": "VERB",
-    "m": "The use of magic"
-  },
-  {
-    "w": "NECROMANCY",
-    "p": "NOUN",
-    "m": "The use of magic"
-  },
-  {
-    "w": "SORTILEGE",
-    "p": "NOUN",
-    "m": "The use of magic"
+    "m": "The use of magic",
+    "s": ["SORCERY", "NECROMANCY", "SORTILEGE"]
   },
   {
     "w": "BACCHANAL",
     "p": "NOUN",
-    "m": "A wild and drunken celebration"
-  },
-  {
-    "w": "SATURNALIA",
-    "p": "NOUN",
-    "m": "A wild and drunken celebration"
-  },
-  {
-    "w": "DEBAUCH",
-    "p": "NOUN",
-    "m": "A wild and drunken celebration"
-  },
-  {
-    "w": "SPREE",
-    "p": "NOUN",
-    "m": "A wild and drunken celebration"
+    "m": "A wild and drunken celebration",
+    "s": ["SATURNALIA", "DEBAUCH", "SPREE"]
   },
   {
     "w": "RUN OVER",
@@ -507,32 +271,13 @@
   {
     "w": "DEJECT",
     "p": "VERB",
-    "m": "To hate or dislike"
+    "m": "To make sad, dispirited, or depressed"
   },
   {
     "w": "DESPISE",
     "p": "VERB",
-    "m": "To hate or dislike"
-  },
-  {
-    "w": "LOATHE",
-    "p": "VERB",
-    "m": "To hate or dislike"
-  },
-  {
-    "w": "ABOMINATE",
-    "p": "VERB",
-    "m": "To hate or dislike"
-  },
-  {
-    "w": "DETEST",
-    "p": "VERB",
-    "m": "To hate or dislike"
-  },
-  {
-    "w": "ABHOR",
-    "p": "VERB",
-    "m": "To hate or dislike"
+    "m": "To hate or dislike",
+    "s": ["LOATHE", "ABOMINATE", "DETEST", "ABHOR"]
   },
   {
     "w": "JITTERY",
@@ -582,17 +327,8 @@
   {
     "w": "PETRIFIED",
     "p": "ADJ",
-    "m": "Very afraid or frightened"
-  },
-  {
-    "w": "TERRIFIED",
-    "p": "ADJ",
-    "m": "Very afraid or frightened"
-  },
-  {
-    "w": "BAFFLED",
-    "p": "ADJ",
-    "m": "Extremely confused or puzzled"
+    "m": "Very afraid or frightened",
+    "s": ["TERRIFIED"]
   },
   {
     "w": "BRAWNY",
@@ -602,12 +338,8 @@
   {
     "w": "BARBARIC",
     "p": "ADJ",
-    "m": "Very cruel"
-  },
-  {
-    "w": "SAVAGE",
-    "p": "ADJ",
-    "m": "Very cruel"
+    "m": "Very cruel",
+    "s": ["SAVAGE"]
   },
   {
     "w": "ROTUND",
@@ -647,27 +379,14 @@
   {
     "w": "EMBELLISH",
     "p": "VERB",
-    "m": "To make (something) more appealing or attractive, to decorate"
-  },
-  {
-    "w": "ADORN",
-    "p": "VERB",
-    "m": "To make (something) more appealing or attractive, to decorate"
+    "m": "To make (something) more appealing or attractive, to decorate",
+    "s": ["ADORN"]
   },
   {
     "w": "REPROBATE",
     "p": "NOUN/ADJ",
-    "m": "A person who behaves in a morally wrong way"
-  },
-  {
-    "w": "LIBERTINE",
-    "p": "NOUN",
-    "m": "A person who behaves in a morally wrong way"
-  },
-  {
-    "w": "LOTHARIO",
-    "p": "NOUN",
-    "m": "A person who behaves in a morally wrong way"
+    "m": "A person who behaves in a morally wrong way",
+    "s": ["LIBERTINE", "LOTHARIO"]
   },
   {
     "w": "NIGHTMARE",
@@ -687,22 +406,14 @@
   {
     "w": "HEARTLESS",
     "p": "ADJ",
-    "m": "Lacking feeling, cruel"
-  },
-  {
-    "w": "UNSYMPATHETIC",
-    "p": "ADJ",
-    "m": "Lacking feeling, cruel"
+    "m": "Lacking feeling, cruel",
+    "s": ["UNSYMPATHETIC"]
   },
   {
     "w": "JESTER",
     "p": "NOUN",
-    "m": "A man who amuses people by acting silly and telling jokes"
-  },
-  {
-    "w": "JOKESTER",
-    "p": "NOUN",
-    "m": "A man who amuses people by acting silly and telling jokes"
+    "m": "A man who amuses people by acting silly and telling jokes",
+    "s": ["JOKESTER"]
   },
   {
     "w": "MAMMOTH",
@@ -712,12 +423,8 @@
   {
     "w": "PIQUANT",
     "p": "ADJ",
-    "m": "Having a pleasant and spicy taste"
-  },
-  {
-    "w": "PALATABLE",
-    "p": "ADJ",
-    "m": "Having a pleasant and spicy taste"
+    "m": "Having a pleasant and spicy taste",
+    "s": ["PALATABLE"]
   },
   {
     "w": "STANDING OVATION",
@@ -727,12 +434,8 @@
   {
     "w": "CAPSIZE",
     "p": "VERB",
-    "m": "To turn over upside down"
-  },
-  {
-    "w": "TURN TURTLE",
-    "p": "VERB",
-    "m": "To turn over upside down"
+    "m": "To turn over upside down",
+    "s": ["TURN TURTLE"]
   },
   {
     "w": "TAXIDERMY",
@@ -752,17 +455,8 @@
   {
     "w": "BLISS",
     "p": "NOUN",
-    "m": "A feeling of great happiness and excitement"
-  },
-  {
-    "w": "ECSTASY",
-    "p": "NOUN",
-    "m": "A feeling of great happiness and excitement"
-  },
-  {
-    "w": "EUPHORIA",
-    "p": "NOUN",
-    "m": "A feeling of great happiness and excitement"
+    "m": "A feeling of great happiness and excitement",
+    "s": ["ECSTASY", "EUPHORIA"]
   },
   {
     "w": "SUMPTUOUS",
@@ -772,42 +466,19 @@
   {
     "w": "BELLIGERENT",
     "p": "ADJ",
-    "m": "Engaged in a war or fight"
-  },
-  {
-    "w": "BELLICOSE",
-    "p": "ADJ",
-    "m": "Engaged in a war or fight"
-  },
-  {
-    "w": "QUARRELSOME",
-    "p": "ADJ",
-    "m": "Engaged in a war or fight"
+    "m": "Engaged in a war or fight",
+    "s": ["BELLICOSE", "QUARRELSOME"]
   },
   {
     "w": "SLITHER",
     "p": "VERB",
-    "m": "To move by sliding your entire body"
-  },
-  {
-    "w": "SKID",
-    "p": "VERB",
-    "m": "To move by sliding your entire body"
-  },
-  {
-    "w": "SLIDE",
-    "p": "VERB",
-    "m": "To move by sliding your entire body"
+    "m": "To move by sliding your entire body",
+    "s": ["SKID", "SLIDE"]
   },
   {
     "w": "CALLIGRAPHY",
     "p": "NOUN",
     "m": "The art of making beautiful handwriting"
-  },
-  {
-    "w": "EXULTANT",
-    "p": "ADJ",
-    "m": "Very happy or excited, feeling or showing ecstasy"
   },
   {
     "w": "NASTY",
@@ -817,12 +488,8 @@
   {
     "w": "ABUSIVE",
     "p": "ADJ",
-    "m": "Characterized by wrong or improper use or action"
-  },
-  {
-    "w": "VITRIOLIC",
-    "p": "ADJ",
-    "m": "Characterized by wrong or improper use or action"
+    "m": "Characterized by wrong or improper use or action",
+    "s": ["VITRIOLIC"]
   },
   {
     "w": "OBSTINATE",
@@ -830,238 +497,63 @@
     "m": "Refusing to change your behaviour or ideas; stubborn, adamant, headstrong, obdurate"
   },
   {
-    "w": "TURN A BLIND EYE",
-    "p": "VERB",
-    "m": "To refuse to show that you hear or see something or someone"
-  },
-  {
     "w": "IGNORE",
     "p": "VERB",
-    "m": "To refuse to show that you hear or see something or someone"
+    "m": "To refuse to show that you hear or see something or someone",
+    "s": ["TURN A BLIND EYE"]
   },
   {
     "w": "ANXIOUS",
     "p": "ADJ",
-    "m": "Afraid or nervous especially about what may happen"
-  },
-  {
-    "w": "STRESSED",
-    "p": "ADJ",
-    "m": "Afraid or nervous especially about what may happen"
+    "m": "Afraid or nervous especially about what may happen",
+    "s": ["STRESSED"]
   },
   {
     "w": "JEALOUS",
     "p": "ADJ",
-    "m": "Feeling or showing envy"
-  },
-  {
-    "w": "ENVIOUS",
-    "p": "ADJ",
-    "m": "Feeling or showing envy"
-  },
-  {
-    "w": "GREEN-EYED MONSTER",
-    "p": "NOUN",
-    "m": "Feeling or showing envy"
-  },
-  {
-    "w": "GREEN WITH ENVY",
-    "p": "IDIOM",
-    "m": "Feeling or showing envy"
-  },
-  {
-    "w": "GREEN EYED",
-    "p": "ADJ",
-    "m": "Feeling or showing envy"
-  },
-  {
-    "w": "ALL EARS",
-    "p": "IDIOM",
-    "m": "Alert, vigilant"
+    "m": "Feeling or showing envy",
+    "s": ["ENVIOUS", "GREEN-EYED MONSTER", "GREEN WITH ENVY", "GREEN EYED"]
   },
   {
     "w": "ATTENTIVE",
     "p": "ADJ",
-    "m": "Alert, vigilant"
-  },
-  {
-    "w": "CAUTIOUS",
-    "p": "ADJ",
-    "m": "Alert, vigilant"
-  },
-  {
-    "w": "CAREFUL",
-    "p": "ADJ",
-    "m": "Alert, vigilant"
-  },
-  {
-    "w": "GINGERLY",
-    "p": "ADJ",
-    "m": "Alert, vigilant"
-  },
-  {
-    "w": "VIGILANT",
-    "p": "ADJ",
-    "m": "Alert, vigilant"
+    "m": "Alert, vigilant",
+    "s": ["ALL EARS", "CAUTIOUS", "CAREFUL", "GINGERLY", "VIGILANT"]
   },
   {
     "w": "PACIFY",
     "p": "VERB",
-    "m": "To make (someone) less angry"
-  },
-  {
-    "w": "MOLLIFY",
-    "p": "VERB",
-    "m": "To make (someone) less angry"
-  },
-  {
-    "w": "ASSUAGE",
-    "p": "VERB",
-    "m": "To make (someone) less angry"
-  },
-  {
-    "w": "ALLEVIATE",
-    "p": "VERB",
-    "m": "To make (someone) less angry"
-  },
-  {
-    "w": "CALM DOWN",
-    "p": "PHRASAL VERB",
-    "m": "To make (someone) less angry"
-  },
-  {
-    "w": "VANISH INTO THIN AIR",
-    "p": "IDIOM",
-    "m": "To stop being visible, not lasting long"
+    "m": "To make (someone) less angry",
+    "s": ["MOLLIFY", "ASSUAGE", "ALLEVIATE", "CALM DOWN"]
   },
   {
     "w": "VANISH",
     "p": "VERB",
-    "m": "To stop being visible, not lasting long"
-  },
-  {
-    "w": "DISAPPEAR",
-    "p": "VERB",
-    "m": "To stop being visible, not lasting long"
-  },
-  {
-    "w": "EPHEMERAL",
-    "p": "ADJ",
-    "m": "To stop being visible, not lasting long"
-  },
-  {
-    "w": "EVANESCENT",
-    "p": "ADJ",
-    "m": "To stop being visible, not lasting long"
-  },
-  {
-    "w": "TRANSIENT",
-    "p": "ADJ",
-    "m": "To stop being visible, not lasting long"
+    "m": "To stop being visible, not lasting long",
+    "s": ["VANISH INTO THIN AIR", "DISAPPEAR", "EPHEMERAL", "EVANESCENT", "TRANSIENT"]
   },
   {
     "w": "NARROW ESCAPE",
     "p": "PHRASE",
-    "m": "By an extremely short or slim margin"
-  },
-  {
-    "w": "BY A HAIR'S BREADTH",
-    "p": "PHRASE",
-    "m": "By an extremely short or slim margin"
-  },
-  {
-    "w": "BY A WHISKER",
-    "p": "PHRASE",
-    "m": "By an extremely short or slim margin"
-  },
-  {
-    "w": "BY A NARROW MARGIN",
-    "p": "PHRASE",
-    "m": "By an extremely short or slim margin"
-  },
-  {
-    "w": "CLOSE CALL",
-    "p": "PHRASE",
-    "m": "By an extremely short or slim margin"
-  },
-  {
-    "w": "CLOSE SHAVE",
-    "p": "PHRASE",
-    "m": "By an extremely short or slim margin"
+    "m": "By an extremely short or slim margin",
+    "s": ["BY A HAIR'S BREADTH", "BY A WHISKER", "BY A NARROW MARGIN", "CLOSE CALL", "CLOSE SHAVE"]
   },
   {
     "w": "PERFECT",
     "p": "ADJ",
-    "m": "Perfectly clean, having no flaw or error"
-  },
-  {
-    "w": "IMMACULATE",
-    "p": "ADJ",
-    "m": "Perfectly clean, having no flaw or error"
-  },
-  {
-    "w": "IMPECCABLE",
-    "p": "ADJ",
-    "m": "Perfectly clean, having no flaw or error"
-  },
-  {
-    "w": "FLAWLESS",
-    "p": "ADJ",
-    "m": "Perfectly clean, having no flaw or error"
-  },
-  {
-    "w": "FAULTLESS",
-    "p": "ADJ",
-    "m": "Perfectly clean, having no flaw or error"
-  },
-  {
-    "w": "SPIC AND SPAN",
-    "p": "IDIOM",
-    "m": "Perfectly clean, having no flaw or error"
+    "m": "Perfectly clean, having no flaw or error",
+    "s": ["IMMACULATE", "IMPECCABLE", "FLAWLESS", "FAULTLESS", "SPIC AND SPAN"]
   },
   {
     "w": "MUCKY",
     "p": "ADJ",
-    "m": "Dirty, messy"
-  },
-  {
-    "w": "SOILED",
-    "p": "ADJ",
-    "m": "Dirty, messy"
-  },
-  {
-    "w": "GRUBBY",
-    "p": "ADJ",
-    "m": "Dirty, messy"
-  },
-  {
-    "w": "GRIMY",
-    "p": "ADJ",
-    "m": "Dirty, messy"
-  },
-  {
-    "w": "GIVE UP",
-    "p": "PHRASAL VERB",
-    "m": "Surrender"
-  },
-  {
-    "w": "YIELD",
-    "p": "VERB",
-    "m": "Surrender"
-  },
-  {
-    "w": "TO SHOW THE WHITE FLAG",
-    "p": "IDIOM",
-    "m": "Surrender"
+    "m": "Dirty, messy",
+    "s": ["SOILED", "GRUBBY", "GRIMY"]
   },
   {
     "w": "CAPITULATE",
     "p": "VERB",
-    "m": "Surrender"
-  },
-  {
-    "w": "RELINQUISH",
-    "p": "VERB",
-    "m": "Surrender"
+    "m": "Surrender",
+    "s": ["GIVE UP", "YIELD", "TO SHOW THE WHITE FLAG", "RELINQUISH"]
   }
 ]

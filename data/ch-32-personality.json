@@ -1,0 +1,382 @@
+[
+  {
+    "w": "CELIBATE",
+    "p": "NOUN",
+    "m": "One who refrains from sexual relationship"
+  },
+  {
+    "w": "BACHELOR",
+    "p": "NOUN",
+    "m": "An unmarried man"
+  },
+  {
+    "w": "MAIDEN",
+    "p": "NOUN",
+    "m": "Damsel, unmarried girl"
+  },
+  {
+    "w": "LAD",
+    "p": "NOUN",
+    "m": "Boy"
+  },
+  {
+    "w": "LASS",
+    "p": "NOUN",
+    "m": "Girl, wench, damsel"
+  },
+  {
+    "w": "SPINSTER",
+    "p": "NOUN",
+    "m": "An unmarried woman"
+  },
+  {
+    "w": "MAIDEN NAME",
+    "p": "NOUN",
+    "m": "Name of a girl before marriage"
+  },
+  {
+    "w": "QUEAN",
+    "p": "NOUN",
+    "m": "A badly-behaved woman or a prostitute"
+  },
+  {
+    "w": "SCARLET WOMAN",
+    "p": "NOUN",
+    "m": "A characterless woman"
+  },
+  {
+    "w": "CASANOVA",
+    "p": "NOUN",
+    "m": "Man involved in casual love making, philanderer"
+  },
+  {
+    "w": "COQUETTE",
+    "p": "NOUN",
+    "m": "A woman involved in casual love making"
+  },
+  {
+    "w": "SIREN",
+    "p": "NOUN",
+    "m": "A beautiful but dangerous woman"
+  },
+  {
+    "w": "VAMP",
+    "p": "NOUN",
+    "m": "A very attractive woman who uses her attraction for selfish purpose"
+  },
+  {
+    "w": "WIMPY",
+    "p": "ADJ",
+    "m": "Not strong, brave or confident, diffident"
+  },
+  {
+    "w": "SABOTEUR",
+    "p": "NOUN",
+    "m": "One who damages things"
+  },
+  {
+    "w": "PUNCTILIOUS",
+    "p": "ADJ",
+    "m": "One who pays attention to small details"
+  },
+  {
+    "w": "OPTIMISTIC",
+    "p": "ADJ",
+    "m": "One who sees the brighter aspect of life, sanguine"
+  },
+  {
+    "w": "PESSIMISTIC",
+    "p": "ADJ",
+    "m": "One who sees the darker aspect of life"
+  },
+  {
+    "w": "DEFEATIST",
+    "p": "NOUN",
+    "m": "One who accepts defeat easily"
+  },
+  {
+    "w": "FATALIST",
+    "p": "NOUN",
+    "m": "One who believes in destiny or fate"
+  },
+  {
+    "w": "TENACIOUS",
+    "p": "ADJ",
+    "m": "Determined, strong-willed, resolute"
+  },
+  {
+    "w": "ABUSIVE",
+    "p": "ADJ",
+    "m": "One who uses offensive or cuss words"
+  },
+  {
+    "w": "AFFECTIONATE",
+    "p": "ADJ",
+    "m": "One who has loving and caring nature, loving"
+  },
+  {
+    "w": "TRADITIONAL",
+    "p": "ADJ",
+    "m": "Conventional, orthodox"
+  },
+  {
+    "w": "DOMINEERING",
+    "p": "ADJ",
+    "m": "Bossy, subjugating"
+  },
+  {
+    "w": "ENTHUSIASTIC",
+    "p": "ADJ",
+    "m": "Zealous, passionate, boisterous, spirited"
+  },
+  {
+    "w": "CYNICAL",
+    "p": "ADJ",
+    "m": "One who thinks all are selfish"
+  },
+  {
+    "w": "ECCENTRIC",
+    "p": "ADJ",
+    "m": "Unpredictable, capricious, of weird behaviour, idiosyncratic, erratic"
+  },
+  {
+    "w": "STINGY",
+    "p": "ADJ",
+    "m": "One who tries to save money, parsimonious, miserly, skin-flint, thrifty, frugal, niggardly"
+  },
+  {
+    "w": "PEDANTIC",
+    "p": "ADJ",
+    "m": "One who tries to sound more learned than others"
+  },
+  {
+    "w": "DISTRAUGHT",
+    "p": "ADJ",
+    "m": "One who is extremely worried"
+  },
+  {
+    "w": "INCORRIGIBLE",
+    "p": "ADJ",
+    "m": "One who cannot be corrected or reformed"
+  },
+  {
+    "w": "STUBBORN",
+    "p": "ADJ",
+    "m": "One who is not flexible in behaviour, adamant, obdurate, obstinate"
+  },
+  {
+    "w": "REVEREND",
+    "p": "ADJ",
+    "m": "One who deserves respect, venerable, esteemed"
+  },
+  {
+    "w": "HILARIOUS",
+    "p": "ADJ",
+    "m": "Funny in behaviour, jovial, jocund, jocular"
+  },
+  {
+    "w": "EMINENT",
+    "p": "ADJ",
+    "m": "Known and respected"
+  },
+  {
+    "w": "NOTORIOUS",
+    "p": "ADJ",
+    "m": "Known and disrespected"
+  },
+  {
+    "w": "AMBIVALENT",
+    "p": "ADJ",
+    "m": "Having mixed feelings"
+  },
+  {
+    "w": "EXTROVERT",
+    "p": "NOUN",
+    "m": "One who shares his feelings with others"
+  },
+  {
+    "w": "INTROVERT",
+    "p": "NOUN",
+    "m": "One who does not share his feelings with others"
+  },
+  {
+    "w": "AMBIVERT",
+    "p": "NOUN",
+    "m": "Neither too extrovert nor too introvert"
+  },
+  {
+    "w": "BENEVOLENT",
+    "p": "ADJ",
+    "m": "Kind, benign, benignant, altruist, philanthrope, good samaritan, gracious"
+  },
+  {
+    "w": "HERETICAL",
+    "p": "ADJ",
+    "m": "Bohemian, heterodox, maverick, unorthodox, unconventional"
+  },
+  {
+    "w": "PSYCHOTIC",
+    "p": "ADJ",
+    "m": "A person with mental disease in which he feels unreal things present around him"
+  },
+  {
+    "w": "MISANTHROPE",
+    "p": "NOUN",
+    "m": "One who hates mankind, sadist"
+  },
+  {
+    "w": "MISOGYNIST",
+    "p": "NOUN",
+    "m": "One who hates women"
+  },
+  {
+    "w": "MISOGAMIST",
+    "p": "NOUN",
+    "m": "One who hates marriage"
+  },
+  {
+    "w": "FLAMBOYANT",
+    "p": "ADJ",
+    "m": "One who shows off, showy, ostentatious, pompous"
+  },
+  {
+    "w": "FASTIDIOUS",
+    "p": "ADJ",
+    "m": "Hard to please, finicky, snobbish"
+  },
+  {
+    "w": "SADIST",
+    "p": "NOUN",
+    "m": "One who is happy inflicting pain on others"
+  },
+  {
+    "w": "MALEVOLENT",
+    "p": "ADJ",
+    "m": "Showing ill-will for others"
+  },
+  {
+    "w": "CONTRITE",
+    "p": "ADJ",
+    "m": "One who feels repentant for his misdeeds, rueful, repentant, regretful, remorseful"
+  },
+  {
+    "w": "CANTANKEROUS",
+    "p": "ADJ",
+    "m": "Querulous, quarrelsome, bellicose, belligerent"
+  },
+  {
+    "w": "DISDAINFUL",
+    "p": "ADJ",
+    "m": "Scornful, contemptuous, sneering"
+  },
+  {
+    "w": "EFFUSIVE",
+    "p": "ADJ",
+    "m": "Expressing excessive emotions"
+  },
+  {
+    "w": "GARRULOUS",
+    "p": "ADJ",
+    "m": "Talkative, loquacious, a man of many words"
+  },
+  {
+    "w": "TACITURN",
+    "p": "ADJ",
+    "m": "One who keeps quiet, reticent, reserved, a man of few words"
+  },
+  {
+    "w": "GULLIBLE",
+    "p": "ADJ",
+    "m": "One who can be fooled easily, credulous"
+  },
+  {
+    "w": "IMPASSIVE",
+    "p": "ADJ",
+    "m": "Emotionless"
+  },
+  {
+    "w": "HAUGHTY",
+    "p": "ADJ",
+    "m": "Supercilious, vain, arrogant, toffee-nosed, on high horse, conceited, proud"
+  },
+  {
+    "w": "IMPETUOUS",
+    "p": "ADJ",
+    "m": "Rash, impulsive"
+  },
+  {
+    "w": "INDOLENT",
+    "p": "ADJ",
+    "m": "Lazy, slothful, idle"
+  },
+  {
+    "w": "INTREPID",
+    "p": "ADJ",
+    "m": "Not afraid, dauntless, bold, gutsy, courageous, gallant, valiant, audacious, lion-hearted"
+  },
+  {
+    "w": "PACIFIST",
+    "p": "NOUN",
+    "m": "One who preaches peace"
+  },
+  {
+    "w": "VINDICTIVE",
+    "p": "ADJ",
+    "m": "Revengeful, unforgiving"
+  },
+  {
+    "w": "UNSCRUPULOUS",
+    "p": "ADJ",
+    "m": "Immoral, libertine, lascivious, lecherous, licentious, unethical"
+  },
+  {
+    "w": "EXTRAVAGANT",
+    "p": "ADJ",
+    "m": "Wasteful, prodigal, spendthrift"
+  },
+  {
+    "w": "MODEST",
+    "p": "ADJ",
+    "m": "Not showy, simple"
+  },
+  {
+    "w": "INDUSTRIOUS",
+    "p": "ADJ",
+    "m": "Hard working, diligent, laborious"
+  },
+  {
+    "w": "SOBER",
+    "p": "ADJ",
+    "m": "Serious, not drunk"
+  },
+  {
+    "w": "SOMBRE",
+    "p": "ADJ",
+    "m": "Sad and serious"
+  },
+  {
+    "w": "SEEMLY",
+    "p": "ADJ",
+    "m": "Good looking, sightly, comely, attractive, bewitching, mesmerizing"
+  },
+  {
+    "w": "HOMELY",
+    "p": "ADJ",
+    "m": "Plain and simple, unattractive"
+  },
+  {
+    "w": "RACONTEUR",
+    "p": "NOUN",
+    "m": "A person who is good at telling stories in an interesting way"
+  },
+  {
+    "w": "FEMINIST",
+    "p": "NOUN",
+    "m": "One who works for the welfare of women"
+  },
+  {
+    "w": "WHIMSICAL",
+    "p": "ADJ",
+    "m": "Unusual and not serious in an amusing and annoying way"
+  }
+]

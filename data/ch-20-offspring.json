@@ -1,0 +1,157 @@
+[
+  {
+    "w": "SINGLETON",
+    "p": "NOUN",
+    "m": "One baby at a time"
+  },
+  {
+    "w": "TWINS",
+    "p": "NOUN",
+    "m": "Two babies at a time"
+  },
+  {
+    "w": "TRIPLET",
+    "p": "NOUN",
+    "m": "Three babies at a time"
+  },
+  {
+    "w": "QUADRUPLET",
+    "p": "NOUN",
+    "m": "Four babies at a time"
+  },
+  {
+    "w": "QUINTUPLET",
+    "p": "NOUN",
+    "m": "Five babies at a time"
+  },
+  {
+    "w": "SEXTUPLET",
+    "p": "NOUN",
+    "m": "Six babies at a time"
+  },
+  {
+    "w": "SEPTUPLET",
+    "p": "NOUN",
+    "m": "Seven babies at a time"
+  },
+  {
+    "w": "OCTUPLET",
+    "p": "NOUN",
+    "m": "Eight babies at a time"
+  },
+  {
+    "w": "NONUPLET",
+    "p": "NOUN",
+    "m": "Nine babies at a time"
+  },
+  {
+    "w": "DECAPLET",
+    "p": "NOUN",
+    "m": "Ten babies at a time"
+  },
+  {
+    "w": "UNDECAPLET",
+    "p": "NOUN",
+    "m": "Eleven babies at a time"
+  },
+  {
+    "w": "DUODECAPLET",
+    "p": "NOUN",
+    "m": "Twelve babies at a time"
+  },
+  {
+    "w": "TRIDECAPLET",
+    "p": "NOUN",
+    "m": "Thirteen babies at a time"
+  },
+  {
+    "w": "QUADRIDECAPLET",
+    "p": "NOUN",
+    "m": "Fourteen babies at a time"
+  },
+  {
+    "w": "QUINDECAPLET",
+    "p": "NOUN",
+    "m": "Fifteen babies at a time"
+  },
+  {
+    "w": "DENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 10 and 19 years old"
+  },
+  {
+    "w": "VICENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 20 and 29 years old"
+  },
+  {
+    "w": "TRICENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 30 and 39 years old"
+  },
+  {
+    "w": "QUADRAGENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 40 and 49 years old"
+  },
+  {
+    "w": "QUINQUAGENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 50 and 59 years old"
+  },
+  {
+    "w": "SEXAGENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 60 and 69 years old"
+  },
+  {
+    "w": "SEPTUAGENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 70 and 79 years old"
+  },
+  {
+    "w": "OCTAGENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 80 and 89 years old"
+  },
+  {
+    "w": "NONAGENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 90 and 99 years old"
+  },
+  {
+    "w": "CENTENARIAN",
+    "p": "NOUN",
+    "m": "A person who is between 100 and 109 years old"
+  },
+  {
+    "w": "SUPERCENTENARIAN",
+    "p": "NOUN",
+    "m": "110 years or more"
+  },
+  {
+    "w": "TODDLER",
+    "p": "NOUN",
+    "m": "A young child who has just learnt to walk"
+  },
+  {
+    "w": "ADOLESCENT",
+    "p": "NOUN",
+    "m": "A young person who is no longer a child and not yet an adult"
+  },
+  {
+    "w": "SENILE",
+    "p": "ADJ",
+    "m": "An old person who tends to forget things because of his age"
+  },
+  {
+    "w": "DOTAGE",
+    "p": "NOUN",
+    "m": "The period of life when a person is old and weak"
+  },
+  {
+    "w": "PUBERTY",
+    "p": "NOUN",
+    "m": "The time when a child's body is changing and becoming physically like that of an adult"
+  }
+]

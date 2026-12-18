@@ -573,5 +573,170 @@
     "w": "BALMY",
     "p": "ADJ",
     "m": "Warm, calm and pleasant, comfortable"
+  },
+  {
+    "w": "BLINDFOLDED",
+    "p": "ADJ",
+    "m": "With the eyes covered by a piece of cloth"
+  },
+  {
+    "w": "PETRIFIED",
+    "p": "ADJ",
+    "m": "Very afraid or frightened"
+  },
+  {
+    "w": "TERRIFIED",
+    "p": "ADJ",
+    "m": "Very afraid or frightened"
+  },
+  {
+    "w": "BAFFLED",
+    "p": "ADJ",
+    "m": "Extremely confused or puzzled"
+  },
+  {
+    "w": "BRAWNY",
+    "p": "ADJ",
+    "m": "Having large and strong muscles"
+  },
+  {
+    "w": "BARBARIC",
+    "p": "ADJ",
+    "m": "Very cruel"
+  },
+  {
+    "w": "SAVAGE",
+    "p": "ADJ",
+    "m": "Very cruel"
+  },
+  {
+    "w": "ROTUND",
+    "p": "ADJ",
+    "m": "Fat and round"
+  },
+  {
+    "w": "TIPTOE",
+    "p": "VERB",
+    "m": "Walk quietly and carefully with one's heels raised"
+  },
+  {
+    "w": "BANTER",
+    "p": "NOUN/VERB",
+    "m": "Good-natured teasing and joking"
+  },
+  {
+    "w": "CORPORAL PUNISHMENT",
+    "p": "NOUN",
+    "m": "Punishment of or relating to the body"
+  },
+  {
+    "w": "CLANDESTINE",
+    "p": "ADJ",
+    "m": "Done secretly"
+  },
+  {
+    "w": "DELUGE",
+    "p": "NOUN",
+    "m": "An overflowing of the land by water"
+  },
+  {
+    "w": "CHASE",
+    "p": "VERB/NOUN",
+    "m": "To run after someone or something"
+  },
+  {
+    "w": "EMBELLISH",
+    "p": "VERB",
+    "m": "To make (something) more appealing or attractive, to decorate"
+  },
+  {
+    "w": "ADORN",
+    "p": "VERB",
+    "m": "To make (something) more appealing or attractive, to decorate"
+  },
+  {
+    "w": "REPROBATE",
+    "p": "NOUN/ADJ",
+    "m": "A person who behaves in a morally wrong way"
+  },
+  {
+    "w": "LIBERTINE",
+    "p": "NOUN",
+    "m": "A person who behaves in a morally wrong way"
+  },
+  {
+    "w": "LOTHARIO",
+    "p": "NOUN",
+    "m": "A person who behaves in a morally wrong way"
+  },
+  {
+    "w": "NIGHTMARE",
+    "p": "NOUN",
+    "m": "A dream that is unpleasant"
+  },
+  {
+    "w": "REVERIE",
+    "p": "NOUN",
+    "m": "Daydream, the condition of being pleasantly lost in thought"
+  },
+  {
+    "w": "PASS OUT",
+    "p": "VERB",
+    "m": "To faint"
+  },
+  {
+    "w": "HEARTLESS",
+    "p": "ADJ",
+    "m": "Lacking feeling, cruel"
+  },
+  {
+    "w": "UNSYMPATHETIC",
+    "p": "ADJ",
+    "m": "Lacking feeling, cruel"
+  },
+  {
+    "w": "JESTER",
+    "p": "NOUN",
+    "m": "A man who amuses people by acting silly and telling jokes"
+  },
+  {
+    "w": "JOKESTER",
+    "p": "NOUN",
+    "m": "A man who amuses people by acting silly and telling jokes"
+  },
+  {
+    "w": "MAMMOTH",
+    "p": "NOUN/ADJ",
+    "m": "Behemoth, humongous, huge, enormous, elephantine, gigantic"
+  },
+  {
+    "w": "PIQUANT",
+    "p": "ADJ",
+    "m": "Having a pleasant and spicy taste"
+  },
+  {
+    "w": "PALATABLE",
+    "p": "ADJ",
+    "m": "Having a pleasant and spicy taste"
+  },
+  {
+    "w": "STANDING OVATION",
+    "p": "NOUN",
+    "m": "A period of prolonged applause during which the crowd or audience rise to their feet"
+  },
+  {
+    "w": "CAPSIZE",
+    "p": "VERB",
+    "m": "To turn over upside down"
+  },
+  {
+    "w": "TURN TURTLE",
+    "p": "VERB",
+    "m": "To turn over upside down"
+  },
+  {
+    "w": "TAXIDERMY",
+    "p": "NOUN",
+    "m": "The art of preparing, stuffing and mounting the skins of animals with lifelike effect"
   }
 ]

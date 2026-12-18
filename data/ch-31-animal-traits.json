@@ -1,0 +1,77 @@
+[
+  {
+    "w": "FELINE",
+    "p": "ADJ",
+    "m": "Cat like"
+  },
+  {
+    "w": "CANINE",
+    "p": "ADJ",
+    "m": "Dog like"
+  },
+  {
+    "w": "AQUILINE",
+    "p": "ADJ",
+    "m": "Eagle like"
+  },
+  {
+    "w": "EQUINE",
+    "p": "ADJ",
+    "m": "Horse like"
+  },
+  {
+    "w": "BOVINE",
+    "p": "ADJ",
+    "m": "Cattle like"
+  },
+  {
+    "w": "ASININE",
+    "p": "ADJ",
+    "m": "Ass like"
+  },
+  {
+    "w": "CORVINE",
+    "p": "ADJ",
+    "m": "Crow like"
+  },
+  {
+    "w": "SERPENTINE",
+    "p": "ADJ",
+    "m": "Snake like"
+  },
+  {
+    "w": "HIRCINE",
+    "p": "ADJ",
+    "m": "Goat like"
+  },
+  {
+    "w": "LEONINE",
+    "p": "ADJ",
+    "m": "Lion like"
+  },
+  {
+    "w": "LUPINE",
+    "p": "ADJ",
+    "m": "Wolf like"
+  },
+  {
+    "w": "MURINE",
+    "p": "ADJ",
+    "m": "Rodent like"
+  },
+  {
+    "w": "PISCINE",
+    "p": "ADJ",
+    "m": "Fish like"
+  },
+  {
+    "w": "PORCINE",
+    "p": "ADJ",
+    "m": "Pig like"
+  },
+  {
+    "w": "VULPINE",
+    "p": "ADJ",
+    "m": "Fox like"
+  }
+]

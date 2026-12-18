@@ -1,0 +1,197 @@
+[
+  {
+    "w": "CRITICAL",
+    "p": "ADJ",
+    "m": "A fault-finding attitude of the author in a negative sense"
+  },
+  {
+    "w": "HUMOROUS",
+    "p": "ADJ",
+    "m": "When the problem is discussed in a manner that you understand it in a light and jocular way (Eg: 'Pipli Live' movie)"
+  },
+  {
+    "w": "ANALYTICAL",
+    "p": "ADJ",
+    "m": "The author states the facts and then analyses facts. He doesn't show whether he is in favour or against the topic. He won't be suggestive too"
+  },
+  {
+    "w": "NEUTRAL",
+    "p": "ADJ",
+    "m": "When the author discusses a topic (suppose reservation) and doesn't favour any side"
+  },
+  {
+    "w": "INFORMED CONCERN",
+    "p": "NOUN",
+    "m": "The passage gives information about the problem and also reveals the concern of the author regarding the problem"
+  },
+  {
+    "w": "EXHORTING",
+    "p": "ADJ",
+    "m": "When the author encourages the readers to move forward, not to be afraid of problems and obstacles, motivating them in the journey of life"
+  },
+  {
+    "w": "PLEADING",
+    "p": "ADJ",
+    "m": "The author is sad, requesting the mass for help (suppose an Indian author discussing the plight of the women of Afghanistan and requests the readers at large to do something)"
+  },
+  {
+    "w": "DESCRIPTIVE / EXPOSITORY",
+    "p": "ADJ",
+    "m": "That describes in an interesting way"
+  },
+  {
+    "w": "DIDACTIC",
+    "p": "ADJ",
+    "m": "Designed to teach moral lesson"
+  },
+  {
+    "w": "LITERARY",
+    "p": "ADJ",
+    "m": "Connected with literature"
+  },
+  {
+    "w": "NARRATIVE",
+    "p": "ADJ",
+    "m": "The description of an event in a story"
+  },
+  {
+    "w": "INFORMATIVE",
+    "p": "ADJ",
+    "m": "Gives information regarding something"
+  },
+  {
+    "w": "AGGRESSIVE",
+    "p": "ADJ",
+    "m": "When the author expresses his anger"
+  },
+  {
+    "w": "APOLOGETIC",
+    "p": "ADJ",
+    "m": "Expressing remorse (suppose an author of present generation talks to the future generation about tigers, greenery and expresses sorrow and regret for negligence in taking care of nature)"
+  },
+  {
+    "w": "INDIGNANT",
+    "p": "ADJ",
+    "m": "Showing anger for something that is unfair and wrong"
+  },
+  {
+    "w": "COMMISERATING",
+    "p": "ADJ",
+    "m": "Feeling / expressing sorrow for someone who has experienced something unpleasant"
+  },
+  {
+    "w": "CONDESCENDING",
+    "p": "ADJ",
+    "m": "Showing that you are more intelligent or better than other people"
+  },
+  {
+    "w": "CONTEMPTUOUS",
+    "p": "ADJ",
+    "m": "Showing deep hatred or disregard"
+  },
+  {
+    "w": "CYNICAL",
+    "p": "ADJ",
+    "m": "Displaying a belief that people are selfish and dishonest. Always sees negativity in all activities"
+  },
+  {
+    "w": "DERISIVE",
+    "p": "ADJ",
+    "m": "Expressing derision, ridicule or scorn (when you laugh at someone in an insulting way)"
+  },
+  {
+    "w": "DISPARAGING",
+    "p": "ADJ",
+    "m": "When you belittle the efforts of others and describe them as unimportant, weak and bad"
+  },
+  {
+    "w": "DOGMATIC",
+    "p": "ADJ",
+    "m": "Expressing personal opinions about beliefs as if they are certainly correct and cannot be doubted"
+  },
+  {
+    "w": "EMOTIONAL",
+    "p": "ADJ",
+    "m": "Invoking feelings, appealing or arousing emotions"
+  },
+  {
+    "w": "ETHICAL",
+    "p": "ADJ",
+    "m": "Dealing with principles of morality, what is good or appeals to sense of righteousness"
+  },
+  {
+    "w": "EUPHEMISM",
+    "p": "NOUN",
+    "m": "Using mild expressions in place of offensive, harsh words"
+  },
+  {
+    "w": "GRANDIOSE",
+    "p": "ADJ",
+    "m": "More elaborated and decorative"
+  },
+  {
+    "w": "INTROSPECTIVE",
+    "p": "ADJ",
+    "m": "Examining one's own thoughts or feelings (reflective)"
+  },
+  {
+    "w": "INCENDIARY",
+    "p": "ADJ",
+    "m": "Causing strong feelings of anger, provoking"
+  },
+  {
+    "w": "MOLLIFYING",
+    "p": "ADJ",
+    "m": "Reducing the intensity of anger, assuaging, pacifying"
+  },
+  {
+    "w": "LAUDATORY",
+    "p": "ADJ",
+    "m": "Praising"
+  },
+  {
+    "w": "OBSEQUIOUS",
+    "p": "ADJ",
+    "m": "Showing servile attitude"
+  },
+  {
+    "w": "POPULIST",
+    "p": "ADJ",
+    "m": "Concerned with common people"
+  },
+  {
+    "w": "ROMANTIC",
+    "p": "ADJ",
+    "m": "Related to romance, fancy or unrealistic love affairs"
+  },
+  {
+    "w": "SARCASTIC",
+    "p": "ADJ",
+    "m": "Taunting, sneering or deriding"
+  },
+  {
+    "w": "SATIRE",
+    "p": "NOUN",
+    "m": "A literary work holding up human vices and follies to ridicule / a way of using humour to show that someone or something is weak, bad or foolish"
+  },
+  {
+    "w": "VITRIOLIC",
+    "p": "ADJ",
+    "m": "Full of anger and hatred"
+  },
+  {
+    "w": "VITUPERATIVE",
+    "p": "ADJ",
+    "m": "Cruel and angry criticism"
+  },
+  {
+    "w": "SPECULATIVE",
+    "p": "ADJ",
+    "m": "Based on guesses or ideas rather than facts"
+  },
+  {
+    "w": "PEDESTRIAN",
+    "p": "ADJ",
+    "m": "Not interesting or not unusual (In general English 'pedestrian' means one who walks on the footpath)"
+  }
+]

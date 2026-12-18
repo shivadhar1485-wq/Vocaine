@@ -1,0 +1,62 @@
+[
+  {
+    "w": "BRITTLE",
+    "p": "ADJ",
+    "m": "Not flexible and so can be easily broken"
+  },
+  {
+    "w": "FLEXIBLE",
+    "p": "ADJ",
+    "m": "That can be bent or changed easily without breaking"
+  },
+  {
+    "w": "EQUILIBRIUM",
+    "p": "NOUN",
+    "m": "A state of balance"
+  },
+  {
+    "w": "FLORESCENCE",
+    "p": "NOUN",
+    "m": "Emission of light by a substance"
+  },
+  {
+    "w": "FRICTION",
+    "p": "NOUN",
+    "m": "The rubbing of one surface or thing against another"
+  },
+  {
+    "w": "FUSION",
+    "p": "NOUN",
+    "m": "The process or the result of joining different things together"
+  },
+  {
+    "w": "INERTIA",
+    "p": "NOUN",
+    "m": "The property of a body to oppose any change in its state"
+  },
+  {
+    "w": "REFLECTION",
+    "p": "NOUN",
+    "m": "The sending back of light, heat or sound from a surface"
+  },
+  {
+    "w": "REFRACTION",
+    "p": "NOUN",
+    "m": "Deflection from a straight path when passing obliquely to another medium"
+  },
+  {
+    "w": "SCATTER",
+    "p": "VERB",
+    "m": "To move in different directions"
+  },
+  {
+    "w": "STATIC",
+    "p": "ADJ",
+    "m": "Not moving"
+  },
+  {
+    "w": "DYNAMIC",
+    "p": "ADJ",
+    "m": "Active, full of energy"
+  }
+]

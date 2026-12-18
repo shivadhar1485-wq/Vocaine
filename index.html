@@ -1492,31 +1492,39 @@
             return;
         }
 
-        // 2. Chapter-39 Synonyms & Antonyms: 1 target + up to 3 opposites from the SAME word
-        if (item.ch === 'Ch-39' && (item.syn?.length || item.ant?.length)) {
+        // 2. Synonym & Antonym Pairing (Ch-39 + Ch-01)
+        if ((item.ch === 'Ch-39' || item.ch === 'Ch-01') && (item.syn?.length || item.ant?.length)) {
             const askAntonym = item.ant?.length > 0 && (item.syn?.length === 0 || Math.random() < 0.5);
             const targetList = askAntonym ? item.ant : item.syn;
             const trapList = askAntonym ? item.syn : item.ant;
             const correctWord = targetList[Math.floor(Math.random() * targetList.length)].toUpperCase();
 
-            document.getElementById('type-indicator').innerText = askAntonym ? 'CH-39 · FIND ANTONYM' : 'CH-39 · FIND SYNONYM';
+            document.getElementById('type-indicator').innerText = askAntonym
+                ? `${item.ch} · FIND ANTONYM`
+                : `${item.ch} · FIND SYNONYM`;
             document.getElementById('question').classList.add('word-mode');
             document.getElementById('question').innerText = item.word;
             document.getElementById('sub-hint').innerText = `Meaning: ${item.meaning}`;
 
             const distractors = [];
-            // Prioritize up to 3 opposite-polarity words from the SAME headword
+            // Prioritize up to 3 opposite-polarity words from the SAME headword (used by Ch-39)
             for (const t of shuffleArray(trapList || [])) {
                 const up = t.toUpperCase();
                 if (up !== correctWord && !distractors.includes(up)) distractors.push(up);
                 if (distractors.length >= 3) break;
             }
-            // Only fall back to other Ch-39 words if the word has fewer than 3 opposites
+            // Pull remaining distractors from OTHER entries in the same chapter (never same syn/ant list)
             if (distractors.length < 3) {
-                const otherCh39 = shuffleArray(flatEntries.filter(e => e.ch === 'Ch-39' && e.id !== item.id));
-                for (const o of otherCh39) {
-                    const candidate = (o.syn?.[0] || o.word).toUpperCase();
-                    if (candidate !== correctWord && !distractors.includes(candidate)) distractors.push(candidate);
+                const blocked = new Set([
+                    item.word.toUpperCase(),
+                    correctWord,
+                    ...(item.syn || []).map(x => x.toUpperCase()),
+                    ...(item.ant || []).map(x => x.toUpperCase())
+                ]);
+                const otherEntries = shuffleArray(flatEntries.filter(e => e.ch === item.ch && e.id !== item.id));
+                for (const o of otherEntries) {
+                    const candidate = (o.word).toUpperCase();
+                    if (!blocked.has(candidate) && !distractors.includes(candidate)) distractors.push(candidate);
                     if (distractors.length >= 3) break;
                 }
             }
@@ -1531,7 +1539,7 @@
             return;
         }
 
-        // 3. Standard Chapters (OWS, Roots, Idioms, Foreign Words, Topical Chapters, Ch-01, Ch-16, Ch-23)
+        // 3. Standard Chapters (OWS, Roots, Idioms, Foreign Words, Topical Chapters, Ch-01 singletons, Ch-16, Ch-23)
         // Exclude identical meanings or identical headwords so synonyms/examples never compete
         let sameBucket = flatEntries.filter(e =>
             e.id !== item.id &&
@@ -1667,7 +1675,7 @@
         currentQuestion = pickNonRepeating(pool);
 
         // Typed Recall forces Reverse mode (Definition -> Type Word/Idiom)
-        const useTyped = (answerInputMode === 'typed') && !(currentQuestion.ch === 'Ch-39' && activeDirection === 'forward');
+        const useTyped = (answerInputMode === 'typed') && !((currentQuestion.ch === 'Ch-39' || currentQuestion.ch === 'Ch-01') && activeDirection === 'forward');
 
         if (useTyped) {
             mcqArea.classList.add('hidden');
